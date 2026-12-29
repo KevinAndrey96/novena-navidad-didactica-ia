@@ -1,7 +1,8 @@
-# Novena de Aguinaldos 4K — AI Video Production Pipeline 🎄🎬
+# Novena de Aguinaldos Didáctica con IA (4K) 🎄🤖🎬
 
-> **Automated, browser-orchestrated AI video production pipeline** that turned structured JSON specs into **9 full-length 4K UHD YouTube videos (~3 hours)** of Colombia's traditional **Novena de Aguinaldos**, featuring hand-painted *Studio Ghibli*-style watercolor animation, **4 cloned family voices**, **12 unique musical scenes**, **zero Content ID claims**, and **fully automated YouTube Studio publishing**.
+> **Portafolio de producción audiovisual 4K creada con Inteligencia Artificial:** pipeline automatizado *browser-first* que transformó especificaciones JSON en **9 videos completos en 4K UHD (~3 horas)** de la tradicional **Novena de Aguinaldos** colombiana — con **imágenes acuarela 2D, animación de video, 4 voces familiares clonadas, música original, tipografía curva en libro, cero reclamos Content ID y publicación automatizada en YouTube**.
 
+[![YouTube @KevinAndrey96](https://img.shields.io/badge/YouTube-%40KevinAndrey96-ff0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@KevinAndrey96)
 [![4K UHD](https://img.shields.io/badge/Resolution-4K%20UHD%203840%C3%972160-d99b38?style=for-the-badge)](https://www.youtube.com/playlist?list=PLdapk0_TyBXw)
 [![YouTube Live](https://img.shields.io/badge/YouTube-9%2F9%20Videos%20Live-ff0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/playlist?list=PLdapk0_TyBXw)
 [![Content ID](https://img.shields.io/badge/Content%20ID-0%20Claims-2ea44f?style=for-the-badge)](./docs/VOICES_AND_AUDIO.md)
@@ -27,6 +28,19 @@
   &nbsp;·&nbsp;
   <strong>🤖 <a href="AGENTS.md">AI / Human Context Pack</a></strong>
 </p>
+
+---
+
+## 🤖 Todo lo que se creó con Inteligencia Artificial
+
+| Pilar | Herramienta IA | Resultado en producción |
+|---|---|---|
+| 🎨 **Imágenes IA** | **Gemini (Nano Banana)** + **ChatGPT Image Gen** | Ilustraciones acuarela 2D 16:9 con paleta neutra fija, ficha familiar consistente (`FAMILIA.png`), **9 iglesias ancla únicas** y **12 escenas únicas** de instrumentos navideños. |
+| 🎬 **Animación de video IA** | **Gemini (`Create video`)** + **Google Flow (`Veo 3.1 Lite`)** | **110 clips compuestos** (`100%` de cobertura animada) con bucles inteligentes (`pingpong` orgánico / `crossfade` para vapor, lluvia y chispas). |
+| 🎙️ **Voces clonadas IA** | **ElevenLabs v4** | **4 voces familiares reales** (Alexander, Luz Mery, Kevin Andrey, Paula Vanessa) con rotación equilibrada, caché `SHA-256` y retemporización real (`0` estimaciones). |
+| 🎵 **Música original IA** | **Suno AI** | Camas instrumentales andino-colombianas originales alternadas con crossfade de `2 s`, mezcladas a `−14 LUFS` con ducking → **`0` reclamos Content ID**. |
+| 📐 **Escalado IA + Tipografía curva** | **Real-ESRGAN** + **Pillow (`page_warp.py`)** | Escalado local `→ 1920×1080` + texto Georgia deformado en homografía 3/4 y fusión `multiply` (**`0` erratas IA** dentro del libro). |
+| ⚡ **Orquestación autónoma & Master 4K** | **`browser-use` + CDP** + **FFmpeg (`hevc_videotoolbox`)** | Generación, QA, render 1080p, exportación **4K UHD (`3840×2160` HEVC)** y publicación SEO en YouTube Studio (`@KevinAndrey96`). |
 
 ---
 
@@ -147,8 +161,8 @@ Deep dive: **[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)** · Case study & le
 
 ```bash
 # 1. Clone and create virtual environment
-git clone https://github.com/KevinAndrey96/novena-navidad-didactica.git
-cd novena-navidad-didactica
+git clone https://github.com/KevinAndrey96/novena-navidad-didactica-ia.git
+cd novena-navidad-didactica-ia
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 

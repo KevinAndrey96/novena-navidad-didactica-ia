@@ -1423,3 +1423,9 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 ## D-119 · 2026-12-29 · Reestructuración para portafolio GitHub y reemplazo de `D-013`
 
 **Decisión:** Reemplaza **D-013** (que omitía `README.md`). Se prepara el repositorio como **portafolio público SEO-optimizado de ingeniería IA** con `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `LICENSE` (MIT), `.env.example`, `requirements.txt`, `docs/ARCHITECTURE.md`, `docs/HOW_IT_WAS_MADE.md`, `docs/VOICES_AND_AUDIO.md`, jerarquía limpia (`docs/design/`, `docs/archive/`, `scripts/legacy/`), imágenes showcase ligeras en `docs/media/` y sanitización total de secretos/PII (voice IDs y URLs privadas migrados a `.env`).
+
+---
+
+## D-120 · 2026-12-29 · Rebranding de portafolio IA (`novena-navidad-didactica-ia` ↔ `@KevinAndrey96`)
+
+**Decisión:** Renombrar el repositorio público a `KevinAndrey96/novena-navidad-didactica-ia` (manteniendo el backup privado en `KevinAndrey96/novena-navidad-assets`), actualizar `docs/media/social_preview.jpg` con branding bilingüe de portafolio IA, añadir los 5 topics SEO en español (20/20), y cerrar el ciclo de autopromoción cruzada **YouTube ↔ GitHub** (bio + link de canal `@KevinAndrey96`, descripción de la playlist `PLdapk0_TyBXw` y pie de portafolio IA en las descripciones de los 9 videos publicados sin alterar títulos ni capítulos).

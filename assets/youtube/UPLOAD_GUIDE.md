@@ -5,6 +5,9 @@
 ## Playlist oficial
 - **Título:** Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 - **Descripción:** Novena de Aguinaldos completa, del Día 1 al Día 9, narrada con voz familiar y gozos con letra en pantalla en 4K. Diseñada para rezar en familia cada Navidad desde Smart TV o celular: incluye Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración tradicional, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús, Misión del día, capítulos navegables y música original.
+
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
 - **Visibilidad:** Pública · **Orden:** Día 1 → Día 9
 
 ## Checklist obligatorio por video
@@ -49,7 +52,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (402/500 caracteres):**
@@ -94,7 +100,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (426/500 caracteres):**
@@ -139,7 +148,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (420/500 caracteres):**
@@ -184,7 +196,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (421/500 caracteres):**
@@ -229,7 +244,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (391/500 caracteres):**
@@ -274,7 +292,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (407/500 caracteres):**
@@ -319,7 +340,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (409/500 caracteres):**
@@ -364,7 +388,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (418/500 caracteres):**
@@ -409,7 +436,10 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
-#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
+🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, 4 voces familiares, música original y masterización 4K).
+Código, arquitectura y documentación completa (portafolio open-source): https://github.com/KevinAndrey96/novena-navidad-didactica-ia
+
+#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial
 ```
 
 **Tags (417/500 caracteres):**

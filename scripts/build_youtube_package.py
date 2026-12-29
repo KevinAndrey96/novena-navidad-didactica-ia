@@ -33,7 +33,11 @@ PLAYLIST_DESC = (
     "en pantalla en 4K. Diseñada para rezar en familia cada Navidad desde Smart TV o celular: incluye "
     "Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración tradicional, "
     "Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús, "
-    "Misión del día, capítulos navegables y música original."
+    "Misión del día, capítulos navegables y música original.\n\n"
+    "🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, "
+    "4 voces familiares, música original y masterización 4K).\n"
+    "Código, arquitectura y documentación completa (portafolio open-source): "
+    "https://github.com/KevinAndrey96/novena-navidad-didactica-ia"
 )
 
 SEO_TITLES = {
@@ -377,7 +381,11 @@ def main() -> int:
             f"{next_line}\n\n"
             f"Capítulos:\n{chapters_txt}\n\n"
             f"Playlist completa: {PLAYLIST_TITLE}\n\n"
-            "#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia"
+            "🤖 Proyecto didáctico creado con Inteligencia Artificial (imágenes acuarela 2D, animación de video, "
+            "4 voces familiares, música original y masterización 4K).\n"
+            "Código, arquitectura y documentación completa (portafolio open-source): "
+            "https://github.com/KevinAndrey96/novena-navidad-didactica-ia\n\n"
+            "#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia #InteligenciaArtificial"
         )
         tags = build_tags(day, day_data)
         pinned = (

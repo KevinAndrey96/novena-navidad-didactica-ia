@@ -111,7 +111,7 @@ Actualiza `assets/youtube/publish.json`, `UPLOAD_GUIDE.md`, `thumbnails/dia_1..9
 - Mezcla una pista estéreo solo con música (`recogimiento_alt.wav`, `bed_gozos.mp3`, `gozos_estribillo.mp3`, `outro_*.mp3`) con la misma duración exacta que `dia_N_4k.mp4` y súbela en YouTube Studio → **`Languages → Audio`** sobre la **misma URL**.
 
 ### Playbook 8 — Restaurar o empaquetar assets 100% reproducibles (Release privado `v1.0.0`)
-- Repo público de código/docs: `KevinAndrey96/novena-navidad-didactica` (`~4.7 MB`).
+- Repo público de código/docs: `KevinAndrey96/novena-navidad-didactica-ia` (`~4.7 MB`).
 - Repo privado de respaldo (protege voces familiares `.mp3`): `KevinAndrey96/novena-navidad-assets` (`Release v1.0.0`).
 ```bash
 # Restaurar en una máquina nueva (valida SHA-256 y extrae en assets/):
