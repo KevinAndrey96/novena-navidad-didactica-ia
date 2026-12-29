@@ -1426,6 +1426,6 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 
 ---
 
-## D-120 · 2026-12-29 · Rebranding de portafolio IA (`novena-navidad-didactica-ia` ↔ `@KevinAndrey96`)
+## D-120 · 2026-12-29 · Portafolio IA en GitHub (`novena-navidad-didactica-ia`) con YouTube 100% familiar
 
-**Decisión:** Renombrar el repositorio público a `KevinAndrey96/novena-navidad-didactica-ia` (manteniendo el backup privado en `KevinAndrey96/novena-navidad-assets`), actualizar `docs/media/social_preview.jpg` con branding bilingüe de portafolio IA, añadir los 5 topics SEO en español (20/20), y cerrar el ciclo de autopromoción cruzada **YouTube ↔ GitHub** (bio + link de canal `@KevinAndrey96`, descripción de la playlist `PLdapk0_TyBXw` y pie de portafolio IA en las descripciones de los 9 videos publicados sin alterar títulos ni capítulos).
+**Decisión:** Renombrar el repositorio público a `KevinAndrey96/novena-navidad-didactica-ia` (manteniendo el backup privado en `KevinAndrey96/novena-navidad-assets`), actualizar `docs/media/social_preview.jpg` con branding bilingüe de portafolio IA y añadir los 5 topics SEO en español (20/20). **Regla estricta de separación de audiencias:** GitHub actúa como portafolio técnico IA y enlaza unidireccionalmente hacia YouTube; **YouTube (`@KevinAndrey96`, playlist `PLdapk0_TyBXw` y los 9 videos) se mantiene 100% familiar y tradicional, sin mencionar IA ni enlazar al repositorio.**
