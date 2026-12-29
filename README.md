@@ -6,7 +6,7 @@
 [![4K UHD](https://img.shields.io/badge/Resolution-4K%20UHD%203840%C3%972160-d99b38?style=for-the-badge)](https://www.youtube.com/playlist?list=PLdapk0_TyBXw)
 [![YouTube Live](https://img.shields.io/badge/YouTube-9%2F9%20Videos%20Live-ff0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/playlist?list=PLdapk0_TyBXw)
 [![Content ID](https://img.shields.io/badge/Content%20ID-0%20Claims-2ea44f?style=for-the-badge)](./docs/VOICES_AND_AUDIO.md)
-[![Validation](https://img.shields.io/badge/validate.py-0%20errors%20%C2%B7%200%20warnings-2ea44f?style=for-the-badge)](./docs/ARCHITECTURE.md)
+[![CI Validation](https://github.com/KevinAndrey96/novena-navidad-didactica-ia/actions/workflows/validate.yml/badge.svg)](https://github.com/KevinAndrey96/novena-navidad-didactica-ia/actions/workflows/validate.yml)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776ab?style=for-the-badge&logo=python&logoColor=white)](./requirements.txt)
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-Apple%20VideoToolbox%20HEVC-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)](./docs/PIPELINE.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
