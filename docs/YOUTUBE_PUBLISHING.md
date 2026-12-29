@@ -46,7 +46,16 @@
   .venv/bin/python scripts/build_youtube_package.py
   ```
 - Estado persistido en [`assets/youtube/uploaded_state.json`](../assets/youtube/uploaded_state.json).
-- Scripts de automatización en Studio: `scripts/youtube_upload_studio.py`, `scripts/youtube_polish_and_subs.py` y `scripts/youtube_upload_shorts.py`.
+- Scripts de automatización en Studio: `scripts/youtube_upload_studio.py`, `scripts/youtube_polish_and_subs.py`, `scripts/youtube_upload_shorts.py` y `scripts/youtube_upload_english_subs.py`.
+
+---
+
+## 3b. Subtítulos en inglés (`EN`) publicados (`9/9`)
+
+- **Generación (`scripts/build_english_subtitles.py`):** traduce las **450 frases únicas** de `dia_1..9.srt` usando el diccionario litúrgico [`assets/youtube/subtitles/en_translations.json`](../assets/youtube/subtitles/en_translations.json) y genera `assets/youtube/subtitles/dia_1..9_en.srt` preservando **exactamente** los índices y marcas de tiempo (`0` solapamientos, `0` claves faltantes, máx. 2 líneas balanceadas para Smart TV, `0` menciones a IA/GitHub/años).
+- **Subida (`scripts/youtube_upload_english_subs.py`):** flujo automatizado sobre el modal unificado de Studio (`Languages → Add language → English → Manual subtitles → Add → Upload file → With timing → Continue → Publish`).
+- **Estado verificado:** **`9/9 English – 1 published`** (registrado con `"english_subtitles": true` en `assets/youtube/uploaded_state.json`).
+- **Nota operativa detectada (2026-12-29):** al inspeccionar `/translations` en los 9 videos, las pistas de audio `Latin` aparecieron como `Processing failed` (y en D2/D4/D5/D6/D9 figura un borrador `Spanish – 1 draft`). Pendiente de diagnosticar y reprocesar como mejora prioritaria.
 
 ---
 

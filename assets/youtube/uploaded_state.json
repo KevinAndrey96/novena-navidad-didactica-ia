@@ -24,7 +24,8 @@
       "claims": "none",
       "language": "Spanish (Latin America)",
       "category": "Education",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "2": {
       "day": 2,
@@ -41,7 +42,8 @@
       "language": "Spanish (Latin America)",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "3": {
       "day": 3,
@@ -58,7 +60,8 @@
       "language": "partial",
       "category": "unknown",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "4": {
       "day": 4,
@@ -75,7 +78,8 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "5": {
       "day": 5,
@@ -92,7 +96,8 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "6": {
       "day": 6,
@@ -109,7 +114,8 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "7": {
       "day": 7,
@@ -126,7 +132,8 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "8": {
       "day": 8,
@@ -143,7 +150,8 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     },
     "9": {
       "day": 9,
@@ -160,7 +168,8 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin"
+      "music_only_audio_track": "Latin",
+      "english_subtitles": true
     }
   },
   "shorts": {

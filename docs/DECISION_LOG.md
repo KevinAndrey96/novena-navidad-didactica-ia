@@ -1448,3 +1448,13 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 - **Acto 3:** 9 escenas únicas de familia cantando (`S6-13..S6-13i`) + `gozos_estribillo.mp3` + CTA con flecha dorada vectorial.
 
 **Publicación (`scripts/youtube_upload_shorts.py`):** 9/9 `Public` en `@KevinAndrey96`, `0` reclamos Content ID (`—`), excluidos de la playlist principal Smart TV `PLdapk0_TyBXw`, con **`Related video`** enlazando cada Short a su video completo 4K (`Día N Short → Día N 4K`) y separación estricta de audiencias (`D-120`: cero menciones a IA o GitHub en YouTube).
+
+---
+
+## D-123 · 2026-12-29 · Subtítulos en inglés (`dia_1..9_en.srt`) publicados en los 9 videos 4K
+
+**Decisión:** Traducir las **450 frases únicas** de `assets/youtube/subtitles/dia_1..9.srt` en [`assets/youtube/subtitles/en_translations.json`](../assets/youtube/subtitles/en_translations.json) con redacción católica tradicional en inglés y compilar `dia_1..9_en.srt` (`scripts/build_english_subtitles.py`) conservando exactamente los índices y marcas de tiempo (`0` solapamientos, líneas balanceadas para Smart TV, `0` menciones a IA/GitHub/años).
+
+**Publicación (`scripts/youtube_upload_english_subs.py`):** **9/9 `English – 1 published`** verificados tras recargar `/video/{vid}/translations` en YouTube Studio.
+
+**Hallazgo colateral documentado:** la revisión de `/translations` mostró **`Latin Processing failed`** en los 9 videos (pista alternativa subida en `D-121`) y `Spanish – 1 draft` en D2/D4/D5/D6/D9; queda registrado en `STATUS.md` y `YOUTUBE_PUBLISHING.md` para diagnosticar/reprocesar.

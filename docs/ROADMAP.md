@@ -6,7 +6,7 @@ La **v1.0.0** (los 9 videos en 4K UHD con 4 voces, 12 estribillos únicos, 0 rec
 
 ## Prioridad alta (alto impacto, bajo riesgo)
 1. ~~**Pista de audio alternativa «Solo música / Lee la familia» en la misma URL:**~~ ✅ **COMPLETADA (2026-12-29)** — 9/9 pistas `drift ±0.00 s` subidas bajo **`Latín`** en YouTube Studio (`⚙️ Configuración → Pista de audio → Latín`).
-2. **Subtítulos multilingües (inglés / bilingüe):** traducir `assets/youtube/subtitles/dia_1..9.srt` para llegar a diáspora hispana y familias bilingües.
+2. ~~**Subtítulos multilingües (inglés / bilingüe):**~~ ✅ **COMPLETADA (2026-12-29)** — 9/9 `dia_1..9_en.srt` (450 frases únicas en inglés católico tradicional, `0` solapamientos) publicados y verificados como **`English – 1 published`** en los 9 videos 4K.
 3. **Commit y tag `v1.0.0` + respaldo en la nube:** respaldar los masters `output/youtube_4k/` y `assets/` fuera del disco local y liberar `18.38 GB` locales.
 
 ## Prioridad media (reutilización del activo)

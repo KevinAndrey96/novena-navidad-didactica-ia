@@ -18,7 +18,7 @@ La serie completa **Novena de Aguinaldos 4K** (9 videos, ~178 minutos en total) 
 | **Ilustraciones y páginas 1080p** | ✅ Cerrado | 9 iglesias ancla únicas, **12/12 escenas únicas** de instrumentos musicales, páginas tipografiadas en homografía 3/4 (Pillow) |
 | **Animación IA** | ✅ Cerrado | **110 clips compuestos** (`animated 103% · pending 0` en [`ANIMATION_STATUS.md`](./ANIMATION_STATUS.md)) |
 | **Renders finales 4K UHD** | ✅ Cerrado | **9/9** en `output/youtube_4k/dia_1..9_4k.mp4` (`3840×2160` HEVC `hvc1`, `30 fps`, `AAC 48 kHz`, `8/8` capítulos, **`18.38 GB`** totales) |
-| **Publicación en YouTube** | ✅ **EN VIVO** | **9/9 `Public`**, playlist [`PLdapk0_TyBXw`](https://www.youtube.com/playlist?list=PLdapk0_TyBXw) (`Día 1 → Día 9`), `9/9` subtítulos, `9/9` comentarios fijados, `9/9` pantallas finales encadenadas, **`9/9` pistas alternativas «Sin voz / Lee la familia» (`Latín`, misma URL)** y **`9/9` YouTube Shorts `9:16` (`Public`, `0` claims, enlazados vía Related video)** |
+| **Publicación en YouTube** | ✅ **EN VIVO** | **9/9 `Public`**, playlist [`PLdapk0_TyBXw`](https://www.youtube.com/playlist?list=PLdapk0_TyBXw) (`Día 1 → Día 9`), `9/9` subtítulos ES + **`9/9` subtítulos EN publicados**, `9/9` comentarios fijados, `9/9` pantallas finales encadenadas, **`9/9` YouTube Shorts `9:16` (`Public`, `0` claims, `Related video` → 4K)** *(⚠️ verificar pista alternativa `Latín`: YouTube Studio reportó `Processing failed` en los 9)* |
 | **Portafolio GitHub y docs** | ✅ Listo local | `README.md`, `AGENTS.md`, `docs/ARCHITECTURE.md`, `docs/HOW_IT_WAS_MADE.md`, `docs/VOICES_AND_AUDIO.md`, cero PII/secretos |
 
 ---
