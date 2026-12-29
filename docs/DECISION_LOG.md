@@ -1437,3 +1437,14 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 **Decisión:** En lugar de subir 9 videos duplicados (riesgo YPP *Repetitious Content*), generar las 9 pistas estéreo `dia_1..9_sin_voz.m4a` (`48 kHz`, AAC `192k`, **`drift ±0.00 s`**, solo música + 12 gozos instrumentales vía `scripts/build_music_only_audio.py`) y subirlas sobre las **mismas 9 URLs** en `YouTube Studio → Languages → Audio` bajo el idioma **`Latín`** (ningún espectador en español/inglés lo tiene como predeterminado en Smart TV).
 
 **Instrucción en pantalla / descripciones:** `⚙️ Configuración → Pista de audio → Latín` (sin mención a IA).
+
+---
+
+## D-122 · 2026-12-29 · 9 YouTube Shorts verticales (`9:16`) con embudo `Related video` hacia 4K
+
+**Decisión:** Producir 9 Shorts verticales (`1080×1920`, `30 fps`, `23.7–30.0 s`, H.264 + AAC `48 kHz`) a partir de los assets canónicos ya aprobados (`$0` en créditos nuevos) usando `scripts/build_youtube_shorts.py`:
+- **Acto 1:** Iglesia ancla animada del día + narración `S1-06.mp3`.
+- **Acto 2:** Escena bíblica animada (`S4-01` / `D{N}-S4-01`) + tarjeta de reflexión familiar + narración `S4.07_2.mp3`.
+- **Acto 3:** 9 escenas únicas de familia cantando (`S6-13..S6-13i`) + `gozos_estribillo.mp3` + CTA con flecha dorada vectorial.
+
+**Publicación (`scripts/youtube_upload_shorts.py`):** 9/9 `Public` en `@KevinAndrey96`, `0` reclamos Content ID (`—`), excluidos de la playlist principal Smart TV `PLdapk0_TyBXw`, con **`Related video`** enlazando cada Short a su video completo 4K (`Día N Short → Día N 4K`) y separación estricta de audiencias (`D-120`: cero menciones a IA o GitHub en YouTube).

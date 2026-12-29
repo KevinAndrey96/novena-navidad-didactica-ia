@@ -46,4 +46,25 @@
   .venv/bin/python scripts/build_youtube_package.py
   ```
 - Estado persistido en [`assets/youtube/uploaded_state.json`](../assets/youtube/uploaded_state.json).
-- Scripts de automatización en Studio: `scripts/youtube_upload_studio.py` y `scripts/youtube_polish_and_subs.py`.
+- Scripts de automatización en Studio: `scripts/youtube_upload_studio.py`, `scripts/youtube_polish_and_subs.py` y `scripts/youtube_upload_shorts.py`.
+
+---
+
+## 4. Pipeline de YouTube Shorts (`9:16` → embudo a 4K)
+
+- **Generación (`scripts/build_youtube_shorts.py`):** 9 Shorts verticales `1080×1920` (`30 fps`, H.264 `yuv420p` `-crf 18`, AAC `48 kHz` `192k`, `23.7–30.0 s`) a partir de los assets canónicos ya aprobados (iglesia ancla + `S4-01` bíblico + 9 escenas únicas `S6-13..S6-13i` con `gozos_estribillo.mp3`, narraciones `S1-06` y `S4.07_2`, camas `bed_recogimiento*` alternadas).
+- **Zona segura Shorts:** todo texto y tarjetas viven en `x = 72..910, y = 240..1455` (encabezados centrados en `y = 250..505`, tarjeta inferior a la izquierda de los botones laterales y arriba de la píldora de *Related video*). Textos renderizados con Pillow RGBA + flecha dorada vectorial (sin emojis en Georgia para evitar *tofu*).
+- **Separación de playlists y audiencias (`D-120`):** los Shorts **NO** se agregan a la playlist principal `PLdapk0_TyBXw`; cada uno se vincula por **`Related video`** al episodio 4K correspondiente y mantiene metadatos 100% familiares (sin mención a IA ni GitHub).
+- **Subida y verificación (`scripts/youtube_upload_shorts.py`):** `No Made for Kids`, `Altered content: No`, `Español (Latinoamérica)`, `Education`, `0` reclamos Content ID (`—`) verificados antes de pasar a **`Public`**.
+
+| Día | Short público | Related video (4K) | Duración | Content ID |
+|---|---|---|---|---|
+| 1 | https://youtube.com/shorts/Lpkz1mp45gc | `4Szx5dj5brU` | `27.6 s` | `—` (`none`) |
+| 2 | https://youtube.com/shorts/P5q8Tcedlxc | `-GifloT-7vs` | `23.7 s` | `—` (`none`) |
+| 3 | https://youtube.com/shorts/cRDjKop2OIM | `58UXiPv1K_k` | `30.0 s` | `—` (`none`) |
+| 4 | https://youtube.com/shorts/gHEiBxwzg9g | `5MrJRuSk2TE` | `28.9 s` | `—` (`none`) |
+| 5 | https://youtube.com/shorts/pjJXncw32mc | `a6rIlMK3xYw` | `27.3 s` | `—` (`none`) |
+| 6 | https://youtube.com/shorts/zuhsB1pqtso | `jW3HzC0Qhss` | `26.2 s` | `—` (`none`) |
+| 7 | https://youtube.com/shorts/OPbYR4XX-zg | `L-GA3mbwoiw` | `24.6 s` | `—` (`none`) |
+| 8 | https://youtube.com/shorts/s-SVTq7dbdU | `Lj9z6-CI4QE` | `25.7 s` | `—` (`none`) |
+| 9 | https://youtube.com/shorts/tIJ-Uh5bii0 | `ZMvKzOS0j2c` | `25.3 s` | `—` (`none`) |

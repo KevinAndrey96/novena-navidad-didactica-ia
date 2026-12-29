@@ -11,7 +11,7 @@ La **v1.0.0** (los 9 videos en 4K UHD con 4 voces, 12 estribillos únicos, 0 rec
 
 ## Prioridad media (reutilización del activo)
 4. **Libro infantil ilustrado imprimible (PDF):** compilar las páginas ya tipografiadas (`1920×1080`) con márgenes de imprenta para descargar o imprimir en familia.
-5. **Clips cortos (YouTube Shorts / Reels / TikTok):** extraer momentos de 30–60 s (p. ej. la iglesia ancla + la pregunta de reflexión diaria) que dirijan tráfico a la playlist `PLdapk0_TyBXw`.
+5. ~~**Clips cortos (YouTube Shorts / Reels / TikTok):**~~ ✅ **COMPLETADA (2026-12-29)** — 9/9 YouTube Shorts verticales `1080×1920` (`23.7–30.0 s`, `0` reclamos Content ID) publicados en `@KevinAndrey96` con **`Related video`** apuntando directamente al episodio completo 4K correspondiente (fuera de `PLdapk0_TyBXw`).
 6. **Automatización anual pre-temporada:** script de verificación previa al 16 de diciembre (chequeo de `0` reclamos Content ID, estado de la playlist y post comunitario).
 
 ## Deuda técnica menor heredada

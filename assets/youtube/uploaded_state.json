@@ -162,5 +162,115 @@
       "claims": "none",
       "music_only_audio_track": "Latin"
     }
+  },
+  "shorts": {
+    "1": {
+      "day": 1,
+      "video_id": "Lpkz1mp45gc",
+      "url": "https://youtu.be/Lpkz1mp45gc",
+      "shorts_url": "https://youtube.com/shorts/Lpkz1mp45gc",
+      "title": "Novena de Aguinaldos Día 1 | El Verbo Eterno #Shorts",
+      "related_video_id": "4Szx5dj5brU",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:06:58+00:00"
+    },
+    "2": {
+      "day": 2,
+      "video_id": "P5q8Tcedlxc",
+      "url": "https://youtu.be/P5q8Tcedlxc",
+      "shorts_url": "https://youtube.com/shorts/P5q8Tcedlxc",
+      "title": "Novena de Aguinaldos Día 2 | El Sí de María #Shorts",
+      "related_video_id": "-GifloT-7vs",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:10:15+00:00"
+    },
+    "3": {
+      "day": 3,
+      "video_id": "cRDjKop2OIM",
+      "url": "https://youtu.be/cRDjKop2OIM",
+      "shorts_url": "https://youtube.com/shorts/cRDjKop2OIM",
+      "title": "Novena de Aguinaldos Día 3 | El Niño Jesús: Alma y Cuerpo #Shorts",
+      "related_video_id": "58UXiPv1K_k",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:11:21+00:00"
+    },
+    "4": {
+      "day": 4,
+      "video_id": "gHEiBxwzg9g",
+      "url": "https://youtu.be/gHEiBxwzg9g",
+      "shorts_url": "https://youtube.com/shorts/gHEiBxwzg9g",
+      "title": "Novena de Aguinaldos Día 4 | La Oración del Niño Jesús #Shorts",
+      "related_video_id": "5MrJRuSk2TE",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:12:27+00:00"
+    },
+    "5": {
+      "day": 5,
+      "video_id": "pjJXncw32mc",
+      "url": "https://youtu.be/pjJXncw32mc",
+      "shorts_url": "https://youtube.com/shorts/pjJXncw32mc",
+      "title": "Novena de Aguinaldos Día 5 | La Espera de María #Shorts",
+      "related_video_id": "a6rIlMK3xYw",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:13:31+00:00"
+    },
+    "6": {
+      "day": 6,
+      "video_id": "zuhsB1pqtso",
+      "url": "https://youtu.be/zuhsB1pqtso",
+      "shorts_url": "https://youtube.com/shorts/zuhsB1pqtso",
+      "title": "Novena de Aguinaldos Día 6 | El Censo y Belén #Shorts",
+      "related_video_id": "jW3HzC0Qhss",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:14:51+00:00"
+    },
+    "7": {
+      "day": 7,
+      "video_id": "OPbYR4XX-zg",
+      "url": "https://youtu.be/OPbYR4XX-zg",
+      "shorts_url": "https://youtube.com/shorts/OPbYR4XX-zg",
+      "title": "Novena de Aguinaldos Día 7 | El Viaje a Belén #Shorts",
+      "related_video_id": "L-GA3mbwoiw",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:15:42+00:00"
+    },
+    "8": {
+      "day": 8,
+      "video_id": "s-SVTq7dbdU",
+      "url": "https://youtu.be/s-SVTq7dbdU",
+      "shorts_url": "https://youtube.com/shorts/s-SVTq7dbdU",
+      "title": "Novena de Aguinaldos Día 8 | Sin Posada en Belén #Shorts",
+      "related_video_id": "Lj9z6-CI4QE",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:16:31+00:00"
+    },
+    "9": {
+      "day": 9,
+      "video_id": "tIJ-Uh5bii0",
+      "url": "https://youtu.be/tIJ-Uh5bii0",
+      "shorts_url": "https://youtube.com/shorts/tIJ-Uh5bii0",
+      "title": "Novena de Aguinaldos Día 9 | La Noche de Navidad #Shorts",
+      "related_video_id": "ZMvKzOS0j2c",
+      "related_linked": true,
+      "visibility": "public",
+      "claims": "none",
+      "saved_at": "2026-12-29T23:17:20+00:00"
+    }
   }
 }

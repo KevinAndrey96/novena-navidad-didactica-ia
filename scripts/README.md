@@ -1,6 +1,6 @@
 # Scripts activos (`scripts/`)
 
-Catálogo de los **48 scripts activos** del pipeline v1.0, organizados por capa arquitectónica.  
+Catálogo de los **50 scripts activos** del pipeline v1.0, organizados por capa arquitectónica.  
 Los scripts antiguos o de un solo uso ya reemplazados viven en [`legacy/`](./legacy/README.md).
 
 > **Entorno Python:** `.venv/bin/python` (Pillow + NumPy + SciPy).  
@@ -84,7 +84,9 @@ Los scripts antiguos o de un solo uso ya reemplazados viven en [`legacy/`](./leg
 | `build_animation_gallery.py` | `.venv/bin/python scripts/build_animation_gallery.py` | Genera `output/galeria_animaciones.html` (aprobar/rehacer clips y elegir bucle). |
 | `build_preview.py` | `.venv/bin/python scripts/build_preview.py` | Genera tablero central `output/preview.html` con ambas galerías embebidas. |
 | `build_youtube_package.py` | `.venv/bin/python scripts/build_youtube_package.py` | Genera `assets/youtube/publish.json`, `UPLOAD_GUIDE.md`, miniaturas `1280×720` y subtítulos `.srt` sincronizados (`0` solapamientos). |
+| `build_youtube_shorts.py` | `.venv/bin/python scripts/build_youtube_shorts.py` | Renderiza los 9 YouTube Shorts verticales `9:16` (`1080×1920`, `30 fps`, `23.7–30.0 s`) con overlays Pillow en zona segura Shorts y genera `assets/youtube/shorts_publish.json`. |
 | `youtube_upload_studio.py` | `browser-use < scripts/youtube_upload_studio.py` | Sube videos 4K a YouTube Studio en modo borrador/oculto con pestaña limpia por día. |
 | `youtube_polish_and_subs.py` | `browser-use < scripts/youtube_polish_and_subs.py` | Aplica metadatos SEO, `No Made for Kids`, idioma, categoría, verifica `0` Content ID y sube subtítulos `.srt`. |
+| `youtube_upload_shorts.py` | `DAYS=1..9 browser-use < scripts/youtube_upload_shorts.py` | Sube Shorts, vincula `Related video` al episodio 4K correspondiente, verifica `0` Content ID y publica en `@KevinAndrey96`. |
 | `package_assets.py` | `.venv/bin/python scripts/package_assets.py --out <dir> --tag v1.0.0` | Empaqueta los assets exactos de runtime (excluyendo `*_bak*`, crudos y temporales) en `.tar.gz` < 1.9 GiB + `SHA256SUMS.txt` + manifiesto para el Release privado. |
 | `fetch_assets.py` | `.venv/bin/python scripts/fetch_assets.py` | Descarga desde el Release privado (`ASSETS_REPO` en `.env`), valida `SHA-256`, extrae de forma segura en `assets/` y ejecuta `validate.py --sync`. |
