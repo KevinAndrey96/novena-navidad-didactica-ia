@@ -1,0 +1,36 @@
+name: Validate Project
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Syntax check Python scripts
+        run: python -m py_compile scripts/*.py scripts/legacy/*.py
+
+      - name: Validate storyboards, timings, and sync
+        run: python scripts/validate.py
+
+      - name: Check for accidental secrets or personal emails
+        run: |
+          if git grep -nE "(@gmail\.com|sk_[a-zA-Z0-9]{15,}|AIza[0-9A-Za-z_-]{20,})" -- ':!.github/workflows/validate.yml'; then
+            echo "::error::Potential secret or personal email detected in tracked files."
+            exit 1
+          fi
+          echo "OK: 0 secrets or personal emails detected."
