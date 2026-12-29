@@ -73,6 +73,7 @@ Los scripts antiguos o de un solo uso ya reemplazados viven en [`legacy/`](./leg
 | `render_counter_frames.py` | `.venv/bin/python scripts/render_counter_frames.py` | Genera 50 fotogramas y `lector_azar_counter.mp4` (`1920×1080`, `30 fps`, sorteo 1–50 para YouTube). |
 | `render_full_day.py` | `.venv/bin/python scripts/render_full_day.py --day N` | **Motor principal de render:** ensambla los 8 bloques activos, superpone overlays PNG (HUD, karaoke, tarjetas), mezcla voces (−14 LUFS) + música alternada (`recogimiento_alt.wav`, ducking −20…−25 dB) y embebe capítulos MP4. |
 | `export_youtube_4k.py` | `.venv/bin/python scripts/export_youtube_4k.py --all` | Escala masters 1080p a **4K UHD (`3840×2160` HEVC `hvc1`)** con `lanczos + unsharp` acelerado por hardware (**Apple Silicon `hevc_videotoolbox`**), audio copy y `+faststart`. |
+| `build_music_only_audio.py` | `.venv/bin/python scripts/build_music_only_audio.py --all` | Genera las 9 pistas estéreo alternativas **«Sin voz / Lee la familia»** (solo música + 12 gozos, `drift ±0.00 s`) para subirlas en la **misma URL** de YouTube (`Languages → Audio → Latín`). |
 
 ## 6. Visores QA, paquete YouTube y publicación
 

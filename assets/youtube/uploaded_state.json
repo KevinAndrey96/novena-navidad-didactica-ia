@@ -23,7 +23,8 @@
       "saved_visibility": true,
       "claims": "none",
       "language": "Spanish (Latin America)",
-      "category": "Education"
+      "category": "Education",
+      "music_only_audio_track": "Latin"
     },
     "2": {
       "day": 2,
@@ -39,7 +40,8 @@
       "saved_at": "2026-12-29T19:03:10+00:00",
       "language": "Spanish (Latin America)",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "3": {
       "day": 3,
@@ -55,7 +57,8 @@
       "saved_at": "2026-12-29T19:04:08+00:00",
       "language": "partial",
       "category": "unknown",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "4": {
       "day": 4,
@@ -71,7 +74,8 @@
       "saved_at": "2026-12-29T19:21:58+00:00",
       "language": "partial",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "5": {
       "day": 5,
@@ -87,7 +91,8 @@
       "saved_at": "2026-12-29T19:27:35+00:00",
       "language": "partial",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "6": {
       "day": 6,
@@ -103,7 +108,8 @@
       "saved_at": "2026-12-29T19:28:13+00:00",
       "language": "partial",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "7": {
       "day": 7,
@@ -119,7 +125,8 @@
       "saved_at": "2026-12-29T19:30:50+00:00",
       "language": "partial",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "8": {
       "day": 8,
@@ -135,7 +142,8 @@
       "saved_at": "2026-12-29T19:31:28+00:00",
       "language": "partial",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     },
     "9": {
       "day": 9,
@@ -151,7 +159,8 @@
       "saved_at": "2026-12-29T19:32:35+00:00",
       "language": "partial",
       "category": "Education",
-      "claims": "none"
+      "claims": "none",
+      "music_only_audio_track": "Latin"
     }
   }
 }

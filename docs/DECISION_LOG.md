@@ -1429,3 +1429,11 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 ## D-120 · 2026-12-29 · Portafolio IA en GitHub (`novena-navidad-didactica-ia`) con YouTube 100% familiar
 
 **Decisión:** Renombrar el repositorio público a `KevinAndrey96/novena-navidad-didactica-ia` (manteniendo el backup privado en `KevinAndrey96/novena-navidad-assets`), actualizar `docs/media/social_preview.jpg` con branding bilingüe de portafolio IA y añadir los 5 topics SEO en español (20/20). **Regla estricta de separación de audiencias:** GitHub actúa como portafolio técnico IA y enlaza unidireccionalmente hacia YouTube; **YouTube (`@KevinAndrey96`, playlist `PLdapk0_TyBXw` y los 9 videos) se mantiene 100% familiar y tradicional, sin mencionar IA ni enlazar al repositorio.**
+
+---
+
+## D-121 · 2026-12-29 · Pista de audio alternativa «Sin voz / Lee la familia» (Multi-Language Audio → `Latín`)
+
+**Decisión:** En lugar de subir 9 videos duplicados (riesgo YPP *Repetitious Content*), generar las 9 pistas estéreo `dia_1..9_sin_voz.m4a` (`48 kHz`, AAC `192k`, **`drift ±0.00 s`**, solo música + 12 gozos instrumentales vía `scripts/build_music_only_audio.py`) y subirlas sobre las **mismas 9 URLs** en `YouTube Studio → Languages → Audio` bajo el idioma **`Latín`** (ningún espectador en español/inglés lo tiene como predeterminado en Smart TV).
+
+**Instrucción en pantalla / descripciones:** `⚙️ Configuración → Pista de audio → Latín` (sin mención a IA).

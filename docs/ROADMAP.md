@@ -5,7 +5,7 @@ La **v1.0.0** (los 9 videos en 4K UHD con 4 voces, 12 estribillos únicos, 0 rec
 ---
 
 ## Prioridad alta (alto impacto, bajo riesgo)
-1. **Pista de audio alternativa «Solo música / Lee la familia» en la misma URL:** aprovechar el soporte multi-audio de YouTube (`Languages → Audio`) para adjuntar una mezcla sin voz narrada sobre las **mismas 9 URLs existentes** (conserva horas de reproducción y evita *Repetitious Content*).
+1. ~~**Pista de audio alternativa «Solo música / Lee la familia» en la misma URL:**~~ ✅ **COMPLETADA (2026-12-29)** — 9/9 pistas `drift ±0.00 s` subidas bajo **`Latín`** en YouTube Studio (`⚙️ Configuración → Pista de audio → Latín`).
 2. **Subtítulos multilingües (inglés / bilingüe):** traducir `assets/youtube/subtitles/dia_1..9.srt` para llegar a diáspora hispana y familias bilingües.
 3. **Commit y tag `v1.0.0` + respaldo en la nube:** respaldar los masters `output/youtube_4k/` y `assets/` fuera del disco local y liberar `18.38 GB` locales.
 

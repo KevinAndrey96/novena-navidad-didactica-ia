@@ -5,6 +5,9 @@
 ## Playlist oficial
 - **Título:** Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 - **Descripción:** Novena de Aguinaldos completa, del Día 1 al Día 9, narrada con voz familiar y gozos con letra en pantalla en 4K. Diseñada para rezar en familia cada Navidad desde Smart TV o celular: incluye Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración tradicional, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús, Misión del día, capítulos navegables y música original.
+
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
 - **Visibilidad:** Pública · **Orden:** Día 1 → Día 9
 
 ## Checklist obligatorio por video
@@ -48,6 +51,9 @@ Capítulos:
 19:19 Compartir y cierre
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
+
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
 
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
@@ -94,6 +100,9 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
+
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
 
@@ -138,6 +147,9 @@ Capítulos:
 19:46 Compartir y cierre
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
+
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
 
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
@@ -184,6 +196,9 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
+
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
 
@@ -228,6 +243,9 @@ Capítulos:
 19:49 Compartir y cierre
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
+
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
 
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
@@ -274,6 +292,9 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
+
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
 
@@ -318,6 +339,9 @@ Capítulos:
 18:29 Compartir y cierre
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
+
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
 
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
@@ -364,6 +388,9 @@ Capítulos:
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
 
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
+
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```
 
@@ -408,6 +435,9 @@ Capítulos:
 19:55 Compartir y cierre
 
 Playlist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K
+
+📖 ¿Prefieren leer la novena en familia (sin voz narrada)?
+Toca ⚙️ Configuración → Pista de audio → Latín (solo música instrumental y gozos para que ustedes lean en pantalla).
 
 #NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia
 ```

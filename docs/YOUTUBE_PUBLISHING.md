@@ -31,7 +31,8 @@
 - **Altered content:** `No` (ilustración estilizada claramente no fotorrealista).
 - **Idioma y categoría:** `Español (Latinoamérica)` · `Education`.
 - **Calidad 4K UHD (`3840×2160` HEVC):** desbloquea codificación **VP9 / AV1** de YouTube para mayor nitidez en Smart TV.
-- **Una sola URL por día:** no duplicar videos «con voz» y «sin voz» como URLs separadas (protege contra rechazo YPP por *Repetitious Content* y concentra las horas de visualización).
+- **Una sola URL por día + pista alternativa «Sin voz»:** no se duplican videos; los **9/9 videos** incluyen una segunda pista de audio solo música + 12 gozos bajo **`Latín`** (`⚙️ Configuración → Pista de audio → Latín`), generada con `scripts/build_music_only_audio.py` (`drift ±0.00 s`).
+- **Canal 100% familiar:** **`@KevinAndrey96`** (`Kevin Andrey`) no menciona IA ni enlaza al repositorio GitHub; el portafolio técnico vive separado en `novena-navidad-didactica-ia`.
 - **Miniaturas:** `1280×720` (`200–225 KB`, resolución máxima nativa `maxresdefault.jpg` de YouTube).
 - **Capítulos navegables:** `8` capítulos reales desde `00:00` en cada descripción.
 - **Audio 100% original:** **`0` reclamos Content ID** en los 9 videos (sin mid-rolls forzados durante la oración).

@@ -81,6 +81,11 @@ Todas las camas musicales y cierres son **composiciones instrumentales originale
 ### Resultado en YouTube Content ID
 Los **9/9 videos publicados en 4K** pasaron el chequeo completo de YouTube Studio con **`0` reclamos (`—`)**, eliminando el riesgo de anuncios automáticos indeseados (mid-rolls) en medio de las oraciones y habilitando el camino limpio hacia la monetización (YPP).
 
+### Pista alternativa «Sin voz / Lee la familia» (Multi-Language Audio en la misma URL)
+- Los **9/9 videos** incluyen una **segunda pista de audio solo instrumental + 12 gozos** (`drift ±0.00 s`), generada por [`scripts/build_music_only_audio.py`](../scripts/build_music_only_audio.py) y cargada en `YouTube Studio → Languages → Audio` bajo el idioma **`Latín`** (elegido porque ningún espectador en español/inglés lo tiene como idioma predeterminado en Smart TV).
+- **Cómo activarla al ver el video:** `⚙️ Configuración → Pista de audio → Latín`.
+- **100% YPP-safe:** cero videos duplicados; las horas de visualización se concentran en **1 sola URL por día**.
+
 ---
 
 ## 5. Estándares de mezcla para sala / Smart TV

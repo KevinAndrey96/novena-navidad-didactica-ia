@@ -95,7 +95,7 @@ Official Public Playlist (ordered **Día 1 → Día 9**): **[Novena de Aguinaldo
 | **Cloned Family Voices** | **4 voices** (ElevenLabs v4) with **SHA-256 clip deduplication** & real audio retiming |
 | **Typography Accuracy** | **0 AI text hallucinations** (text typeset via Pillow + 3/4 homography + `multiply` blend) |
 | **YouTube SEO & Readiness** | **72 chapters** (`8/video` from `00:00`) · **9 `.srt` files** · **9 pinned comments** · **9 chained end screens** |
-| **Copyright / Monetization** | **`0` Content ID claims** · `No Made for Kids` · `1 URL/day` YPP-safe strategy |
+| **Copyright / Monetization** | **`0` Content ID claims** · `No Made for Kids` · `1 URL/day` + **9/9 music-only alternate audio tracks (`Latín`)** |
 | **Schema & Timing Validation** | **`0 errors · 0 warnings`** (`scripts/validate.py --sync`) |
 | **Production Timeline** | **13 days** (Dec 17 – Dec 29, 2026) |
 
