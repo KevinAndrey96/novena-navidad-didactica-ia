@@ -1,0 +1,768 @@
+{
+  "section": "S7",
+  "block": 7,
+  "title": "Oración al Niño Jesús",
+  "hud": "NIÑO JESÚS",
+  "total_s": 108.39,
+  "parts": [
+    {
+      "id": "7.1",
+      "name": "Apertura",
+      "scope": "común",
+      "purpose": "Se pasa al Niño Jesús con un primer plano del pesebre.",
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "shots": [
+        "S7.01"
+      ]
+    },
+    {
+      "id": "7.2",
+      "name": "La oración",
+      "scope": "común",
+      "purpose": "Cuatro páginas del libro.",
+      "start_s": 3.0,
+      "end_s": 63.0,
+      "shots": [
+        "S7.02"
+      ]
+    },
+    {
+      "id": "7.3",
+      "name": "Tres Glorias",
+      "scope": "común",
+      "purpose": "La voz abre cada Gloria y la familia responde.",
+      "start_s": 63.0,
+      "end_s": 93.0,
+      "shots": [
+        "S7.06"
+      ]
+    },
+    {
+      "id": "7.4",
+      "name": "Peticiones",
+      "scope": "común",
+      "purpose": "Dos o tres voluntarios dicen una petición breve.",
+      "start_s": 93.0,
+      "end_s": 108.39,
+      "shots": [
+        "S7.09"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S7.01",
+      "img": "S7-01",
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "motion": "zoom_in",
+      "what": "Primer plano del Niño Jesús en el pesebre. Letrero «NIÑO JESÚS».",
+      "sound": "Música suave y cálida.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Oración al Niño Jesús."
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Oración al Niño Jesús"
+        }
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S7.02",
+      "img": "S7-02",
+      "start_s": 3.0,
+      "end_s": 63.0,
+      "motion": "slow_drift",
+      "what": "Oración al Niño Jesús en 2 páginas ilustradas. La 1 termina en «nuestra miseria» (el Niño en el pesebre). La 2 empieza en «Ayúdanos» (el Niño despierto bendiciendo, bajo la luz de la estrella).",
+      "sound": "Voz cálida y pausada; música suave.",
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Acuérdate, ¡oh dulcísimo Niño Jesús!, que dijiste a la venerable Margarita del Santísimo Sacramento, y en persona suya a todos tus devotos, estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente: «Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado». Llenos de confianza en ti, oh Jesús, que eres la misma verdad, venimos a presentarte toda nuestra miseria."
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Acuérdate, ¡oh dulcísimo Niño Jesús!, que dijiste a la venerable Margarita del Santísimo Sacramento, y en persona suya a todos tus devotos, estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente:"
+        },
+        {
+          "at": 2.0,
+          "kind": "familia",
+          "text": "La familia acompaña en voz baja"
+        },
+        {
+          "at": 17.3,
+          "kind": "narracion",
+          "text": "«Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado». Llenos de confianza en ti, oh Jesús, que eres la misma verdad, venimos a presentarte toda nuestra miseria. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada."
+        },
+        {
+          "at": 18.3,
+          "kind": "familia",
+          "text": "Sigue la lectura"
+        },
+        {
+          "at": 30.8,
+          "kind": "libro",
+          "title": "",
+          "text": "Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada. Concédenos, por los méritos de tu encarnación y de tu infancia, la gracia de la cual necesitamos tanto. Nos entregamos a ti, ¡oh Niño omnipotente!, seguros de que no quedará frustrada nuestra esperanza, y de que, en virtud de tu divina promesa, acogerás y responderás favorablemente nuestra súplica. Amén."
+        },
+        {
+          "at": 37.2,
+          "kind": "narracion",
+          "text": "Concédenos, por los méritos de tu encarnación y de tu infancia, la gracia de la cual necesitamos tanto. Nos entregamos a ti, ¡oh Niño omnipotente!, seguros de que no quedará frustrada nuestra esperanza, y de que, en virtud de tu divina promesa, acogerás y responderás favorablemente nuestra súplica. Amén."
+        },
+        {
+          "at": 38.2,
+          "kind": "familia",
+          "text": "Sigue la lectura"
+        },
+        {
+          "at": 50.0,
+          "kind": "familia",
+          "text": "Sigue la lectura"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "merged": [
+        "S7.02",
+        "S7.03",
+        "S7.04",
+        "S7.05"
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S7.06",
+      "img": "S3-05",
+      "start_s": 63.0,
+      "end_s": 93.0,
+      "motion": "zoom_in",
+      "what": "Gloria 1 de 3. (plano continuo, el texto cambia de página sin cambiar la ilustración) Ilustración del libro: el Niño dormido en el pesebre.",
+      "sound": "Voz y coro; música muy suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gloria · 1/3"
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo.\nComo era en un principio, ahora y siempre, por los siglos de los siglos. Amén."
+        },
+        {
+          "at": 6.0,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 6.0,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        },
+        {
+          "at": 10.0,
+          "kind": "pantalla",
+          "text": "Gloria · 2/3"
+        },
+        {
+          "at": 11.0,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 16.0,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 16.0,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        },
+        {
+          "at": 20.0,
+          "kind": "pantalla",
+          "text": "Gloria · 3/3"
+        },
+        {
+          "at": 21.0,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 26.0,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 26.0,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "merged": [
+        "S7.06",
+        "S7.07",
+        "S7.08"
+      ],
+      "book": true,
+      "left_page_box": [
+        0.16,
+        0.15,
+        0.3,
+        0.7
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S7.09",
+      "img": "S7-03",
+      "start_s": 93.0,
+      "end_s": 108.39,
+      "motion": "slow_drift",
+      "what": "La familia reunida frente al pesebre; el niño habla en voz baja. Al final, invocación a la Santísima Trinidad.",
+      "sound": "Silencio con música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+        },
+        {
+          "at": 5.01,
+          "kind": "familia",
+          "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+        },
+        {
+          "at": 5.71,
+          "kind": "pantalla",
+          "text": "Escúchanos, Niño Jesús"
+        },
+        {
+          "at": 8.71,
+          "kind": "narracion",
+          "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+        },
+        {
+          "at": 8.71,
+          "kind": "pantalla",
+          "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+        },
+        {
+          "at": 8.71,
+          "kind": "familia",
+          "text": "Todos hacen la señal de la cruz"
+        }
+      ],
+      "speaker": "kevin_andrey"
+    }
+  ],
+  "day_variants": {
+    "1": {
+      "note": "Día 1: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.0
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 5.01,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 5.71,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 8.71,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 15.39
+        }
+      }
+    },
+    "3": {
+      "note": "Día 3: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.0
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 5.01,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 5.71,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 8.71,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 15.39
+        }
+      }
+    },
+    "4": {
+      "note": "Día 4: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.0
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 5.01,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 5.71,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 8.71,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 15.39
+        }
+      }
+    },
+    "5": {
+      "note": "Día 5: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.19
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 6.13,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 6.83,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 9.83,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 9.83,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 9.83,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 16.82
+        }
+      }
+    },
+    "6": {
+      "note": "Día 6: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.0
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 5.01,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 5.71,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 8.71,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 15.39
+        }
+      }
+    },
+    "7": {
+      "note": "Día 7: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.19
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 6.13,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 6.83,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 9.83,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 9.83,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 9.83,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 16.82
+        }
+      }
+    },
+    "8": {
+      "note": "Día 8: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.0
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 5.01,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 5.71,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 8.71,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 8.71,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 15.39
+        }
+      }
+    },
+    "9": {
+      "note": "Día 9: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S7.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • NIÑO JESÚS»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Oración al Niño Jesús."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Oración al Niño Jesús"
+            }
+          ],
+          "duration_s": 3.19
+        },
+        "S7.09": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ahora, cada uno puede decirle algo al Niño Jesús: una petición breve."
+            },
+            {
+              "at": 6.13,
+              "kind": "familia",
+              "text": "Dos o tres voluntarios hacen una petición; los demás responden: «Escúchanos, Niño Jesús»"
+            },
+            {
+              "at": 6.83,
+              "kind": "pantalla",
+              "text": "Escúchanos, Niño Jesús"
+            },
+            {
+              "at": 9.83,
+              "kind": "narracion",
+              "text": "Terminamos como empezamos. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 9.83,
+              "kind": "pantalla",
+              "text": "En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+            },
+            {
+              "at": 9.83,
+              "kind": "familia",
+              "text": "Todos hacen la señal de la cruz"
+            }
+          ],
+          "duration_s": 16.82
+        }
+      }
+    }
+  }
+}

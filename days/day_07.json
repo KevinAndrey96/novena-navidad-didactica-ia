@@ -1,0 +1,64 @@
+{
+  "day": 7,
+  "title": "El viaje a Belén",
+  "theme": "El viaje a Belén muestra la humildad y la obediencia del Niño Jesús.",
+  "cierre_narration_es": "Hasta mañana, en el día ocho de la novena.",
+  "assets": {
+    "image": "assets/dia_7/escena_04_consideracion.png",
+    "video": "assets/dia_7/escena_04_consideracion.mp4",
+    "narration": "assets/dia_7/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_7/narration_09_cierre.mp3",
+    "status": "pending",
+    "enunciado": "assets/dia_7/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_7/book_pages_hd/D7-S1-06.png",
+    "libro_dia_video": "assets/dia_7/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "Representémonos el viaje de María y José hacia Belén, llevando consigo, aún no nacido, al creador del universo hecho hombre. Contemplemos la humildad y la obediencia de ese Divino Niño, que aunque de raza judía y habiendo amado durante siglos a su pueblo con una predilección inexplicable, obedece así a un príncipe extranjero que forma el censo de población de su provincia, como si hubiese para él en esa circunstancia algo que le halagase, y quisiera apresurarse a aprovechar la ocasión de hacerse empadronar, oficial y auténticamente, como súbdito en el momento en que venía al mundo. El anhelo de José, la expectativa de María, son cosas que no puede expresar el lenguaje humano. El Padre Eterno se halla, si nos es lícito emplear esta expresión, adorablemente impaciente por dar a su hijo único al mundo y verle ocupar su puesto entre las criaturas visibles. El Espíritu Santo arde en deseos de presentar a la luz del día esa santa humanidad, que él mismo ha formado con divino esmero.",
+    "on_screen_text": [
+      "Día 7",
+      "El viaje a Belén"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Basílica del Voto Nacional de Quito al anochecer"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "María y José caminan hacia Belén con el Niño aún no nacido"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "El camino humilde sigue entre colinas al atardecer"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of Mary on a donkey and Joseph walking a hilly road toward Bethlehem at late afternoon, humble and calm, warm dust light, no text",
+    "video_prompt": "Slow lateral move following Mary on a donkey and Joseph walking a hilly road, warm late-afternoon light, gentle dust",
+    "church_anchor_id": "ec_quito_basilica",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "ec_quito_basilica",
+    "name": "Basílica del Voto Nacional",
+    "city": "Quito",
+    "country": "EC",
+    "image": "assets/common/churches/ec_quito_basilica.png",
+    "video": "assets/common/churches/ec_quito_basilica.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.7",
+  "family_question": "El viaje a Belén fue largo y humilde. ¿Qué esfuerzo pequeño podemos hacer hoy por alguien de la casa?",
+  "enunciado": "Día 7: El viaje a Belén",
+  "resumen_una_frase": "María y José viajan a Belén llevando al creador del universo, todavía no nacido.",
+  "enunciado_narration_es": "Día 7. El viaje a Belén. María y José viajan a Belén llevando al creador del universo, todavía no nacido.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing Mary on a donkey and Joseph on the road to Bethlehem. Warm light, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; the road illustration shifts softly; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.7",
+  "narration_es": "Representémonos el viaje de María y José hacia Belén, llevando consigo, aún no nacido, al creador del universo hecho hombre. Contemplemos la humildad y la obediencia de ese Divino Niño, que aunque de raza judía y habiendo amado durante siglos a su pueblo con una predilección inexplicable, obedece así a un príncipe extranjero que forma el censo de población de su provincia, como si hubiese para él en esa circunstancia algo que le halagase, y quisiera apresurarse a aprovechar la ocasión de hacerse empadronar, oficial y auténticamente, como súbdito en el momento en que venía al mundo. El anhelo de José, la expectativa de María, son cosas que no puede expresar el lenguaje humano. El Padre Eterno se halla, si nos es lícito emplear esta expresión, adorablemente impaciente por dar a su hijo único al mundo y verle ocupar su puesto entre las criaturas visibles. El Espíritu Santo arde en deseos de presentar a la luz del día esa santa humanidad, que él mismo ha formado con divino esmero."
+}

@@ -1,0 +1,57 @@
+{
+  "section": "S2",
+  "block": 2,
+  "title": "Lector al azar",
+  "hud": "LECTOR AL AZAR",
+  "total_s": 16.0,
+  "parts": [
+    {
+      "id": "2.1",
+      "name": "Lector al azar",
+      "scope": "común",
+      "purpose": "Quitado: ya no se sortea quién lee con un número del 1 al 50.",
+      "start_s": 0.0,
+      "end_s": 16.0,
+      "shots": [
+        "S2.01"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S2.01",
+      "img": "S2-03",
+      "start_s": 0.0,
+      "end_s": 16.0,
+      "motion": "static",
+      "counter_mode": "run",
+      "what": "Plano único sin libro: números 1–50 corriendo en el medallón desde el segundo 0 mientras la tarjeta y la voz explican la regla.",
+      "sound": "Tic-tac alegre y música navideña suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • LECTOR AL AZAR» · contador 1–50 corriendo desde el inicio"
+        },
+        {
+          "at": 0.0,
+          "kind": "reflexion",
+          "title": "¿Quién lee hoy?",
+          "text": "Cada persona elige un número del 1 al 50.\nPausen el video: lee quien eligió\nel número más cercano."
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Elijamos quién lee hoy. Cada persona elige un número del uno al cincuenta y pausa el video. Lee quien eligió el número más cercano al que quede en pantalla."
+        },
+        {
+          "at": 3.0,
+          "kind": "familia",
+          "text": "Pausen el video; el número congelado en el medallón es el número meta"
+        }
+      ],
+      "speaker": "kevin_andrey"
+    }
+  ],
+  "omit_from_day": true
+}

@@ -1,0 +1,1409 @@
+{
+  "section": "S6",
+  "block": 6,
+  "title": "Gozos",
+  "hud": "GOZOS",
+  "total_s": 467.26,
+  "parts": [
+    {
+      "id": "6.1",
+      "name": "Presentación de los Gozos",
+      "scope": "común",
+      "purpose": "Se explica que después de cada gozo se canta el estribillo y se pasa el libro a otra persona.",
+      "start_s": 0.0,
+      "end_s": 13.0,
+      "shots": [
+        "S6.01"
+      ]
+    },
+    {
+      "id": "6.2",
+      "name": "Gozos 1 a 4",
+      "scope": "común",
+      "purpose": "Cada gozo: lectura (página izquierda) con su ilustración animada y estribillo cantado.",
+      "start_s": 13.0,
+      "end_s": 163.18,
+      "shots": [
+        "S6.03",
+        "S6.04",
+        "S6.05",
+        "S6.06",
+        "S6.07",
+        "S6.08",
+        "S6.09",
+        "S6.10"
+      ]
+    },
+    {
+      "id": "6.3",
+      "name": "Gozos 5 a 8",
+      "scope": "común",
+      "purpose": "Cada gozo: lectura (página izquierda) con su ilustración animada y estribillo cantado.",
+      "start_s": 163.18,
+      "end_s": 317.41,
+      "shots": [
+        "S6.11",
+        "S6.12",
+        "S6.13",
+        "S6.14",
+        "S6.15",
+        "S6.16",
+        "S6.17",
+        "S6.18"
+      ]
+    },
+    {
+      "id": "6.4",
+      "name": "Gozos 9 a 12",
+      "scope": "común",
+      "purpose": "Cada gozo: lectura (página izquierda) con su ilustración animada y estribillo cantado.",
+      "start_s": 317.41,
+      "end_s": 467.26,
+      "shots": [
+        "S6.19",
+        "S6.20",
+        "S6.21",
+        "S6.22",
+        "S6.23",
+        "S6.24",
+        "S6.25",
+        "S6.26"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S6.01",
+      "img": "S6-00",
+      "start_s": 0.0,
+      "end_s": 13.0,
+      "motion": "zoom_in",
+      "what": "La familia lista para cantar alrededor del pesebre. Letrero «GOZOS».",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • GOZOS»"
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Ahora los gozos. Empieza a leer una persona al azar; después de cada gozo cantamos todos juntos el estribillo y pasamos el libro a otra persona."
+        },
+        {
+          "at": 1.0,
+          "kind": "pantalla",
+          "text": "Gozos"
+        },
+        {
+          "at": 7.0,
+          "kind": "pantalla",
+          "text": "Lee una persona al azar\nal terminar, pasa el libro a otra al azar"
+        },
+        {
+          "at": 9.5,
+          "kind": "familia",
+          "text": "Una persona al azar toma el libro; todos pueden ponerse de pie"
+        }
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S6.03",
+      "img": "S6-01",
+      "start_s": 13.0,
+      "end_s": 24.77,
+      "motion": "slow_drift",
+      "what": "Gozo 1 de 12 · «Sapiencia suma». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 1 de 12 · Sapiencia suma"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Oh, Sapiencia suma del Dios soberano, que a infantil alcance te rebajas sacro! ¡Oh, Divino Niño, ven para enseñarnos la prudencia que hace verdaderos sabios!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Oh, Sapiencia suma del Dios soberano, que a infantil alcance te rebajas sacro! ¡Oh, Divino Niño, ven para enseñarnos la prudencia que hace verdaderos sabios!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S6.04",
+      "img": "S6-13",
+      "start_s": 24.77,
+      "end_s": 49.27,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.05",
+      "img": "S6-02",
+      "start_s": 49.27,
+      "end_s": 63.18,
+      "motion": "slow_drift",
+      "what": "Gozo 2 de 12 · «Adonai potente». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 2 de 12 · Adonai potente"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Oh, Adonai potente que a Moisés hablando, de Israel al pueblo diste los mandatos! ¡Ah, ven prontamente para rescatarnos, y que un Niño débil muestre fuerte brazo!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Oh, Adonai potente que a Moisés hablando, de Israel al pueblo diste los mandatos! ¡Ah, ven prontamente para rescatarnos, y que un Niño débil muestre fuerte brazo!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S6.06",
+      "img": "S6-13b",
+      "start_s": 63.18,
+      "end_s": 87.68,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.07",
+      "img": "S6-03",
+      "start_s": 87.68,
+      "end_s": 100.97,
+      "motion": "slow_drift",
+      "what": "Gozo 3 de 12 · «Raíz de Jesé». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 3 de 12 · Raíz de Jesé"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Oh, raíz sagrada de Jesé que en lo alto presentas al orbe tu fragante nardo! ¡Dulcísimo Niño, que has sido llamado lirio de los valles, bella flor del campo!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Oh, raíz sagrada de Jesé que en lo alto presentas al orbe tu fragante nardo! ¡Dulcísimo Niño, que has sido llamado lirio de los valles, bella flor del campo!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "paula_vanessa"
+    },
+    {
+      "id": "S6.08",
+      "img": "S6-13c",
+      "start_s": 100.97,
+      "end_s": 125.47,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.09",
+      "img": "S6-04",
+      "start_s": 125.47,
+      "end_s": 138.68,
+      "motion": "slow_drift",
+      "what": "Gozo 4 de 12 · «Llave de David». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 4 de 12 · Llave de David"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Llave de David que abre al desterrado las cerradas puertas del regio palacio! ¡Sácanos, oh Niño, con tu blanca mano, de la cárcel triste que labró el pecado!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Llave de David que abre al desterrado las cerradas puertas del regio palacio! ¡Sácanos, oh Niño, con tu blanca mano, de la cárcel triste que labró el pecado!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S6.10",
+      "img": "S6-13d",
+      "start_s": 138.68,
+      "end_s": 163.18,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.11",
+      "img": "S6-05",
+      "start_s": 163.18,
+      "end_s": 176.7,
+      "motion": "slow_drift",
+      "what": "Gozo 5 de 12 · «Lumbre de Oriente». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 5 de 12 · Lumbre de Oriente"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Oh, lumbre de Oriente, sol de eternos rayos, que entre las tinieblas tu esplendor veamos! ¡Niño tan precioso, dicha del cristiano, luzca la sonrisa de tus dulces labios!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Oh, lumbre de Oriente, sol de eternos rayos, que entre las tinieblas tu esplendor veamos! ¡Niño tan precioso, dicha del cristiano, luzca la sonrisa de tus dulces labios!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S6.12",
+      "img": "S6-13e",
+      "start_s": 176.7,
+      "end_s": 201.2,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.13",
+      "img": "S6-06",
+      "start_s": 201.2,
+      "end_s": 215.43,
+      "motion": "slow_drift",
+      "what": "Gozo 6 de 12 · «Espejo sin mancha». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 6 de 12 · Espejo sin mancha"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Espejo sin mancha, Santo de los santos, sin igual imagen del Dios soberano! ¡Borra nuestras culpas, salva al desterrado y en forma de niño da al mísero amparo!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Espejo sin mancha, Santo de los santos, sin igual imagen del Dios soberano! ¡Borra nuestras culpas, salva al desterrado y en forma de niño da al mísero amparo!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S6.14",
+      "img": "S6-13f",
+      "start_s": 215.43,
+      "end_s": 239.93,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.15",
+      "img": "S6-07",
+      "start_s": 239.93,
+      "end_s": 253.92,
+      "motion": "slow_drift",
+      "what": "Gozo 7 de 12 · «Rey de las naciones». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 7 de 12 · Rey de las naciones"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Rey de las naciones, Emmanuel preclaro, de Israel anhelo, Pastor del rebaño! ¡Niño que apacientas con suave cayado ya la oveja arisca, ya el cordero manso!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Rey de las naciones, Emmanuel preclaro, de Israel anhelo, Pastor del rebaño! ¡Niño que apacientas con suave cayado ya la oveja arisca, ya el cordero manso!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S6.16",
+      "img": "S6-13g",
+      "start_s": 253.92,
+      "end_s": 278.42,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.17",
+      "img": "S6-08",
+      "start_s": 278.42,
+      "end_s": 292.91,
+      "motion": "slow_drift",
+      "what": "Gozo 8 de 12 · «Ábranse los cielos». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 8 de 12 · Ábranse los cielos"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Ábranse los cielos y llueva de lo alto bienhechor rocío como riego santo! ¡Ven, hermoso Niño, ven, Dios humanado! ¡Luce, hermosa estrella! ¡Brota, flor del campo!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Ábranse los cielos y llueva de lo alto bienhechor rocío como riego santo! ¡Ven, hermoso Niño, ven, Dios humanado! ¡Luce, hermosa estrella! ¡Brota, flor del campo!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "paula_vanessa"
+    },
+    {
+      "id": "S6.18",
+      "img": "S6-13h",
+      "start_s": 292.91,
+      "end_s": 317.41,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.19",
+      "img": "S6-09",
+      "start_s": 317.41,
+      "end_s": 330.7,
+      "motion": "slow_drift",
+      "what": "Gozo 9 de 12 · «María y José». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 9 de 12 · María y José"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Ven, que ya María previene sus brazos, do su Niño vean en tiempo cercano! ¡Ven, que ya José, con anhelo sacro, se dispone a hacerse de tu amor sagrario!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Ven, que ya María previene sus brazos, do su Niño vean en tiempo cercano! ¡Ven, que ya José, con anhelo sacro, se dispone a hacerse de tu amor sagrario!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S6.20",
+      "img": "S6-13i",
+      "start_s": 330.7,
+      "end_s": 355.2,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.21",
+      "img": "S6-10",
+      "start_s": 355.2,
+      "end_s": 369.69,
+      "motion": "slow_drift",
+      "what": "Gozo 10 de 12 · «Auxilio del débil». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 10 de 12 · Auxilio del débil"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Del débil auxilio, del doliente amparo, consuelo del triste, luz del desterrado! ¡Vida de mi vida, mi dueño adorado, mi constante amigo, mi divino hermano!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Del débil auxilio, del doliente amparo, consuelo del triste, luz del desterrado! ¡Vida de mi vida, mi dueño adorado, mi constante amigo, mi divino hermano!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S6.22",
+      "img": "S6-13j",
+      "start_s": 369.69,
+      "end_s": 394.19,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.23",
+      "img": "S6-11",
+      "start_s": 394.19,
+      "end_s": 409.23,
+      "motion": "slow_drift",
+      "what": "Gozo 11 de 12 · «Véante mis ojos». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 11 de 12 · Véante mis ojos"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Véante mis ojos, de ti enamorados! ¡Bese ya tus plantas, bese ya tus manos! ¡Prosternado en tierra te tiendo los brazos, y aún más que mis frases te dice mi llanto!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Véante mis ojos, de ti enamorados! ¡Bese ya tus plantas, bese ya tus manos! ¡Prosternado en tierra te tiendo los brazos, y aún más que mis frases te dice mi llanto!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S6.24",
+      "img": "S6-13k",
+      "start_s": 409.23,
+      "end_s": 433.73,
+      "motion": "zoom_in",
+      "what": "Estribillo completo con karaoke (7 líneas) mientras pasa el libro a otra persona al azar.",
+      "sound": "Estribillo cantado completo (Suno).",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan el estribillo completo"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Pasan el libro a otra persona al azar"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "S6.25",
+      "img": "S6-12",
+      "start_s": 433.73,
+      "end_s": 442.76,
+      "motion": "slow_drift",
+      "what": "Gozo 12 de 12 · «Salvador nuestro». Izquierda: texto; derecha: ilustración.",
+      "sound": "Lee una persona de la familia; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gozo 12 de 12 · Salvador nuestro"
+        },
+        {
+          "at": 0.9,
+          "kind": "lector",
+          "text": "¡Ven, Salvador nuestro, por quien suspiramos! ¡Ven a nuestras almas, ven, no tardes tanto!"
+        },
+        {
+          "at": 0.9,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Ven, Salvador nuestro, por quien suspiramos! ¡Ven a nuestras almas, ven, no tardes tanto!"
+        },
+        {
+          "at": 1.8,
+          "kind": "familia",
+          "text": "Lee quien tiene el libro"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "paula_vanessa"
+    },
+    {
+      "id": "S6.26",
+      "img": "S6-13l",
+      "start_s": 442.76,
+      "end_s": 467.26,
+      "motion": "zoom_in",
+      "what": "Estribillo completo para cerrar los gozos.",
+      "sound": "Estribillo cantado completo (Suno), con final suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Estribillo completo"
+        },
+        {
+          "at": 0.0,
+          "kind": "familia",
+          "text": "Todos cantan, con palmas suaves"
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven!"
+        },
+        {
+          "at": 2.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 5.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven, ven, ven!"
+        },
+        {
+          "at": 7.8,
+          "kind": "pantalla",
+          "text": "Ven a nuestras almas, Jesús"
+        },
+        {
+          "at": 10.3,
+          "kind": "pantalla",
+          "text": "¡Ven, ven a nuestras almas!"
+        },
+        {
+          "at": 12.8,
+          "kind": "pantalla",
+          "text": "No tardes tanto, no tardes tanto"
+        },
+        {
+          "at": 15.3,
+          "kind": "pantalla",
+          "text": "Jesús, ven, ven, ven, ven"
+        },
+        {
+          "at": 16.5,
+          "kind": "familia",
+          "text": "Cierran el libro con cariño"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ]
+    }
+  ]
+}

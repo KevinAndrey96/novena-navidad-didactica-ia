@@ -1,0 +1,21 @@
+{
+  "section": "S8",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S8-01",
+      "time": "",
+      "title": "Tarjetas de misión",
+      "needs_family": false,
+      "scene": "Top-down view of a wooden table by candlelight with four small folded cards in a row, each with a different small drawing on the back, a candle and a flower. No text, no letters."
+    },
+    {
+      "id": "S8-02",
+      "time": "",
+      "title": "Libro con las cuatro misiones",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration split into four small rounded vignettes in a 2x2 grid: a nativity figure being placed on moss, a warm kitchen with a thank-you moment, a hand writing on a small paper by candlelight, and a hand placing a flower next to a nativity scene. No text, no numbers, no letters. The book fills most of the frame."
+    }
+  ]
+}

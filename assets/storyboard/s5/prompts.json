@@ -1,0 +1,35 @@
+{
+  "section": "S5",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S5-01",
+      "time": "",
+      "title": "María",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of Mary seen gently from the side with joined hands and a calm expectant face, blue cloak, soft golden light. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S5-02",
+      "time": "",
+      "title": "San José",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of Joseph the carpenter with kind eyes holding a small wooden toy and looking toward the stable, warm light. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S5-03",
+      "time": "",
+      "title": "Una voluntaria coloca la figura de María",
+      "needs_family": true,
+      "scene": "Close view of the home nativity: the mother, as a volunteer, carefully places a small clay figure of Mary beside the manger while the grandmother, the boy and the little girl watch, smiling, candlelight. The small fluffy white curly French poodle sits beside them looking curiously at the nativity, tiny round pom-pom tail visible. No text. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S5-04",
+      "time": "",
+      "title": "El saludo del ángel",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of the angel Gabriel greeting Mary with a lily, soft golden light and a few stars. The book fills most of the frame. No text."
+    }
+  ]
+}

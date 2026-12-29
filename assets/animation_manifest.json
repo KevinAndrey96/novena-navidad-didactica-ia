@@ -1,0 +1,3233 @@
+{
+  "pages": [
+    {
+      "id": "D1-S1-06",
+      "image": "assets/dia_1/book_pages_hd/D1-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        1
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_1/book_clean_hd/D1-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D1-S4-01",
+      "image": "assets/dia_1/scenes_hd/D1-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        1
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_1/scenes_hd/D1-S4-01.png",
+      "engine": "flow720",
+      "prompt": "the soft beam of heavenly light gently brightens and dims over the distant cave, the stars twinkle, the olive tree leaves and the grass sway slightly in a light breeze.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S4-02",
+      "image": "assets/dia_1/book_pages_hd/D1-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        1
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 40.2,
+      "base": "assets/dia_1/book_clean_hd/D1-S4-02.png",
+      "engine": "flow720",
+      "prompt": "the great star pulses softly and its long rays shimmer, the small stars twinkle, the clouds glow gently from within while staying in place.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S4-04",
+      "image": "assets/dia_1/book_pages_hd/D1-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        1
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 32.9,
+      "base": "assets/dia_1/book_clean_hd/D1-S4-04.png",
+      "engine": "flow720",
+      "prompt": "the rays of light from the sky softly brighten and dim over the village, the little windows glow warmly, the olive trees sway slightly in a light breeze.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S4-05",
+      "image": "assets/dia_1/book_pages_hd/D1-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        1
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 44.6,
+      "base": "assets/dia_1/book_clean_hd/D1-S4-05.png",
+      "engine": "flow720",
+      "prompt": "the star above the stable twinkles and its light rays shimmer softly, golden sparkles shimmer in place in the light beam, the hay in the manger stirs gently, the lamp flames flicker, the stars twinkle in the night sky.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S4-07",
+      "image": "assets/dia_1/book_pages_hd/D1-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        1
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_1/book_clean_hd/D1-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family on the sofa breathes calmly and smiles, the Christmas tree lights twinkle softly, the nativity scene glows warmly, the small white poodle sleeps and breathes slowly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S8-02",
+      "image": "assets/dia_1/book_pages_hd/D1-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        1
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 17.0,
+      "base": "assets/dia_1/book_clean_hd/D1-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Inside each of the four small framed pictures the scene comes softly to life: the people breathe, blink, smile and make tiny gentle gestures in place, lamps, candles and Christmas lights glow and flicker, leaves sway slightly. The four frames, their borders and their layout stay exactly the same; nobody leaves their picture and nothing moves from one picture to another. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S9-02",
+      "image": "assets/dia_1/scenes_hd/D1-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        1
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_1/scenes_hd/D1-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D1-S9-comidas",
+      "image": "assets/dia_1/scenes_hd/D1-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        1
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.8,
+      "base": "assets/dia_1/scenes_hd/D1-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D2-S4-07",
+      "image": "assets/dia_2/book_pages_hd/D2-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        2
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_2/book_clean_hd/D2-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family in the kitchen breathes calmly and smiles, the warm kitchen light flickers softly, the stars in the window twinkle, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly; hands stay still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D2-S9-comidas",
+      "image": "assets/dia_2/scenes_hd/D2-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        2
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.8,
+      "base": "assets/dia_2/scenes_hd/D2-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S1-06",
+      "image": "assets/dia_3/book_pages_hd/D3-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        3
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_3/book_clean_hd/D3-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D3-S4-01",
+      "image": "assets/dia_3/scenes_hd/D3-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        3
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_3/scenes_hd/D3-S4-01.png",
+      "engine": "flow720",
+      "prompt": "the two candle flames flicker gently, warm light dances softly over the straw, the manger and the stone walls, the stars beyond the open door twinkle.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S4-02",
+      "image": "assets/dia_3/book_pages_hd/D3-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        3
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 48.6,
+      "base": "assets/dia_3/book_clean_hd/D3-S4-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the bright star pulses with shimmering rays that slowly swell and soften, the olive branch leaves in the foreground sway clearly in a light breeze, soft thin clouds drift slowly across the night sky, the lights of the distant village twinkle, the grass ripples gently. The two white sheep stay exactly where they are, lying down, only breathing slowly and blinking; they never stand, walk or leave. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer: Aqui el borrego sale y luego camina en reversa y en crossfade creo que también se teletransporta",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S4-04",
+      "image": "assets/dia_3/book_pages_hd/D3-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        3
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 46.9,
+      "base": "assets/dia_3/book_clean_hd/D3-S4-04.png",
+      "engine": "flow720",
+      "prompt": "the lantern flame flickers gently and its warm light dances over the walls and the straw, the stars beyond the open door twinkle softly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S4-05",
+      "image": "assets/dia_3/book_pages_hd/D3-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        3
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 41.6,
+      "base": "assets/dia_3/book_clean_hd/D3-S4-05.png",
+      "engine": "flow720",
+      "prompt": "the white dove stays in place with its wings shimmering very slightly in the light, the golden rays brighten and dim softly, the baby's halo glows gently, the baby breathes peacefully in his sleep, the stars twinkle.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S4-07",
+      "image": "assets/dia_3/book_pages_hd/D3-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        3
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_3/book_clean_hd/D3-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family around the table breathes calmly and smiles, the candles on the table flicker softly, the string lights in the window twinkle, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S8-02",
+      "image": "assets/dia_3/book_pages_hd/D3-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        3
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 17.2,
+      "base": "assets/dia_3/book_clean_hd/D3-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Inside each of the four small framed pictures the scene comes softly to life: the people breathe, blink, smile and make tiny gentle gestures in place, lamps, candles and Christmas lights glow and flicker, leaves sway slightly. The four frames, their borders and their layout stay exactly the same; nobody leaves their picture and nothing moves from one picture to another. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S9-02",
+      "image": "assets/dia_3/scenes_hd/D3-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        3
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_3/scenes_hd/D3-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D3-S9-comidas",
+      "image": "assets/dia_3/scenes_hd/D3-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        3
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.8,
+      "base": "assets/dia_3/scenes_hd/D3-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S1-06",
+      "image": "assets/dia_4/book_pages_hd/D4-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        4
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_4/book_clean_hd/D4-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D4-S4-01",
+      "image": "assets/dia_4/scenes_hd/D4-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        4
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_4/scenes_hd/D4-S4-01.png",
+      "engine": "flow720",
+      "prompt": "Mary kneels in prayer with closed eyes and breathes calmly, the oil lamp flame flickers and its warm glow pulses softly around her, the star in the window twinkles, the lilies sway very slightly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S4-02",
+      "image": "assets/dia_4/book_pages_hd/D4-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        4
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 36.9,
+      "base": "assets/dia_4/book_clean_hd/D4-S4-02.png",
+      "engine": "flow720",
+      "prompt": "the warm light around the unborn baby Jesus pulses softly like a gentle heartbeat, the baby breathes peacefully, the tiny stars around twinkle, Mary's hand rests still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S4-04",
+      "image": "assets/dia_4/book_pages_hd/D4-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        4
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 35.4,
+      "base": "assets/dia_4/book_clean_hd/D4-S4-04.png",
+      "engine": "flow720",
+      "prompt": "Mary sits in prayer with closed eyes and breathes calmly, Joseph stands still in the doorway and breathes, the small lamp flame flickers, the stars in the window twinkle.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S4-05",
+      "image": "assets/dia_4/book_pages_hd/D4-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        4
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 48.1,
+      "base": "assets/dia_4/book_clean_hd/D4-S4-05.png",
+      "engine": "flow720",
+      "prompt": "Mary breathes slowly and calmly, the candle flame flickers softly, the glowing light of the baby in her belly pulses gently, the white lilies sway slightly, the star in the window twinkles, the blue cloak stirs very softly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S4-07",
+      "image": "assets/dia_4/book_pages_hd/D4-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        4
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_4/book_clean_hd/D4-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family sits on the floor in prayer with closed eyes and breathes calmly, the candle flame flickers softly, the nativity lights glow, the small white poodle sleeps with closed eyes and breathes slowly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S8-02",
+      "image": "assets/dia_4/book_pages_hd/D4-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        4
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 17.0,
+      "base": "assets/dia_4/book_clean_hd/D4-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Inside each of the four small framed pictures the scene comes softly to life: the people breathe, blink, smile and make tiny gentle gestures in place, lamps, candles and Christmas lights glow and flicker, leaves sway slightly. The four frames, their borders and their layout stay exactly the same; nobody leaves their picture and nothing moves from one picture to another. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S9-02",
+      "image": "assets/dia_4/scenes_hd/D4-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        4
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_4/scenes_hd/D4-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D4-S9-comidas",
+      "image": "assets/dia_4/scenes_hd/D4-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        4
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.4,
+      "base": "assets/dia_4/scenes_hd/D4-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S1-06",
+      "image": "assets/dia_5/book_pages_hd/D5-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        5
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_5/book_clean_hd/D5-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D5-S4-01",
+      "image": "assets/dia_5/scenes_hd/D5-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        5
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_5/scenes_hd/D5-S4-01.png",
+      "engine": "flow720",
+      "prompt": "the lights of the church and the city glow and flicker softly, the reflections on the calm river shimmer gently in place while the water does not flow, the palm leaves sway slightly in a light breeze, the stars twinkle.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S4-02",
+      "image": "assets/dia_5/book_pages_hd/D5-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        5
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 50.1,
+      "base": "assets/dia_5/book_clean_hd/D5-S4-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the olive tree leaves and branches sway clearly, the sunset sky slowly shifts through warm orange and pink glow with soft clouds drifting, sunlight shimmers across the whitewashed wall and rooftops, the pink flowers by the wall nod and sway, the grass moves, a soft golden glow pulses on the stones of the well. The well and the bucket stay still. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S4-04",
+      "image": "assets/dia_5/book_pages_hd/D5-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        5
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 54.9,
+      "base": "assets/dia_5/book_clean_hd/D5-S4-04.png",
+      "engine": "flow720",
+      "prompt": "the soft sparkling stars drift slowly in place, the glowing halos around the figures gently brighten and dim, Mary breathes calmly with her hands resting on her belly, the faint light in the swirling night sky shimmers softly, the figures stay in place.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S4-05",
+      "image": "assets/dia_5/book_pages_hd/D5-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        5
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 43.1,
+      "base": "assets/dia_5/book_clean_hd/D5-S4-05.png",
+      "engine": "flow720",
+      "prompt": "Mary breathes calmly and smiles with her eyes lifted, the soft glow over her belly pulses gently, the two candle flames flicker, the golden monstrance shines softly, the star in the window twinkles.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S4-07",
+      "image": "assets/dia_5/book_pages_hd/D5-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        5
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_5/book_clean_hd/D5-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family around the nativity breathes calmly and smiles, the Christmas tree lights twinkle softly, the warm light flickers gently, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly; hands stay still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S8-02",
+      "image": "assets/dia_5/book_pages_hd/D5-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        5
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 16.4,
+      "base": "assets/dia_5/book_clean_hd/D5-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and floral borders stay 100% still. Only the four small framed pictures on the right page come softly to life: people breathe, blink, smile and make tiny gentle gestures in place, lamps and candles flicker warmly, and leaves sway slightly. Keep the four framed borders exact and keep EVERY character identical — especially our curly fluffy white French poodle (caniche) in the bottom two pictures, keeping its TINY, SHORT, ROUND COTTON-BALL TAIL flush directly against its body (NEVER lengthen the tail). Slow, serene, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S9-02",
+      "image": "assets/dia_5/scenes_hd/D5-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        5
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_5/scenes_hd/D5-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D5-S9-comidas",
+      "image": "assets/dia_5/scenes_hd/D5-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        5
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.4,
+      "base": "assets/dia_5/scenes_hd/D5-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S1-06",
+      "image": "assets/dia_6/book_pages_hd/D6-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        6
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_6/book_clean_hd/D6-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D6-S4-01",
+      "image": "assets/dia_6/scenes_hd/D6-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        6
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_6/scenes_hd/D6-S4-01.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. a few tiny pilgrims walk slowly in single file across the stone bridge toward the sanctuary, small warm lanterns and the sanctuary windows glow and flicker, thin clouds drift slowly over the hills at sunset, the sunset sky glows and shifts, trees and bushes on the cliffs sway clearly, small birds glide in the distance, the river far below shimmers in place. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer: No veo practicamente animaci´øn quizá se le podrían colocar personas o algo así",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S4-02",
+      "image": "assets/dia_6/book_pages_hd/D6-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        6
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 38.9,
+      "base": "assets/dia_6/book_clean_hd/D6-S4-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. tiny travelers walk slowly along the winding road in the distance, soft white clouds drift slowly across the blue sky, the olive tree leaves and the grass on the hills sway clearly, sunlight shimmers and shifts over the hills and the village roofs, a thin trail of smoke rises from a village chimney and a small bird glides across. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S4-04",
+      "image": "assets/dia_6/book_pages_hd/D6-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        6
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 34.2,
+      "base": "assets/dia_6/book_clean_hd/D6-S4-04.png",
+      "engine": "flow720",
+      "prompt": "Mary and Joseph stand still beside the door and breathe calmly, the donkey stands still, breathes and flicks its ears softly, the tree leaves sway slightly in a light breeze.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S4-05",
+      "image": "assets/dia_6/book_pages_hd/D6-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        6
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 46.1,
+      "base": "assets/dia_6/book_clean_hd/D6-S4-05.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the bright star pulses with long shimmering rays, the small stars twinkle clearly, thin clouds drift slowly across the night sky, the olive tree leaves and the grass sway in a light breeze, the donkey flicks its ears and swishes its tail, Joseph's cloak and Mary's veil flutter softly. Mary, Joseph and the donkey stay in place on the road. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S4-07",
+      "image": "assets/dia_6/book_pages_hd/D6-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        6
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_6/book_clean_hd/D6-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family around the map breathes calmly and smiles, the lantern flame flickers softly, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly; hands stay still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S8-02",
+      "image": "assets/dia_6/book_pages_hd/D6-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        6
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 17.8,
+      "base": "assets/dia_6/book_clean_hd/D6-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and floral borders stay 100% still. Only the four small framed pictures on the right page come softly to life: people breathe, blink, smile and make tiny gentle gestures in place, lamps and lights glow warmly, and leaves sway slightly. Keep the four framed borders exact and keep EVERY character identical — especially our curly fluffy white French poodle (caniche) in the bottom two pictures, keeping its TINY, SHORT, ROUND COTTON-BALL TAIL flush directly against its body (NEVER lengthen the tail). Slow, serene, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S9-02",
+      "image": "assets/dia_6/scenes_hd/D6-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        6
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_6/scenes_hd/D6-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D6-S9-comidas",
+      "image": "assets/dia_6/scenes_hd/D6-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        6
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.4,
+      "base": "assets/dia_6/scenes_hd/D6-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S1-06",
+      "image": "assets/dia_7/book_pages_hd/D7-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        7
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_7/book_clean_hd/D7-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D7-S4-01",
+      "image": "assets/dia_7/scenes_hd/D7-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        7
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_7/scenes_hd/D7-S4-01.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the warm lights of the basilica and of hundreds of city windows glow and flicker softly, the clock faces glow, the stars twinkle clearly, thin clouds drift slowly past the towers and the mountains, tiny headlights and street lights move slowly along the roads of the city below, the trees at the edges sway gently. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer: No veo practicamente animación",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S4-02",
+      "image": "assets/dia_7/book_pages_hd/D7-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        7
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 26.6,
+      "base": "assets/dia_7/book_clean_hd/D7-S4-02.png",
+      "engine": "flow720",
+      "prompt": "the olive tree leaves and the grass sway gently in a light breeze, the sunset sky glows softly, the lights of the distant village glow, the cart wheel stays still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S4-04",
+      "image": "assets/dia_7/book_pages_hd/D7-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        7
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 22.3,
+      "base": "assets/dia_7/book_clean_hd/D7-S4-04.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Joseph walks forward with slow gentle steps in place leaning on his staff while the donkey carrying Mary sways softly with its slow plodding steps in place, Mary's veil and Joseph's cloak flutter in a light breeze, the donkey flicks its ears and swishes its tail, the leaves and grass sway clearly, soft clouds drift slowly. They stay in the same place of the frame. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S4-05",
+      "image": "assets/dia_7/book_pages_hd/D7-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        7
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 23.4,
+      "base": "assets/dia_7/book_clean_hd/D7-S4-05.png",
+      "engine": "flow720",
+      "prompt": "Mary on the donkey and Joseph stay still on the road and breathe calmly, the donkey flicks its ears softly, the star twinkles, the sunset sky glows softly, the trees sway slightly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S4-07",
+      "image": "assets/dia_7/book_pages_hd/D7-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        7
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_7/book_clean_hd/D7-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family at the doorway breathes calmly and smiles, the garland lights twinkle softly, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S8-02",
+      "image": "assets/dia_7/book_pages_hd/D7-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        7
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 16.4,
+      "base": "assets/dia_7/book_clean_hd/D7-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and floral borders stay 100% still. Inside each of the four framed pictures on the right page, the scenes come gently to life with calm breathing, soft blinking, warm smiles, and subtle light/candle flicker. Keep the four framed borders exact and keep EVERY character's proportions identical — especially the tiny ~4-year-old little girl in the pink rainbow sweater bathing the fluffy white poodle in the bottom-right picture (DO NOT enlarge her). Slow, serene, reversible motion. NO text, NO letters.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S9-02",
+      "image": "assets/dia_7/scenes_hd/D7-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        7
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_7/scenes_hd/D7-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D7-S9-comidas",
+      "image": "assets/dia_7/scenes_hd/D7-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        7
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.4,
+      "base": "assets/dia_7/scenes_hd/D7-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. There are NO people in this scene — do NOT invent or add any people or hands. The candle flames flicker gently casting a soft warm pulsing glow across the wooden table and traditional Colombian dishes, faint soft wisps of warm steam rise gently from the hot dishes/drinks, and distant village lights and stars twinkle softly through the night window. The motion must be clearly visible from the first second, continuous, slow, and peaceful. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S1-06",
+      "image": "assets/dia_8/book_pages_hd/D8-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        8
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_8/book_clean_hd/D8-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D8-S4-01",
+      "image": "assets/dia_8/scenes_hd/D8-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        8
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_8/scenes_hd/D8-S4-01.png",
+      "engine": "flow720",
+      "prompt": "the church floodlights and the street lamps glow and flicker softly, the stars twinkle, the tree leaves sway slightly in a light breeze.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S4-02",
+      "image": "assets/dia_8/book_pages_hd/D8-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        8
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 37.2,
+      "base": "assets/dia_8/book_clean_hd/D8-S4-02.png",
+      "engine": "flow720",
+      "prompt": "Joseph and Mary stand still at the closed door and breathe calmly, the wall lantern flame flickers, the window glows warmly, the stars twinkle; nobody knocks.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S4-04",
+      "image": "assets/dia_8/book_pages_hd/D8-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        8
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 30.6,
+      "base": "assets/dia_8/book_clean_hd/D8-S4-04.png",
+      "engine": "flow720",
+      "prompt": "the lantern flame flickers gently, the warm glow inside the cave pulses softly, the olive leaves sway slightly in a light breeze, the stars twinkle.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S4-05",
+      "image": "assets/dia_8/book_pages_hd/D8-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        8
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 36.2,
+      "base": "assets/dia_8/book_clean_hd/D8-S4-05.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the sunset sky slowly shifts through warm glowing colors and soft clouds drift, the wall lantern flame and the windows flicker warmly, the tree leaves and the hanging vines sway clearly, small birds glide slowly across the sky, the light on the rooftops shimmers softly, a thin curl of smoke rises from a chimney. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S4-07",
+      "image": "assets/dia_8/book_pages_hd/D8-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        8
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_8/book_clean_hd/D8-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family at the open door breathes calmly and smiles, the lantern flame flickers, the garland lights twinkle, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S8-02",
+      "image": "assets/dia_8/book_pages_hd/D8-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        8
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 17.8,
+      "base": "assets/dia_8/book_clean_hd/D8-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Inside each of the four small framed pictures the scene comes softly to life: the people breathe, blink, smile and make tiny gentle gestures in place, lamps, candles and Christmas lights glow and flicker, leaves sway slightly. The four frames, their borders and their layout stay exactly the same; nobody leaves their picture and nothing moves from one picture to another. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S9-02",
+      "image": "assets/dia_8/scenes_hd/D8-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        8
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_8/scenes_hd/D8-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D8-S9-comidas",
+      "image": "assets/dia_8/scenes_hd/D8-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        8
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.8,
+      "base": "assets/dia_8/scenes_hd/D8-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S1-06",
+      "image": "assets/dia_9/book_pages_hd/D9-S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        9
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/dia_9/book_clean_hd/D9-S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "D9-S4-01",
+      "image": "assets/dia_9/scenes_hd/D9-S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        9
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/dia_9/scenes_hd/D9-S4-01.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the lights of the church windows glow and pulse softly, the city lights below twinkle clearly, the garden lamps flicker, the bright star pulses with shimmering rays, thin clouds drift slowly across the night sky, the tree leaves sway in a light breeze, tiny headlights move slowly along the road. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "rehacer",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S4-02",
+      "image": "assets/dia_9/book_pages_hd/D9-S4-02.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        9
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 54.7,
+      "base": "assets/dia_9/book_clean_hd/D9-S4-02.png",
+      "engine": "flow720",
+      "prompt": "the angels hover in place with their wings moving very slightly, the bright star twinkles, the night sky shimmers softly, the olive trees sway slightly; the angels do not fly across the sky.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S4-04",
+      "image": "assets/dia_9/book_pages_hd/D9-S4-04.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        9
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 55.3,
+      "base": "assets/dia_9/book_clean_hd/D9-S4-04.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the red lantern flame flickers clearly, the lantern sways very slightly from side to side and its warm light pulses on the stone walls and the straw, the golden star in the cave opening pulses with shimmering rays, the night stars twinkle, golden dust motes float slowly in the lantern light. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S4-05",
+      "image": "assets/dia_9/book_pages_hd/D9-S4-05.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        9
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 54.1,
+      "base": "assets/dia_9/book_clean_hd/D9-S4-05.png",
+      "engine": "flow720",
+      "prompt": "the angel above hovers in place with its wings moving very slightly, the star and its ray shimmer softly, baby Jesus glows and breathes, Mary, Joseph and the shepherds kneel still and breathe calmly, the lantern flickers.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S4-07",
+      "image": "assets/dia_9/book_pages_hd/D9-S4-07.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        9
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/dia_9/book_clean_hd/D9-S4-07.png",
+      "engine": "flow720",
+      "prompt": "the family around the nativity breathes calmly and smiles, the fireplace glow and the Christmas tree lights flicker and twinkle softly, the small white poodle breathes softly and its little round pom-pom tail wiggles slightly; hands stay still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S8-02",
+      "image": "assets/dia_9/book_pages_hd/D9-S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        9
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 17.2,
+      "base": "assets/dia_9/book_clean_hd/D9-S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Inside each of the four small framed pictures the scene comes softly to life: the people breathe, blink, smile and make tiny gentle gestures in place, lamps, candles and Christmas lights glow and flicker, leaves sway slightly. The four frames, their borders and their layout stay exactly the same; nobody leaves their picture and nothing moves from one picture to another. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S9-02",
+      "image": "assets/dia_9/scenes_hd/D9-S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        9
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/dia_9/scenes_hd/D9-S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "D9-S9-comidas",
+      "image": "assets/dia_9/scenes_hd/D9-S9-comidas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        9
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.8,
+      "base": "assets/dia_9/scenes_hd/D9-S9-comidas.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames on the table and the candles on the sideboard flicker clearly and cast a soft pulsing warm glow, the garland, window and nativity lights twinkle, the family sits in their seats chatting happily with gentle nods, warm smiles and soft blinking, they hold their cups and food still, the poodle breathes and wags its small round tail slowly. Nobody leaves the table, nobody walks or stands up. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S1-02",
+      "image": "assets/storyboard_hd/s1/S1-02.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 8.0,
+      "base": "assets/storyboard_hd/s1/S1-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. all the candle flames flicker clearly and cast a soft pulsing warm glow, the string of fairy lights on the nativity twinkles, the stars outside the window twinkle, the lantern lights sway softly. The nativity figures stay perfectly still. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S1-04",
+      "image": "assets/storyboard_hd/s1/S1-04.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 10.0,
+      "base": "assets/storyboard_hd/s1/S1-04.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the bright star pulses with shimmering rays, thin clouds drift slowly across the night sky, a thin curl of smoke rises from the house chimney, the house windows glow and flicker warmly, the trees sway gently, the village lights in the valley twinkle. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S1-05",
+      "image": "assets/storyboard_hd/s1/S1-05.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3,
+        4
+      ],
+      "seconds_per_day": 18.7,
+      "base": "assets/storyboard_hd/s1/S1-05.png",
+      "engine": "flow720",
+      "prompt": "the family at the table breathes calmly with closed eyes and folded hands, the candle flames flicker softly and their warm light dances over the table and the open book, the nativity scene and the garland lights glow and twinkle, the stars in the window twinkle, the small white poodle sleeps and breathes slowly; the frosted window frame stays still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S1-06",
+      "image": "assets/storyboard_text_hd/s1/S1-06.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        2
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 11.5,
+      "base": "assets/storyboard_hd/s1/S1-06.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S1-11",
+      "image": "assets/storyboard_hd/s1/S1-11.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 6.3,
+      "base": "assets/storyboard_hd/s1/S1-11.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S1-12",
+      "image": "assets/storyboard_hd/s1/S1-12.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 8.5,
+      "base": "assets/storyboard_hd/s1/S1-12.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the family stands still looking out the window, breathing calmly, the curtains sway softly, the candles flicker clearly, the stars outside twinkle, the lights of the garland and the nativity twinkle, the lights of the village far away twinkle. The poodle only breathes. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S1-13",
+      "image": "assets/storyboard_hd/s1/S1-13.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 4.0,
+      "base": "assets/storyboard_hd/s1/S1-13.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor night landscape without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. CRITICAL RULES: (1) NO fire, NO flames, and NO bright orange flickering inside the cottage window — the warm yellow interior light stays completely calm, soft, and steady like a peaceful lamp. (2) NO thick smoke plume or billowing smoke from the chimney — keep the tiny faint mist above the chimney barely visible and almost still. ONLY the bright golden Christmas star in the deep indigo sky shimmers softly with gentle rays, tiny stars twinkle peacefully overhead, distant mountain village lights twinkle faintly, and the dark tree silhouettes sway microscopically in the quiet night breeze. Slow, serene, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S1-14",
+      "image": "assets/storyboard_hd/s1/S1-14.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 10.8,
+      "base": "assets/storyboard_hd/s1/S1-14.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S3-00b_salve",
+      "image": "assets/storyboard_text_hd/s3/S3-00b_salve.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 45.0,
+      "base": "assets/storyboard_hd/s5/S5-salve.png",
+      "engine": "gemini",
+      "prompt": "Mary's veil and blue mantle sway very gently, her open hands and chest breathe softly, the large star twinkles with soft rays, the lights of the distant village flicker, the leaves at the bottom sway slightly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S3-01",
+      "image": "assets/storyboard_hd/s3/S3-01.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 4.8,
+      "base": "assets/storyboard_hd/s3/S3-01.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames flicker clearly, the nativity lights twinkle, the stars in the window twinkle, the family breathes calmly and blinks softly while holding hands, the curtains sway very softly, the poodle breathes and flicks an ear. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S3-03",
+      "image": "assets/storyboard_text_hd/s3/S3-03.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 30.0,
+      "base": "assets/storyboard_hd/s3/S3-03.png",
+      "engine": "gemini",
+      "prompt": "the great star pulses softly and its long beam of light shimmers, the small stars twinkle, the warm glow inside the stable gently brightens and dims, the ox and the donkey breathe slowly, the straw roof stays still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S3-03_gloria",
+      "image": "assets/storyboard_text_hd/s3/S3-03_gloria.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 30.0,
+      "base": "assets/common/book_clean_hd/gloria_pesebre.png",
+      "engine": "gemini",
+      "prompt": "the great star pulses softly and its rays shimmer, the small stars twinkle, the warm glow around baby Jesus gently brightens and dims, the baby breathes peacefully, the ox and the donkey breathe slowly and the donkey flicks an ear, the straw roof stays still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S3-04",
+      "image": "assets/storyboard_text_hd/s3/S3-04.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 7.7,
+      "base": "assets/storyboard_hd/s3/S3-04.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the bright star pulses with shimmering rays, a warm golden glow pulses softly around the baby Jesus and the heart of hands, the candle flame flickers, the straw glows, Mary and Joseph breathe gently and blink softly. The hands stay still. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S3-05",
+      "image": "assets/storyboard_text_hd/s3/S3-05.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        3
+      ],
+      "seconds_per_day": 23.6,
+      "base": "assets/storyboard_hd/s3/S3-05.png",
+      "engine": "gemini",
+      "prompt": "Mary kneels with her hands together and breathes calmly, Joseph stands beside her and breathes calmly, baby Jesus sleeps and breathes softly, the warm glow around the manger gently brightens and dims, the stars seen through the roof twinkle.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S3-05_gloria",
+      "image": "assets/storyboard_text_hd/s7/S3-05_gloria.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        7
+      ],
+      "seconds_per_day": 30.0,
+      "base": "assets/common/book_clean_hd/gloria_angeles.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and floral borders stay 100% still. ONLY the right-page illustration comes softly to life: the luminous little angels hover gently in place with tiny calm wing flutters while holding their songbooks, golden starlight rays shimmer softly over the quiet hills of Bethlehem, and stars twinkle in the deep indigo sky. The candle on the table flickers gently. Slow, serene, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S4-01",
+      "image": "assets/storyboard_hd/s4/S4-01.png",
+      "type": "escena",
+      "group": "B",
+      "days": [
+        2
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/storyboard_hd/s4/S4-01.png",
+      "engine": "flow720",
+      "prompt": "the warm light in the window flickers softly, the stars twinkle, the olive trees and the grass sway slightly in a light breeze.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S4-02_p1",
+      "image": "assets/storyboard_text_hd/s4/S4-02_p1.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        2
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 39.1,
+      "base": "assets/storyboard_hd/s4/S4-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the long beam of starlight shimmers and softly pulses, the stars twinkle clearly, thin clouds drift slowly across the night sky, the olive tree leaves sway clearly in a light breeze, the lit window glows and flickers warmly, the pink climbing flowers on the wall sway, the grass moves gently. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S4-03_p1",
+      "image": "assets/storyboard_text_hd/s4/S4-03_p1.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        2
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 50.3,
+      "base": "assets/storyboard_hd/s4/S4-03.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the oil lamp flame flickers clearly and its warm glow pulses over the room, the star in the window twinkles, Mary breathes calmly and blinks softly, her veil moves very slightly. Every person keeps exactly the same pose and position: nobody walks, turns or makes big gestures; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S4-04_p1",
+      "image": "assets/storyboard_text_hd/s4/S4-04_p1.png",
+      "type": "libro",
+      "group": "B",
+      "days": [
+        2
+      ],
+      "blocks": [
+        4
+      ],
+      "seconds_per_day": 31.3,
+      "base": "assets/storyboard_hd/s4/S4-04.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the oil lamp flame flickers clearly, the white lilies tremble very slightly, the stars in the window twinkle, a soft light shimmers around the small white dove, Mary breathes calmly, blinks softly and her face stays gently joyful. Every person keeps exactly the same pose and position: nobody walks, turns or makes big gestures; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S5-01",
+      "image": "assets/storyboard_text_hd/s5/S5-01.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 42.0,
+      "base": "assets/storyboard_hd/s5/S5-01.png",
+      "engine": "gemini",
+      "prompt": "Mary breathes calmly with her hands joined in prayer, her veil stirs lightly, the candle on the table flickers, the star in the window twinkles, a soft golden light shifts gently on the stone wall.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S5-02_gloria",
+      "image": "assets/storyboard_text_hd/s5/S5-02_gloria.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 10.0,
+      "base": "assets/common/book_clean_hd/gloria_jose.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the rays of light from the round window shimmer and slowly pulse, golden dust motes float slowly in the light, the altar candles flicker, the white flowers sway very slightly, the dove glows softly but stays in place. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "crossfade",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S5-02_padrenuestro",
+      "image": "assets/storyboard_text_hd/s5/S5-02_padrenuestro.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 23.0,
+      "base": "assets/storyboard_hd/s5/S5-02_cielo.png",
+      "engine": "flow720",
+      "prompt": "the candle flame flickers gently and its warm light pulses softly over the bread and the cloth, the stars and the soft band of the milky way twinkle and shimmer in place, the wheat ears stay still.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S5-02_sanjose",
+      "image": "assets/storyboard_text_hd/s5/S5-02_sanjose.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 34.0,
+      "base": "assets/storyboard_hd/s5/S5-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the warm light of the lantern flickers and pulses over the workshop and the straw, golden dust motes float slowly in the light, Joseph breathes calmly and blinks softly while holding the wood still, the straw in the background glows. Every person keeps exactly the same pose and position: nobody walks, turns or makes big gestures; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S5-03",
+      "image": "assets/storyboard_hd/s5/S5-03.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 4.0,
+      "base": "assets/storyboard_hd/s5/S5-03.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the candle flames flicker clearly, the nativity and garland lights twinkle, the family breathes calmly and blinks softly with warm smiles, the poodle breathes and flicks its ears, the window stars twinkle. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S5-04_avemaria",
+      "image": "assets/storyboard_text_hd/s5/S5-04_avemaria.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        5
+      ],
+      "seconds_per_day": 76.0,
+      "base": "assets/common/book_clean_hd/avemaria_anunciacion.png",
+      "engine": "gemini",
+      "prompt": "the angel's wings and the golden glow around him breathe softly, the lily petals sway slightly, the oil lamp flames flicker, Mary breathes calmly with her hands on her chest, the star in the window twinkles, the ivy leaves stir gently.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-00",
+      "image": "assets/storyboard_hd/s6/S6-00.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 13.0,
+      "base": "assets/storyboard_hd/s6/S6-00.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family holds their songbooks swaying very gently to music with calm breathing, warm smiles, and soft blinking. The three foreground candles and nativity lights flicker gently, and stars twinkle quietly through the window. CRITICAL CHARACTER RULE: The white fluffy poodle wearing round glasses keeps its SHORT, ROUND, PUFFY POM-POM BALL TAIL COMPACT AND SHORT — NEVER lengthen, curve, or stretch the tail. Every person and animal stays in the exact same position. Slow, calm, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-01",
+      "image": "assets/storyboard_text_hd/s6/S6-01.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 11.8,
+      "base": "assets/storyboard_hd/s6/S6-01.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-02",
+      "image": "assets/storyboard_text_hd/s6/S6-02.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 13.9,
+      "base": "assets/storyboard_hd/s6/S6-02.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-03",
+      "image": "assets/storyboard_text_hd/s6/S6-03.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 13.3,
+      "base": "assets/storyboard_hd/s6/S6-03.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-04",
+      "image": "assets/storyboard_text_hd/s6/S6-04.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 13.2,
+      "base": "assets/storyboard_hd/s6/S6-04.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and the floral border stay 100% still. ONLY the right-page illustration and the top-left candle come softly to life: CRITICAL RULE: The joyful freed man in the palace doorway MUST STAY IN HIS EXACT SAME POSITION ON THE TOP STEP THE ENTIRE TIME — DO NOT walk forward, DO NOT run, DO NOT step down the stairs, DO NOT turn around. He simply rejoices in place with gentle breathing, warm blinking, soft joyful smile, and subtle gentle sway of his raised arms, brown cloak hem, and tiny dangling broken chains. Warm golden light rays shimmer softly around the large glowing golden key (the key stays steady in the keyhole, never turning or pulling out) and through the open palace doors, the red palace banners with fleur-de-lis wave lightly in the night breeze, the bushes rustle faintly, stars twinkle quietly in the deep indigo sky, and the candle flame at the top-left flickers warmly. Slow, serene, peaceful, purely reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-05",
+      "image": "assets/storyboard_text_hd/s6/S6-05.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 13.5,
+      "base": "assets/storyboard_hd/s6/S6-05.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-06",
+      "image": "assets/storyboard_text_hd/s6/S6-06.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 14.2,
+      "base": "assets/storyboard_hd/s6/S6-06.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and the floral border stay 100% still. ONLY the right-page illustration comes softly to life: CRITICAL RULE: The little boy (Baby Jesus) leaning over the pond MUST keep BOTH EYES COMPLETELY OPEN, WIDE, AND STEADY THE ENTIRE TIME — DO NOT BLINK, DO NOT CLOSE, DO NOT SQUINT HIS EYES AT ANY FRAME. His reflection in the water mirrors the EXACT SAME face with BOTH EYES COMPLETELY OPEN at every single moment (never mismatched or creepy). The gentle water ripples subtly around the glowing star reflection, the soft golden halo shimmers faintly, the white lilies sway delicately, and tiny stars twinkle quietly in the indigo sky. Slow, serene, peaceful looping motion. NO text, NO letters.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-07",
+      "image": "assets/storyboard_text_hd/s6/S6-07.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 14.0,
+      "base": "assets/storyboard_hd/s6/S6-07.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-08",
+      "image": "assets/storyboard_text_hd/s6/S6-08.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 14.5,
+      "base": "assets/storyboard_hd/s6/S6-08.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-09",
+      "image": "assets/storyboard_text_hd/s6/S6-09.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 13.3,
+      "base": "assets/storyboard_hd/s6/S6-09.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and the floral border stay 100% still. ONLY the right-page illustration and the top-left candle come softly to life: CRITICAL RULES: (1) The straw manger draped with a soft cream cloth MUST STAY EMPTY (waiting in joyful expectation — NEVER add or materialize a baby). (2) Mary and Joseph MUST STAY IN THEIR EXACT SAME LEANING POSE with their welcoming open hands steady over the manger — DO NOT stand up, DO NOT turn away, DO NOT lower or wave their arms. They simply breathe calmly with soft tender blinking, warm loving smiles, and microscopic gentle movement of their veils and robes. The soft golden light rising gently from the empty manger glows warmly, the candle on the stone ledge flickers softly, the hanging green ivy leaves sway delicately, the bright star and tiny stars twinkle quietly in the deep indigo sky over Bethlehem, and the candle flame at the top-left flickers warmly. Slow, serene, peaceful, purely reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-10",
+      "image": "assets/storyboard_text_hd/s6/S6-10.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 14.5,
+      "base": "assets/storyboard_hd/s6/S6-10.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-11",
+      "image": "assets/storyboard_text_hd/s6/S6-11.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 15.0,
+      "base": "assets/storyboard_hd/s6/S6-11.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-12",
+      "image": "assets/storyboard_text_hd/s6/S6-12.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 9.0,
+      "base": "assets/storyboard_hd/s6/S6-12.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-13",
+      "image": "assets/storyboard_hd/s6/S6-13.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S7-01",
+      "image": "assets/storyboard_hd/s7/S7-01.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        7
+      ],
+      "seconds_per_day": 3.1,
+      "base": "assets/storyboard_hd/s7/S7-01.png",
+      "engine": "gemini",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S7-02_p1",
+      "image": "assets/storyboard_text_hd/s7/S7-02_p1.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        7
+      ],
+      "seconds_per_day": 28.5,
+      "base": "assets/storyboard_hd/s7/S7-02a.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. the great star pulses with shimmering rays, the small candles in the straw flicker clearly, a warm golden glow pulses softly around the manger, the straw glints, the sky stars twinkle, Mary, Joseph and the baby breathe gently. Every person keeps exactly the same pose and position: nobody walks, turns or makes big gestures; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S7-02_p2",
+      "image": "assets/storyboard_text_hd/s7/S7-02_p2.png",
+      "type": "libro",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        7
+      ],
+      "seconds_per_day": 29.0,
+      "base": "assets/storyboard_hd/s7/S7-02b.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor open storybook illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page, and floral borders stay 100% still. ONLY the right-page illustration comes gently to life: the golden star shimmers softly with gentle rays of light over the manger, the small candles flicker clearly, tiny stars twinkle in the deep indigo sky, and Mary and Joseph breathe calmly in the background. CRITICAL RULE: Baby Jesus MUST keep BOTH EYES GENTLY AND SYMMETRICALLY CLOSED in peaceful sleep throughout the entire clip — NEVER open his eyes. Slow, serene, reversible motion. NO text, NO letters.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S7-03",
+      "image": "assets/storyboard_hd/s7/S7-03.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        7
+      ],
+      "seconds_per_day": 15.9,
+      "base": "assets/storyboard_hd/s7/S7-03.png",
+      "engine": "flow720",
+      "prompt": "the family sits on the floor and breathes calmly with closed eyes, the small candle flames flicker softly and their warm light pulses over their hands and faces, the nativity scene and the garland lights twinkle softly, the stars in the window twinkle, the small white poodle sleeps with closed eyes and breathes slowly.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S8-01",
+      "image": "assets/storyboard_hd/s8/S8-01.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 15.9,
+      "base": "assets/storyboard_hd/s8/S8-01.png",
+      "engine": "flow720",
+      "prompt": "the candle flame flickers gently and its warm glow pulses softly over the wooden table, the light shimmers softly over the four cards, the daisy stays still; the cards do not move.",
+      "loop": "pingpong",
+      "approved": true,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S8-02",
+      "image": "assets/storyboard_text_hd/s8/S8-02.png",
+      "type": "libro",
+      "group": "C",
+      "days": [
+        2
+      ],
+      "blocks": [
+        8
+      ],
+      "seconds_per_day": 16.4,
+      "base": "assets/storyboard_hd/s8/S8-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The open book, its blank cream left page and the floral border stay perfectly still. Only the illustration on the right page comes to life. Inside each of the four small framed pictures the scene comes softly to life: the people breathe, blink, smile and make tiny gentle gestures in place, lamps, candles and Christmas lights glow and flicker, leaves sway slightly. The four frames, their borders and their layout stay exactly the same; nobody leaves their picture and nothing moves from one picture to another. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S9-01",
+      "image": "assets/storyboard_hd/s9/S9-01.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 8.6,
+      "base": "assets/storyboard_hd/s9/S9-01.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. the family sways gently with joy, smiling, blinking softly, the lanterns and the garland lights twinkle clearly, the candle flames flicker, the stars in the window twinkle, the poodle wags its small round tail. Every person and animal keeps exactly the same position: nobody walks, turns or leaves the frame; only calm breathing and soft blinking. Faces and characters stay identical. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Serene, reverent Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S9-02",
+      "image": "assets/storyboard_hd/s9/S9-02.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        2
+      ],
+      "blocks": [
+        9
+      ],
+      "seconds_per_day": 3.0,
+      "base": "assets/storyboard_hd/s9/S9-02.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The family chats happily around the table with gentle nods, warm smiles and soft blinking, holding their cups and staying in their seats; the candle flames flicker clearly; the garland, window and nativity lights twinkle; the poodle stays in place, breathes and wags its small round tail. The motion must be clearly visible from the first second and continuous through the whole clip, but slow and calm, never abrupt. Faces and characters stay identical. Warm, joyful Christmas atmosphere. NO text, NO letters, NO cuts, NO change of scene.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "co_cali_ermita",
+      "image": "assets/common/churches_labeled/co_cali_ermita.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        5
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_cali_ermita.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "co_las_lajas",
+      "image": "assets/common/churches_labeled/co_las_lajas.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        6
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_las_lajas.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "co_medellin",
+      "image": "assets/common/churches_labeled/co_medellin.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        3
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_medellin.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "co_monserrate",
+      "image": "assets/common/churches_labeled/co_monserrate.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        9
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_monserrate.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "co_santa_marta",
+      "image": "assets/common/churches_labeled/co_santa_marta.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        4
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_santa_marta.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "co_villa_leyva",
+      "image": "assets/common/churches_labeled/co_villa_leyva.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        2
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_villa_leyva.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "co_zipaquira",
+      "image": "assets/common/churches_labeled/co_zipaquira.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        1
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/co_zipaquira.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "ec_quito_basilica",
+      "image": "assets/common/churches_labeled/ec_quito_basilica.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        7
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/ec_quito_basilica.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "ve_caracas_catedral",
+      "image": "assets/common/churches_labeled/ve_caracas_catedral.png",
+      "type": "escena",
+      "group": "C",
+      "days": [
+        8
+      ],
+      "blocks": [
+        1
+      ],
+      "seconds_per_day": 4.5,
+      "base": "assets/common/churches_labeled/ve_caracas_catedral.png",
+      "engine": "flow360",
+      "prompt": "",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": true
+    },
+    {
+      "id": "S6-13b",
+      "image": "assets/storyboard_hd/s6/S6-13b.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13b.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The joyful family stays in their exact seats singing Christmas carols with gentle rhythmic motion: father strums his acoustic guitar softly, mother shakes colorful maracas gently, boy holds the wooden rim of the tambourine FIRMLY gripped in his left hand at all times (his left thumb and fingers stay wrapped tightly around the wooden rim and NEVER let go — the tambourine NEVER floats or detaches from his hand) while his right hand gently taps the front drumhead in soft rhythm, tiny girl rings small golden jingle bells, grandmother smiles and claps gently, and the fluffy white poodle stays sitting happily with its TINY, SHORT, ROUND COTTON-BALL TAIL flush directly against its body (NO curved stalk, NEVER lengthen the tail). The foreground candles, single nativity manger lights, and paper lanterns flicker warmly, and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13c",
+      "image": "assets/storyboard_hd/s6/S6-13c.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13c.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Father gently clicks the wooden claves together in rhythm, boy lightly strikes the silver triangle with its metal beater, tiny girl happily shakes her tambourine with colorful ribbons swaying softly, mother and grandmother smile and clap warmly, and the fluffy white poodle looks up happily wagging lightly. The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13d",
+      "image": "assets/storyboard_hd/s6/S6-13d.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13d.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Grandmother and tiny girl gently shake their colorful wooden maracas in rhythm, father softly strums his acoustic guitar, boy lightly taps his red-and-wood snare drum with the wooden drumsticks, mother smiles and claps warmly, and the fluffy white poodle sits happily in the center keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13e",
+      "image": "assets/storyboard_hd/s6/S6-13e.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13e.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Tiny girl kneeling on the rug softly taps the colorful wooden xylophone bars with her two mallets, father gently strums his acoustic guitar, grandmother, mother, and boy smile and clap warmly in rhythm, and the fluffy white poodle sits right beside the girl tilting its head happily while keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13f",
+      "image": "assets/storyboard_hd/s6/S6-13f.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13f.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Father softly strums his acoustic guitar, boy gently scrapes the traditional wooden guacharaca with the small stick, mother shakes her wooden tambourine lightly, grandmother lovingly holds the tiny girl as she sways and sings with joyful raised arms, and the fluffy white poodle sits happily keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13g",
+      "image": "assets/storyboard_hd/s6/S6-13g.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13g.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Joyful family singing Christmas carols around the single glowing nativity manger on the wooden table: grandmother and mother sit on the sofa smiling and clapping warmly, father softly strums his acoustic guitar, boy stands lightly tapping his tambourine, tiny girl stands happily clapping her hands, and the fluffy white poodle sits happily keeping its TINY, SHORT, ROUND COTTON-BALL TAIL flush directly against its body (NO curved stalk, NO stem, NEVER lengthen the tail). The candles, nativity lights, and glowing lanterns flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13h",
+      "image": "assets/storyboard_hd/s6/S6-13h.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13h.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Warm joyful family scene around the single glowing nativity manger: grandmother softly taps her silver triangle, boy gently shakes his colorful maraca, father smiles and claps warmly, tiny girl sits joyfully swaying with arms raised in song, mother smiles brightly while softly strumming her acoustic guitar, and the fluffy white poodle sits happily keeping its TINY, SHORT, ROUND COTTON-BALL TAIL flush directly against its body (NO curved stalk, NO stem, NEVER lengthen the tail). The candles, nativity lights, and glowing lanterns flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13i",
+      "image": "assets/storyboard_hd/s6/S6-13i.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13i.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Boy gently plays his wooden recorder flute with subtle finger movement, tiny girl sways happily shaking her ribbon tambourine, grandmother softly taps her silver musical triangle, and father and mother smile and clap gently in rhythm. The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13j",
+      "image": "assets/storyboard_hd/s6/S6-13j.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13j.png",
+      "engine": "flow720",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Seated on the woven rug around the three glowing candles, father and grandmother rhythmically click wooden spoons together, mother shakes colorful maracas softly, boy taps his tambourine, tiny girl claps joyfully, and the fluffy white poodle stays curled happily keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen it). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13k",
+      "image": "assets/storyboard_hd/s6/S6-13k.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13k.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Elevated wide view of the joyful family choir beneath glowing star-shaped paper lanterns and pine garlands: grandmother softly taps the silver triangle, mother gently shakes two colorful maracas, father softly strums his acoustic guitar, boy lightly taps his tambourine, tiny girl kneels on the rug clapping happily, and the fluffy white poodle sits happily keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The three candles on the coffee table and the single glowing nativity manger by the starry window flicker warmly. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    },
+    {
+      "id": "S6-13l",
+      "image": "assets/storyboard_hd/s6/S6-13l.png",
+      "type": "escena",
+      "group": "A",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "blocks": [
+        6
+      ],
+      "seconds_per_day": 24.5,
+      "base": "assets/storyboard_hd/s6/S6-13l.png",
+      "engine": "gemini",
+      "prompt": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Festive finale around the single brilliantly glowing nativity manger on the wooden table: grandmother lightly plays her wooden tambourine, mother gently shakes two colorful maracas, father smiles and sings warmly, boy joyfully raises and taps his tambourine, tiny girl happily lifts both hands ringing golden jingle bells, and the fluffy white poodle sits front-center smiling and keeping its TINY, SHORT, ROUND COTTON-BALL TAIL flush directly against its body (NO curved stalk, NO stem, NEVER lengthen the tail). The candles, nativity lights, and glowing lanterns flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts.",
+      "loop": "pingpong",
+      "approved": false,
+      "notes": "",
+      "animated_before": false
+    }
+  ]
+}

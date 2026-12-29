@@ -1,0 +1,44 @@
+{
+  "S6-01": {
+    "approved": true
+  },
+  "S6-02": {
+    "approved": true
+  },
+  "S6-03": {
+    "approved": true
+  },
+  "S6-04": {
+    "approved": false,
+    "loop": "pingpong",
+    "notes": "Rehecho con Gemini Plus (19.92 s, pingpong en el sitio sin caminar ni teletransporte) — pendiente tu visto bueno"
+  },
+  "S6-05": {
+    "approved": true,
+    "loop": "crossfade"
+  },
+  "S6-06": {
+    "approved": true
+  },
+  "S6-07": {
+    "approved": true
+  },
+  "S6-08": {
+    "approved": true,
+    "loop": "crossfade"
+  },
+  "S6-09": {
+    "approved": false,
+    "loop": "pingpong",
+    "notes": "Rehecho con Gemini Plus (19.92 s, pingpong suave sin imagen doble) — pendiente tu visto bueno"
+  },
+  "S6-10": {
+    "approved": true
+  },
+  "S6-11": {
+    "approved": true
+  },
+  "S6-12": {
+    "approved": true
+  }
+}

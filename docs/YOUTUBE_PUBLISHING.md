@@ -1,0 +1,48 @@
+# Publicación en YouTube / Smart TV (`YOUTUBE_PUBLISHING.md`)
+
+**Estado:** ✅ **LANZADO Y VERIFICADO (2026-12-29)**  
+**Canal:** `Kevin Andrey Herrera Silva` (`UCavsJedBRQqgQjvY7HWUQ3g`)  
+**Playlist pública oficial:** **[Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K](https://www.youtube.com/playlist?list=PLdapk0_TyBXw)** (`PLdapk0_TyBXw`, orden `Date published (oldest)` → **`Día 1 → Día 9`**)
+
+---
+
+## 1. Tabla maestra de videos en vivo
+
+| Día | URL pública | Duración | Visibilidad | Content ID | Subtítulos | Comentario fijado | Pantalla final |
+|---|---|---|---|---|---|---|---|
+| 1 | https://youtu.be/4Szx5dj5brU | `19:50` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 2 |
+| 2 | https://youtu.be/-GifloT-7vs | `19:55` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 3 |
+| 3 | https://youtu.be/58UXiPv1K_k | `20:18` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 4 |
+| 4 | https://youtu.be/5MrJRuSk2TE | `19:46` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 5 |
+| 5 | https://youtu.be/a6rIlMK3xYw | `20:19` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 6 |
+| 6 | https://youtu.be/jW3HzC0Qhss | `19:42` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 7 |
+| 7 | https://youtu.be/L-GA3mbwoiw | `18:59` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 8 |
+| 8 | https://youtu.be/Lj9z6-CI4QE | `19:21` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ → Día 9 |
+| 9 | https://youtu.be/ZMvKzOS0j2c | `20:28` | `Public` | `—` (`none`) | ✅ | ✅ Fijado | ✅ *Best for viewer* |
+
+*(Cada pantalla final contiene 3 elementos: video siguiente + Playlist `PLdapk0_TyBXw` + Suscribirse.)*
+
+---
+
+## 2. Configuración SEO y elegibilidad YPP (monetización)
+
+- **Evergreen:** cero años en títulos, descripciones, miniaturas ni guion.
+- **No Made for Kids:** marcado en los **9/9 videos** (audiencia general familiar; preserva comentarios, pantallas finales, playlists y descubrimiento en Smart TV).
+- **Altered content:** `No` (ilustración estilizada claramente no fotorrealista).
+- **Idioma y categoría:** `Español (Latinoamérica)` · `Education`.
+- **Calidad 4K UHD (`3840×2160` HEVC):** desbloquea codificación **VP9 / AV1** de YouTube para mayor nitidez en Smart TV.
+- **Una sola URL por día:** no duplicar videos «con voz» y «sin voz» como URLs separadas (protege contra rechazo YPP por *Repetitious Content* y concentra las horas de visualización).
+- **Miniaturas:** `1280×720` (`200–225 KB`, resolución máxima nativa `maxresdefault.jpg` de YouTube).
+- **Capítulos navegables:** `8` capítulos reales desde `00:00` en cada descripción.
+- **Audio 100% original:** **`0` reclamos Content ID** en los 9 videos (sin mid-rolls forzados durante la oración).
+
+---
+
+## 3. Paquete y automatización reproducible
+
+- Regenerar paquete (`publish.json`, `UPLOAD_GUIDE.md`, miniaturas `1280×720` y subtítulos `.srt`):
+  ```bash
+  .venv/bin/python scripts/build_youtube_package.py
+  ```
+- Estado persistido en [`assets/youtube/uploaded_state.json`](../assets/youtube/uploaded_state.json).
+- Scripts de automatización en Studio: `scripts/youtube_upload_studio.py` y `scripts/youtube_polish_and_subs.py`.

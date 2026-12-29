@@ -1,0 +1,732 @@
+{
+  "project": {
+    "id": "novena-navidad-didactica",
+    "title": "Novena de Aguinaldos",
+    "locale": "es-CO",
+    "evergreen": true,
+    "year_locked": false,
+    "docs": "docs/INDEX.md",
+    "days_total": 9,
+    "duration_min_s": null,
+    "duration_max_s": null,
+    "duration_note": "free length; no fixed limits (see docs/DECISION_LOG.md D-047)",
+    "sessions": {
+      "gemini_url": "https://gemini.google.com/app/<SET_IN_ENV>",
+      "chatgpt_url": "set_in_dotenv_after_create",
+      "rule": "one_conversation_per_provider"
+    },
+    "family_didactics": {
+      "enabled": true,
+      "docs": "docs/FAMILY_DIDACTICS.md",
+      "features": [
+        "random_reader",
+        "response_cues",
+        "day_mission_random_bank",
+        "nativity_actions"
+      ],
+      "misiones_bank": "assets/common/misiones_del_dia.json",
+      "misiones_max_per_day": 4
+    },
+    "aspect_ratio": "16:9",
+    "resolution": "1080p",
+    "resolution_allowed": [
+      "1080p",
+      "4k"
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "fps_allowed": [
+      24,
+      30
+    ],
+    "audience": "foco principal Colombia (familia/TV); también útil para Ecuador, Venezuela y diáspora; audiencia general (no Made for Kids)",
+    "cultural_frame": {
+      "origin": "Quito — Fray Fernando de Jesús Larrea; adaptación colombiana y gozos — Madre María Ignacia",
+      "shared_with": [
+        "CO",
+        "EC",
+        "VE"
+      ],
+      "product_priority": "colombia_first",
+      "docs": [
+        "docs/CULTURE_AND_AUDIENCE.md",
+        "docs/CHURCHES.md"
+      ]
+    },
+    "church_visuals": {
+      "catalog": "assets/common/churches.json",
+      "rule": "Iglesia del día como fondo sutil y animado en la consideración; nunca protagonista. Rotación fija de 9 iglesias (churches.json → day_rotation_consideracion).",
+      "presence": "subtle_background",
+      "star": "co_monserrate"
+    },
+    "title_safe_pct": 10,
+    "typography": {
+      "min_px_1080p": 55,
+      "preferred_px_1080p": 64,
+      "gozos_px_1080p": 72,
+      "family": "Arial Black",
+      "contrast": "white_fill_dark_box_or_outline",
+      "hardsub_gozos": true,
+      "youtube_cc_for_gozos": false
+    },
+    "audio": {
+      "versions": [
+        "lee_la_familia",
+        "con_voz"
+      ],
+      "narration_lufs": -14,
+      "true_peak_dbtp": -1.5,
+      "music_under_voice_db": [
+        -25,
+        -20
+      ],
+      "music_default_db": -22,
+      "ducking": "sidechaincompress",
+      "response_pause_s": [
+        1,
+        2
+      ],
+      "response_visual": "progress_bar_or_family_turn_indicator"
+    },
+    "visual_style": {
+      "look": "animación ilustrada didáctica, no hiperrealista",
+      "palette": [
+        "deep evergreen",
+        "warm candle gold",
+        "soft midnight blue",
+        "cream parchment"
+      ],
+      "lighting": "luz de velas y atardecer andino suave",
+      "camera": "planos estables, movimientos lentos, cortes limpios entre secciones",
+      "avoid": [
+        "horror",
+        "sangre",
+        "gore",
+        "texto ilegible",
+        "marcas comerciales",
+        "año calendario en pantalla"
+      ],
+      "referencia": "Estética tipo Studio Ghibli: fondos pintados a mano, línea suave, luz cálida y detalle en objetos cotidianos. Ver docs/VISUAL_STYLE.md.",
+      "fondos": "pintados a mano: gouache y acuarela con textura de papel visible",
+      "linea": "trazo fino marrón oscuro o gris carbón; nunca negro puro",
+      "paleta_extra": [
+        "ocres",
+        "maderas cálidas",
+        "azul profundo de noche",
+        "luz dorada incandescente (faroles, velas, estrellas, fogatas)"
+      ],
+      "personajes": "rostros redondeados, proporciones amables, gestos legibles, ropa con pliegues simples",
+      "objetos": "comida humeante, tazas de cerámica, libros de oración gastados, luces enrolladas en el pesebre",
+      "ritmo": "principio de Ma: planos de 4–8 s, cámara lenta, sin cortes cada segundo",
+      "movimiento_ambiental": [
+        "vapor de la olla o la taza",
+        "llama de vela titilando",
+        "estrellas que parpadean",
+        "cortina o pelo con brisa"
+      ],
+      "movimiento_personajes": [
+        "parpadear",
+        "sonreír",
+        "mecer una maraca",
+        "tocar cuerdas de guitarra",
+        "mirar la estrella de Belén"
+      ],
+      "prompt_imagen": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+      "prompt_video": "Gentle traditional 2D hand-drawn animation in a calm Studio Ghibli style, slow and steady camera movement, subtle ambient motion (flickering candle flames, rising steam, twinkling stars, soft breathing and blinking), peaceful contemplative pacing, no abrupt cuts",
+      "prompt_imagen_sin_marca": "2D hand-painted animated film still in the style of a Japanese hand-drawn animated film, lush gouache and watercolor background with visible paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight against deep indigo starry night skies, rich organic details, rounded gentle faces, cozy serene atmosphere, 16:9 widescreen composition, no text, no watermark",
+      "prompt_video_sin_marca": "Gentle traditional 2D hand-drawn animation, calm slow camera movement, subtle ambient motion (flickering candle flames, rising steam, twinkling stars, soft breathing and blinking), peaceful contemplative pacing, no abrupt cuts, no text",
+      "nota_marca": "Si Gemini rechaza el prompt por mencionar el estudio, usar prompt_*_sin_marca. Describir el estilo por rasgos, no por nombre de estudio."
+    },
+    "generation": {
+      "channel": "browser",
+      "url": "https://gemini.google.com/app",
+      "session": "reuse_user_logged_in_browser",
+      "images_provider": "gemini_nano_banana",
+      "video_provider": "gemini_omni_flash",
+      "visual_flow": "nano_banana_keyframe_then_omni_flash_animate",
+      "music_provider": "zuno_original_villancicos",
+      "image_prompt_suffix": "Colombian Christmas novena educational illustration, warm candlelight, soft cinematic lighting, family-friendly, no text overlays, no watermarks, no year labels",
+      "video_prompt_suffix": "gentle camera drift, subtle candle flicker, peaceful festive atmosphere, educational storybook motion, no text on screen"
+    },
+    "youtube": {
+      "playlist": "Novena de Aguinaldos",
+      "made_for_kids": false,
+      "visibility": "public",
+      "monetization_goal": "future",
+      "check_content_id_before_season": true,
+      "season_ops_reminder": "16-dec traditional novena start — check Content ID; not a year brand",
+      "quality_bar": "docs/QUALITY_MANIFESTO.md"
+    },
+    "duration_planned_s": 1394,
+    "visual_system": {
+      "name": "libro_ilustrado",
+      "doc": "docs/BOOK_FORMAT.md",
+      "layout": "assets/common/book/layout.json",
+      "summary": "Tras la bienvenida el video ocurre dentro de un libro infantil ilustrado. Página izquierda: texto legible. Página derecha: imagen animada de lo que pasa. Pasa de página al cambiar de escena.",
+      "max_words_per_page": 55
+    }
+  },
+  "chapters_template": [
+    {
+      "at": "00:00",
+      "id": "bienvenida",
+      "label": "Bienvenida"
+    },
+    {
+      "at": "00:33",
+      "id": "lector_azar",
+      "label": "Lector al azar"
+    },
+    {
+      "at": "00:33",
+      "id": "oracion_todos_los_dias",
+      "label": "Oración para todos los días"
+    },
+    {
+      "at": "03:14",
+      "id": "consideracion",
+      "label": "Consideración del Día N"
+    },
+    {
+      "at": "05:56",
+      "id": "oracion_virgen_jose",
+      "label": "Oración a la Virgen / San José"
+    },
+    {
+      "at": "09:10",
+      "id": "gozos",
+      "label": "Gozos"
+    },
+    {
+      "at": "16:57",
+      "id": "oracion_nino",
+      "label": "Oración al Niño Jesús"
+    },
+    {
+      "at": "18:46",
+      "id": "mision_dia",
+      "label": "Misión del día"
+    },
+    {
+      "at": "19:23",
+      "id": "villancico",
+      "label": "Villancico final y compartir"
+    }
+  ],
+  "composition": {
+    "note": "9 bloques. Común se reutiliza. Por día cambian: consideración, lista de misiones (4) y cierre.",
+    "order": [
+      "bienvenida",
+      "lector_azar",
+      "oracion_todos_los_dias",
+      "consideracion",
+      "oracion_virgen_jose",
+      "gozos",
+      "oracion_nino",
+      "mision_dia",
+      "villancico"
+    ],
+    "common_dir": "assets/common",
+    "day_dir": "assets/dia_{n}",
+    "day_files": "days/day_{nn}.json",
+    "run_of_show_doc": "docs/STRUCTURE.md",
+    "decisions": {
+      "random_reader": "before_oracion_todos_los_dias",
+      "gozos": "after_virgen_jose_before_nino",
+      "ending": "mision_then_villancico"
+    },
+    "total_planned_s": 1194
+  },
+  "pipeline": {
+    "docs": [
+      "docs/INDEX.md",
+      "docs/DECISION_LOG.md",
+      "docs/AUDIO.md",
+      "docs/TV_FORMAT.md"
+    ],
+    "assembly": {
+      "engine": "ffmpeg",
+      "script": "scripts/assemble_day.sh",
+      "usage": "./scripts/assemble_day.sh {1-9}",
+      "concat_order": [
+        "assets/common/escena_01_bienvenida.mp4",
+        "assets/common/escena_02_lector_azar.mp4",
+        "assets/common/escena_03_oracion.mp4",
+        "assets/dia_{n}/escena_04_consideracion.mp4",
+        "assets/common/escena_05_virgen_jose.mp4",
+        "assets/common/escena_06_gozos.mp4",
+        "assets/common/escena_07_nino.mp4",
+        "assets/common/escena_08_mision.mp4",
+        "assets/common/escena_09_villancico.mp4"
+      ],
+      "status_hud": {
+        "enabled": true,
+        "position": "top_left_title_safe",
+        "x": 192,
+        "y": 108,
+        "fontsize": 28,
+        "format": "DÍA {n} • {BLOQUE}",
+        "labels": [
+          "BIENVENIDA",
+          "LECTOR AL AZAR",
+          "ORACIÓN",
+          "CONSIDERACIÓN",
+          "VIRGEN Y SAN JOSÉ",
+          "GOZOS",
+          "NIÑO JESÚS",
+          "MISIÓN DEL DÍA",
+          "VILLANCICO"
+        ],
+        "note": "Misión del día: además se superponen las 4 misiones del día desde assets/common/misiones_del_dia.json"
+      },
+      "subtitles": {
+        "burn_in": true,
+        "file": "assets/common/gozos.srt",
+        "apply_to": "escena_06_gozos",
+        "force_style": "FontName=Arial Black,FontSize=64,PrimaryColour=&H00FFFFFF&,OutlineColour=&H00000000&,BackColour=&H80000000&,BorderStyle=3,Outline=3,Alignment=2,MarginL=192,MarginR=192,MarginV=120"
+      },
+      "audio": {
+        "narration_lufs": -14,
+        "music_under_voice_db": -22,
+        "ducking": "sidechaincompress"
+      },
+      "output": "output/dia_{n}_final.mp4"
+    }
+  },
+  "common": {
+    "bienvenida": {
+      "id": "bienvenida",
+      "part": "Bienvenida",
+      "order": 1,
+      "scene_nn": "01",
+      "reuse": "all_days",
+      "duration_s": 122,
+      "narration_es": "Bienvenidos a la Novena de Aguinaldos. Vamos a rezar en familia, con calma, para preparar el corazón a la Navidad.",
+      "on_screen_text": [
+        "Novena de Aguinaldos"
+      ],
+      "image_prompt": "See pipeline.browser.json parts 01a, 01b, 01c",
+      "video_prompt": "See pipeline.browser.json parts 01a, 01b, 01c",
+      "assets": {
+        "parts": {
+          "01a": {
+            "scope": "common",
+            "video": "assets/common/escena_01a_intro_montage.mp4",
+            "image": "assets/common/escena_01a_intro_montage.png"
+          },
+          "01b": {
+            "scope": "common",
+            "video": "assets/common/escena_01b_casa_libro.mp4",
+            "image": "assets/common/escena_01b_casa_libro.png"
+          },
+          "01c": {
+            "scope": "day",
+            "video": "assets/dia_{n}/escena_01c_libro_dia.mp4",
+            "image": "assets/dia_{n}/escena_01c_libro_dia.png"
+          },
+          "01d": {
+            "scope": "common",
+            "video": "assets/common/escena_01d_libro_intencion.mp4",
+            "image": "assets/common/escena_01d_libro_intencion.png"
+          }
+        },
+        "narration": "assets/common/narration_01_bienvenida.mp3",
+        "narration_intencion": "assets/common/narration_01_intencion.mp3",
+        "status": "pending"
+      },
+      "family_actions": [
+        "pensar mentalmente a quién o a qué dedican la novena",
+        "encender una vela en familia y compartirla entre todos",
+        "recordar la intención los 9 días"
+      ],
+      "beats": [
+        {
+          "at_s": 0,
+          "part": "01a",
+          "shot": "intro_montage",
+          "desc": "Montaje de lugares y tradiciones navideñas de Latinoamérica: iglesias, plazas con faroles, pesebres, velitas, buñuelos y natilla, familias rezando. Sin texto ni banderas.",
+          "narration": "common/narration_01_bienvenida"
+        },
+        {
+          "at_s": 20,
+          "part": "01b",
+          "shot": "sky_to_house_to_book",
+          "desc": "La cámara baja desde el cielo estrellado hasta la casa de una familia que reza la novena; entra por la ventana, se acerca a la mesa y se detiene sobre el libro abierto en el centro hasta llenar el cuadro.",
+          "narration": null
+        },
+        {
+          "at_s": 35,
+          "part": "01c",
+          "shot": "book_day_spread",
+          "desc": "Doble página del libro. Izquierda: enunciado del día + resumen en una frase. Derecha: ilustración animada de lo que pasó ese día.",
+          "narration": "dia/narration_01_enunciado",
+          "on_screen_source": "days/day_NN.json → enunciado + resumen_una_frase"
+        },
+        {
+          "at_s": 75,
+          "part": "01d",
+          "shot": "book_intencion",
+          "desc": "Cambio de página. Izquierda: intención del día. Derecha: familia que enciende una vela.",
+          "narration": "common/narration_01_intencion"
+        }
+      ],
+      "intencion": {
+        "narration_es": "Antes de empezar, cada uno piense a quién o a qué le quiere dedicar esta novena. Puede ser una persona, una necesidad, un agradecimiento. Durante estos nueve días, tengan presente esa intención y recen con fe. Si pueden, enciendan una vela en familia, y compártanla entre todos.",
+        "on_screen_es": "¿A quién o a qué le dedicas esta novena?\nTen presente tu intención estos 9 días, con fe.\nEnciendan una vela en familia.",
+        "asset": "assets/common/narration_01_intencion.mp3"
+      },
+      "scene_parts": [
+        "01a_intro_montage (común)",
+        "01b_casa_libro (común)",
+        "01c_libro_dia (por día)",
+        "01d_libro_intencion (común)"
+      ],
+      "timeline": {
+        "intro_montage_s": 20,
+        "house_zoom_s": 15,
+        "book_day_s": 40,
+        "book_intention_s": 45,
+        "hud_from_s": 20,
+        "card_from_s": 38,
+        "card_until_s": 70,
+        "intention_from_s": 78,
+        "intention_until_s": 100
+      }
+    },
+    "lector_azar": {
+      "id": "lector_azar",
+      "part": "Lector al azar",
+      "order": 2,
+      "scene_nn": "02",
+      "reuse": "all_days",
+      "duration_s": 63,
+      "narration_es": "Antes de empezar, elijamos quién lee hoy. Que cada uno diga un número, o dejen que la ruleta decida.",
+      "on_screen_text": [
+        "¿Quién lee hoy?"
+      ],
+      "family_actions": [
+        "sorteo de lector (ruleta o número)",
+        "el lector toma el libreto"
+      ],
+      "response_cues": [
+        {
+          "text": "¿Quién lee hoy?",
+          "pause_after_s": 2.0,
+          "visual": "roulette_or_countdown",
+          "on_screen": true
+        }
+      ],
+      "image_prompt": "Warm family circle choosing who reads, playful roulette-like wheel as storybook illustration, nativity in background, 16:9, no text, no year",
+      "video_prompt": "Gentle spin of a festive wheel then soft focus on a family member smiling as the reader, calm festive motion",
+      "assets": {
+        "image": "assets/common/escena_02_lector_azar.png",
+        "video": "assets/common/escena_02_lector_azar.mp4",
+        "narration": "assets/common/narration_02_lector_azar.mp3",
+        "status": "pending"
+      }
+    },
+    "oracion_todos_los_dias": {
+      "id": "oracion_todos_los_dias",
+      "part": "Oración para todos los días",
+      "order": 3,
+      "scene_nn": "03",
+      "reuse": "all_days",
+      "duration_s": 132,
+      "narration_es": "Oración para todos los días. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén. Dios mío, Señor mío…",
+      "response_cues": [
+        {
+          "text": "Padre Nuestro",
+          "pause_after_s": 1.5,
+          "visual": "progress_bar",
+          "on_screen": true
+        },
+        {
+          "text": "Ave María",
+          "pause_after_s": 1.5,
+          "visual": "progress_bar",
+          "on_screen": true
+        },
+        {
+          "text": "Gloria",
+          "pause_after_s": 1.5,
+          "visual": "progress_bar",
+          "on_screen": true
+        }
+      ],
+      "on_screen_text": [
+        "Oración para todos los días"
+      ],
+      "image_prompt": "Colombian family praying before nativity, soft candlelight, educational storybook 16:9, no text, no year",
+      "video_prompt": "Slow push-in to family praying at nativity, gentle candle flicker",
+      "assets": {
+        "image": "assets/common/escena_03_oracion.png",
+        "video": "assets/common/escena_03_oracion.mp4",
+        "narration": "assets/common/narration_03_oracion.mp3",
+        "status": "pending"
+      }
+    },
+    "oracion_virgen_jose": {
+      "id": "oracion_virgen_jose",
+      "part": "Oración a la Virgen / San José",
+      "order": 5,
+      "scene_nn": "05",
+      "reuse": "all_days",
+      "duration_s": 210,
+      "narration_es": "Oramos a la Virgen María y a San José, protectores de la Sagrada Familia…",
+      "response_cues": [
+        {
+          "text": "Santa María, Madre de Dios…",
+          "pause_after_s": 1.5,
+          "visual": "progress_bar",
+          "on_screen": true
+        }
+      ],
+      "on_screen_text": [
+        "Oración a la Virgen y a San José"
+      ],
+      "image_prompt": "Mary and Joseph illustrated with gentle reverence, Colombian Christmas palette, educational storybook 16:9, no text",
+      "video_prompt": "Soft camera drift around Mary and Joseph figures near nativity, calm reverence",
+      "assets": {
+        "image": "assets/common/escena_05_virgen_jose.png",
+        "video": "assets/common/escena_05_virgen_jose.mp4",
+        "narration": "assets/common/narration_05_virgen_jose.mp3",
+        "status": "pending"
+      },
+      "family_actions": [
+        "una persona voluntaria (de cualquier edad) coloca la figura en el pesebre"
+      ]
+    },
+    "gozos": {
+      "id": "gozos",
+      "part": "Gozos",
+      "order": 6,
+      "scene_nn": "06",
+      "reuse": "all_days",
+      "duration_s": 358,
+      "narration_es": "Ahora los gozos. Primero escuchamos la lectura, y luego cantamos todos juntos.",
+      "response_cues": [
+        {
+          "text": "Ven a nuestras almas, Jesús",
+          "pause_after_s": 1.0,
+          "visual": "karaoke_highlight",
+          "on_screen": true
+        }
+      ],
+      "on_screen_text": [
+        "Gozos"
+      ],
+      "subtitles": "assets/common/gozos.srt",
+      "hardsub_karaoke": true,
+      "image_prompt": "Joyful Colombian family singing novena gozos around nativity, festive but reverent, educational storybook 16:9, no text",
+      "video_prompt": "Gentle orbit around singing family at nativity, call-and-response energy without chaos",
+      "assets": {
+        "image": "assets/common/escena_06_gozos.png",
+        "video": "assets/common/escena_06_gozos.mp4",
+        "narration": "assets/common/narration_06_gozos.mp3",
+        "status": "pending",
+        "estribillo": "assets/common/gozos_estribillo.mp3"
+      },
+      "family_actions": [
+        "el lector lee el gozo",
+        "todos cantan el estribillo juntos"
+      ],
+      "flow": [
+        "lectura del gozo (lector al azar)",
+        "todos cantan el estribillo 'Ven, ven, ven'"
+      ],
+      "refrain": {
+        "title": "Ven, ven, ven",
+        "provider": "zuno",
+        "original": true,
+        "lyrics_es": [
+          "¡Ven, ven, ven!",
+          "Ven a nuestras almas, Jesús",
+          "¡Ven, ven, ven, ven!",
+          "Ven a nuestras almas, Jesús",
+          "¡Ven, ven a nuestras almas!",
+          "No tardes tanto, no tardes tanto",
+          "Jesús, ven, ven, ven, ven"
+        ],
+        "asset": "assets/common/gozos_estribillo.mp3",
+        "zuno_style_notes": "Estribillo coral, fácil de cantar en sala, tempo medio, voces de familia, original"
+      }
+    },
+    "oracion_nino": {
+      "id": "oracion_nino",
+      "part": "Oración al Niño Jesús",
+      "order": 7,
+      "scene_nn": "07",
+      "reuse": "all_days",
+      "duration_s": 148,
+      "narration_es": "Oración al Niño Jesús. Dulce Jesús, niño hermoso…",
+      "response_cues": [
+        {
+          "text": "Niño Jesús, ven a nuestra casa",
+          "pause_after_s": 1.5,
+          "visual": "progress_bar",
+          "on_screen": true
+        }
+      ],
+      "on_screen_text": [
+        "Oración al Niño Jesús"
+      ],
+      "image_prompt": "Close reverent view of Child Jesus in nativity, soft golden candlelight, educational storybook 16:9, no text",
+      "video_prompt": "Slow close-up drift to Child Jesus in manger, peaceful glow",
+      "assets": {
+        "image": "assets/common/escena_07_nino.png",
+        "video": "assets/common/escena_07_nino.mp4",
+        "narration": "assets/common/narration_07_nino.mp3",
+        "status": "pending"
+      },
+      "family_actions": [
+        "una petición breve por persona (2–3 voluntarios)"
+      ]
+    },
+    "mision_dia": {
+      "id": "mision_dia",
+      "part": "Misión del día",
+      "order": 8,
+      "scene_nn": "08",
+      "reuse": "visual_all_days_list_per_day",
+      "duration_s": 72,
+      "narration_es": "Esta es nuestra misión del día. Hoy hay cuatro opciones: elijan un número al azar y comprométanse a cumplirla antes de mañana.",
+      "on_screen_text": [
+        "Misión del día"
+      ],
+      "mission_source": "assets/common/misiones_del_dia.json → by_day[N]",
+      "max_options": 4,
+      "family_actions": [
+        "sorteo de 1 de 4 misiones",
+        "leerla en voz alta",
+        "comprometerse a cumplirla"
+      ],
+      "response_cues": [
+        {
+          "text": "¿Cuál misión nos tocó?",
+          "pause_after_s": 2.0,
+          "visual": "roulette_or_countdown",
+          "on_screen": true
+        }
+      ],
+      "image_prompt": "Cozy family corner near nativity with a simple mission card and candle, storybook illustration 16:9, no text, no year",
+      "video_prompt": "Soft push-in to a nativity corner with a warm card on the table, gentle candle flicker, calm purposeful mood",
+      "assets": {
+        "image": "assets/common/escena_08_mision.png",
+        "video": "assets/common/escena_08_mision.mp4",
+        "narration": "assets/common/narration_08_mision.mp3",
+        "status": "pending"
+      }
+    },
+    "villancico": {
+      "id": "villancico",
+      "part": "Villancico final y compartir",
+      "order": 9,
+      "scene_nn": "09",
+      "reuse": "all_days_visual_and_music",
+      "duration_s": 128,
+      "suggested_song": "Villancico original generado en Suno (espíritu colombiano; no rip de temas con copyright)",
+      "narration_es_template": "Terminamos con nuestro villancico. {cierre}",
+      "on_screen_text": [
+        "Villancico",
+        "Compartir en familia"
+      ],
+      "image_prompt": "Family gathered around a table sharing simple food and warm drinks beside the nativity, candlelight, joyful and warm, educational storybook 16:9, no text, no year",
+      "video_prompt": "Gentle festive motion: family smiles and passes a shared plate near the nativity, warm candlelight, calm finale",
+      "assets": {
+        "image": "assets/common/escena_09_villancico.png",
+        "video": "assets/common/escena_09_villancico.mp4",
+        "music_bed": "assets/common/music_bed.mp3",
+        "villancico": "assets/common/villancico_finale.mp3",
+        "status": "pending"
+      },
+      "family_actions": [
+        "eco de una línea",
+        "palmas suaves",
+        "compartir un alimento o algo en familia"
+      ],
+      "cierre_in_day_file": "days/day_NN.json → cierre_narration_es",
+      "compartir": {
+        "narration_es": "Para cerrar, si pueden, compartan algo en familia: un alimento, una bebida caliente o un detalle. Compartir la mesa también es parte de la Navidad.",
+        "on_screen_es": "Compartan algo en familia\n(un alimento, una bebida, un detalle)",
+        "asset": "assets/common/narration_09_compartir.mp3",
+        "comidas_catalog": "assets/common/comidas_tipicas.json",
+        "comidas_doc": "docs/COMIDAS_TIPICAS.md"
+      }
+    }
+  },
+  "day_template": {
+    "id": "consideracion",
+    "part": "Consideración / oración del día",
+    "order": 4,
+    "scene_nn": "04",
+    "reuse": "per_day",
+    "duration_s": 169,
+    "fields_required": [
+      "day",
+      "title",
+      "theme",
+      "narration_es",
+      "on_screen_text",
+      "image_prompt",
+      "video_prompt",
+      "family_question",
+      "cierre_narration_es"
+    ],
+    "assets_pattern": {
+      "image": "assets/dia_{n}/escena_04_consideracion.png",
+      "video": "assets/dia_{n}/escena_04_consideracion.mp4",
+      "narration": "assets/dia_{n}/narration_04_consideracion.mp3",
+      "cierre": "assets/dia_{n}/narration_09_cierre.mp3"
+    }
+  },
+  "days_index": [
+    {
+      "day": 1,
+      "file": "days/day_01.json",
+      "title": "El Verbo eterno decide hacerse hombre"
+    },
+    {
+      "day": 2,
+      "file": "days/day_02.json",
+      "title": "El sí de María"
+    },
+    {
+      "day": 3,
+      "file": "days/day_03.json",
+      "title": "El Niño Jesús: alma y cuerpo"
+    },
+    {
+      "day": 4,
+      "file": "days/day_04.json",
+      "title": "El Niño Jesús ora en el seno de María"
+    },
+    {
+      "day": 5,
+      "file": "days/day_05.json",
+      "title": "La espera de María"
+    },
+    {
+      "day": 6,
+      "file": "days/day_06.json",
+      "title": "El censo: por qué Belén"
+    },
+    {
+      "day": 7,
+      "file": "days/day_07.json",
+      "title": "El viaje a Belén"
+    },
+    {
+      "day": 8,
+      "file": "days/day_08.json",
+      "title": "Sin posada en Belén"
+    },
+    {
+      "day": 9,
+      "file": "days/day_09.json",
+      "title": "La noche de Navidad"
+    }
+  ],
+  "style_suffix_image": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "style_suffix_video": "Gentle traditional 2D hand-drawn animation in a calm Studio Ghibli style, slow and steady camera movement, subtle ambient motion (flickering candle flames, rising steam, twinkling stars, soft breathing and blinking), peaceful contemplative pacing, no abrupt cuts"
+}

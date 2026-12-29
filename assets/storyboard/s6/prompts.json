@@ -1,0 +1,182 @@
+{
+  "section": "S6",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S6-00",
+      "time": "",
+      "title": "La familia lista para cantar",
+      "needs_family": true,
+      "scene": "The family seated in a half circle around the home nativity, each holding a small booklet, smiling and ready to sing, candlelight, joyful but reverent. No text. Everyone is reading their booklet. The small fluffy white curly French poodle sits at the little girl's feet wearing tiny round glasses like the grandmother's, reading its own small open booklet between its front paws. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S6-01",
+      "time": "",
+      "title": "Gozo 1: Sapiencia suma",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of Niño Jesús sentado entre libros antiguos y velas, luz dorada de sabiduría. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-02",
+      "time": "",
+      "title": "Gozo 2: Adonai potente",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of Moisés bajando de la montaña con las tablas de la ley y un resplandor. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-03",
+      "time": "",
+      "title": "Gozo 3: Raíz de Jesé",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of un gran árbol de raíces profundas del que brota una flor de nardo y un lirio. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-04",
+      "time": "",
+      "title": "Gozo 4: Llave de David",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of una gran llave dorada abriendo las puertas de un palacio, de donde sale un prisionero libre. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-05",
+      "time": "",
+      "title": "Gozo 5: Lumbre de Oriente",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of un amanecer con sol naciente y una estrella sobre el pesebre, el Niño sonriendo. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-06",
+      "time": "",
+      "title": "Gozo 6: Espejo sin mancha",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of un espejo de agua limpia que refleja una estrella y a un niño sonriendo. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-07",
+      "time": "",
+      "title": "Gozo 7: Rey de las naciones",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of un pastor con cayado entre ovejas y corderos mansos, y el Niño con ellos. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-08",
+      "time": "",
+      "title": "Gozo 8: Ábranse los cielos",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of un cielo abierto del que cae rocío luminoso sobre una flor del campo que brota. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-09",
+      "time": "",
+      "title": "Gozo 9: María y José",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of Mary with open arms and Joseph with ready hands waiting for the child, gentle light. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-10",
+      "time": "",
+      "title": "Gozo 10: Auxilio del débil",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of una familia que consuela a una persona triste con un abrazo y una vela. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-11",
+      "time": "",
+      "title": "Gozo 11: Véante mis ojos",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of una persona de rodillas ante el pesebre con los brazos extendidos, lágrimas de alegría. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-12",
+      "time": "",
+      "title": "Gozo 12: Salvador nuestro",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of todos juntos, jóvenes y mayores, con las manos alzadas bajo la estrella sobre el pesebre. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S6-13",
+      "time": "",
+      "title": "La familia canta el estribillo ¡Ven, ven, ven!",
+      "needs_family": true,
+      "scene": "Warm cozy living room at night by candlelight: the same modern family of five from the family character sheet joyfully singing Christmas gozos together around the glowing home nativity scene. Father (short dark hair, clean-shaven, green plaid flannel shirt) happily plays a small wooden acoustic guitar while singing; mother (light chestnut high ponytail, green eyes, mustard sweater) and grandmother (short chestnut hair with a few silver streaks, round glasses, lilac cardigan) clap and sing warmly; ten-year-old boy (short dark hair, maroon hoodie) shakes a festive wooden tambourine smiling; five-year-old girl (two pigtails, pink rainbow sweatshirt) claps and sings joyfully; their small fluffy white curly French poodle (tiny round pom-pom tail) sits happily wagging its tail. Warm glowing paper lanterns overhead, festive joyful family energy. No text, no musical note letters, no watermarks."
+    },
+    {
+      "id": "S6-13b",
+      "time": "",
+      "title": "Estribillo 2 — Guitarra, maracas, pandereta y cascabeles",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. The joyful family stays in their exact seats singing Christmas carols with gentle rhythmic motion: father strums his acoustic guitar softly, mother shakes colorful maracas gently, boy taps his tambourine lightly, tiny girl rings small golden jingle bells, grandmother smiles and claps gently, and the white fluffy poodle stays sitting happily with its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The foreground candles, nativity lights, and paper lanterns flicker warmly, and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13c",
+      "time": "",
+      "title": "Estribillo 3 — Claves, triángulo y pandereta con cintas",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Father gently clicks the wooden claves together in rhythm, boy lightly strikes the silver triangle with its metal beater, tiny girl happily shakes her tambourine with colorful ribbons swaying softly, mother and grandmother smile and clap warmly, and the fluffy white poodle looks up happily wagging lightly. The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13d",
+      "time": "",
+      "title": "Estribillo 4 — Maracas, tambor y guitarra",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Grandmother and tiny girl gently shake their colorful wooden maracas in rhythm, father softly strums his acoustic guitar, boy lightly taps his red-and-wood snare drum with the wooden drumsticks, mother smiles and claps warmly, and the fluffy white poodle sits happily in the center keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13e",
+      "time": "",
+      "title": "Estribillo 5 — Xilófono colorido junto al perrito",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Tiny girl kneeling on the rug softly taps the colorful wooden xylophone bars with her two mallets, father gently strums his acoustic guitar, grandmother, mother, and boy smile and clap warmly in rhythm, and the fluffy white poodle sits right beside the girl tilting its head happily while keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13f",
+      "time": "",
+      "title": "Estribillo 6 — Guitarra, guacharaca y pandereta",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Father softly strums his acoustic guitar, boy gently scrapes the traditional wooden guacharaca with the small stick, mother shakes her wooden tambourine lightly, grandmother lovingly holds the tiny girl as she sways and sings with joyful raised arms, and the fluffy white poodle sits happily keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13g",
+      "time": "",
+      "title": "Estribillo 7 — Semicírculo de pie con farolitos",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Family standing in a warm semicircle softly sway and sing holding glowing paper lanterns, tambourines, and maracas around the single glowing nativity manger while father softly strums his acoustic guitar, and the fluffy white poodle sits happily in front keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13h",
+      "time": "",
+      "title": "Estribillo 8 — Mamá con guitarra y niña con cascabeles",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Mother smiles warmly while softly strumming her acoustic guitar, tiny girl gently shakes her golden jingle bells right beside the fluffy white poodle (keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL, never lengthen it), and father, boy, and grandmother clap and shake maracas softly behind them. The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13i",
+      "time": "",
+      "title": "Estribillo 9 — Flauta dulce, pandereta y triángulo",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Boy gently plays his wooden recorder flute with subtle finger movement, tiny girl sways happily shaking her ribbon tambourine, grandmother softly taps her silver musical triangle, and father and mother smile and clap gently in rhythm. The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13j",
+      "time": "",
+      "title": "Estribillo 10 — Cucharas de palo, maracas y velas",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Seated on the woven rug around the three glowing candles, father and grandmother rhythmically click wooden spoons together, mother shakes colorful maracas softly, boy taps his tambourine, tiny girl claps joyfully, and the fluffy white poodle stays curled happily keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen it). The candles and nativity lights flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13k",
+      "time": "",
+      "title": "Estribillo 11 — Coro bajo faroles de estrella",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Elevated wide view of the joyful family choir beneath glowing star-shaped paper lanterns and pine garlands: grandmother softly taps the silver triangle, mother gently shakes two colorful maracas, father softly strums his acoustic guitar, boy lightly taps his tambourine, tiny girl kneels on the rug clapping happily, and the fluffy white poodle sits happily keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The three candles on the coffee table and the single glowing nativity manger by the starry window flicker warmly. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    },
+    {
+      "id": "S6-13l",
+      "time": "",
+      "title": "Estribillo 12 — Cierre festivo junto al pesebre",
+      "needs_family": true,
+      "scene": "Animate this exact Studio Ghibli 2D hand-painted watercolor illustration without changing the composition, colors, or style. Keep the camera completely locked off, with no zoom and no pan. Festive finale around the single brilliantly glowing nativity manger on the wooden table: grandmother lightly plays her wooden tambourine, mother gently shakes two colorful maracas, father smiles and sings warmly, boy joyfully raises and taps his tambourine, tiny girl happily lifts both hands ringing golden jingle bells, and the fluffy white poodle sits front-center smiling and keeping its SHORT, ROUND, PUFFY POM-POM BALL TAIL (never lengthen the tail). The candles, nativity lights, and glowing lanterns flicker warmly and stars twinkle quietly through the window. Slow, joyful, continuous, reversible motion. NO text, NO letters, NO cuts."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "section": "S9",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S9-01",
+      "time": "",
+      "title": "La familia canta el villancico",
+      "needs_family": true,
+      "scene": "The family standing close together in the living room clapping softly and singing, the little girl on the grandmother's lap-side, the nativity glowing behind, festive warm light with a few paper lanterns. No text. The small fluffy white curly French poodle wags its tiny round pom-pom tail near the little girl. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S9-02",
+      "time": "",
+      "title": "Compartir en familia",
+      "needs_family": true,
+      "scene": "Warm living room by candlelight: the modern family of five relaxed around a table sharing cups of hot chocolate and a basket of bread, talking and smiling, passing a cup to each other; the nativity glows in the corner. In the soft background, small and painted gently without drawing attention, the typical dishes of the day sit on a side table: golden Colombian buñuelos with a bowl of syrup, a clay pot of Pacific encocado de pescado with coconut sauce and rice, and a platter of Llanos carne asada with yuca and arepa. They must look like quiet details of a cozy Christmas table, never the focus. No text. The small fluffy white curly French poodle waits politely under the table, tiny round pom-pom tail visible. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S9-03",
+      "time": "",
+      "title": "Compartir, otro ángulo",
+      "needs_family": false,
+      "scene": "Wider, calmer angle of the same cozy room at night: the family seated on the sofa and chairs, chatting softly with cups in hand, a candle and the nativity glowing, a window with stars. In the soft background, small and painted gently without drawing attention, the typical dishes of the day sit on a side table: golden Colombian buñuelos with a bowl of syrup, a clay pot of Pacific encocado de pescado with coconut sauce and rice, and a platter of Llanos carne asada with yuca and arepa. They must look like quiet details of a cozy Christmas table, never the focus. No text. The small fluffy white curly French poodle lies on the rug by the sofa, tiny round pom-pom tail visible. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S9-09",
+      "title": "Día 9: fondo para la foto familiar",
+      "needs_family": false,
+      "scene": "A beautiful festive Christmas background meant to be used as a TV backdrop for a family photo: a glowing home nativity scene with the star of Bethlehem, warm golden lights, garlands, paper lanterns and soft bokeh-like painted sparkles, with a wide empty clear area in the lower center where people will stand in front of the screen. Painted in warm gold, deep red and green. No people. No text, no letters."
+    }
+  ]
+}

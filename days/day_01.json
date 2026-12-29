@@ -1,0 +1,63 @@
+{
+  "day": 1,
+  "title": "El Verbo eterno decide hacerse hombre",
+  "theme": "En el cielo eterno, el Hijo de Dios decide hacerse hombre por amor para salvarnos.",
+  "cierre_narration_es": "Hasta mañana, en el día dos de la novena.",
+  "assets": {
+    "image": "assets/dia_1/escena_04_consideracion.png",
+    "video": "assets/dia_1/escena_04_consideracion.mp4",
+    "narration": "assets/dia_1/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_1/narration_09_cierre.mp3",
+    "status": "ready",
+    "enunciado": "assets/dia_1/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_1/book_pages_hd/D1-S1-06.png",
+    "libro_dia_video": "assets/dia_1/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "En el principio de los tiempos el Verbo reposaba en el seno de su Padre en lo más alto de los cielos; allí era la causa, a la par que el modelo de toda la creación. En esas profundidades de una incalculable eternidad permanecía el Niño de Belén antes de que se dignara bajar a la Tierra y tomara visiblemente posesión de la gruta de Belén. Allí es donde debemos buscar sus principios que jamás han comenzado; de allí debemos datar la genealogía de lo eterno, que no tiene antepasados y contemplar la vida de complacencia infinita que allí llevaba. La vida del Verbo eterno en el seno de su Padre era una vida maravillosa y sin embargo, ¡misterio sublime!, busca otra morada, una mansión creada. No era porque en su mansión eterna faltase algo a su infinita felicidad, sino porque su misericordia infinita anhelaba la redención y la salvación del género humano, que sin él no podría verificarse. El pecado de Adán había ofendido a Dios y esa ofensa infinita no podía ser condonada sino por los méritos del mismo Dios. La raza de Adán había desobedecido y merecido un castigo eterno; era pues necesario para salvarla y satisfacer su culpa, que Dios, sin dejar el cielo, tomase la forma del hombre sobre la Tierra y con la obediencia a los designios de su Padre expiase aquella desobediencia, ingratitud y rebeldía. Era necesario, en las miras de su amor, que tomase la forma, las debilidades e ignorancias sistemáticas del hombre; que creciese para darle crecimiento espiritual; que sufriese, para enseñarle a morir a sus pasiones y a su orgullo. Y por eso el Verbo eterno, ardiendo en deseos de salvar al hombre, resolvió hacerse hombre también y así redimir al culpable.",
+    "on_screen_text": [
+      "Día 1",
+      "El Verbo eterno decide hacerse hombre"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Catedral de Sal de Zipaquirá iluminada con calidez"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "El Verbo eterno en la gloria del Padre y su decisión de encarnarse"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "La familia reflexiona sobre acercarse con cariño"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of golden heavenly light descending through starry indigo sky toward Bethlehem, warm candle glow, no text",
+    "video_prompt": "Gentle slow drift over celestial golden light and Bethlehem hills, subtle starry shimmer, storybook motion",
+    "church_anchor_id": "co_zipaquira",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_zipaquira",
+    "name": "Catedral de Sal",
+    "city": "Zipaquirá",
+    "country": "CO",
+    "image": "assets/common/churches/co_zipaquira.png",
+    "video": "assets/common/churches/co_zipaquira.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.1",
+  "family_question": "Dios decidió acercarse a nosotros por amor. ¿Cómo podemos acercarnos con cariño a alguien de nuestra familia o comunidad hoy?",
+  "enunciado": "Día 1: El Verbo eterno decide hacerse hombre",
+  "resumen_una_frase": "En el cielo eterno, el Hijo de Dios decide hacerse hombre por amor para salvarnos.",
+  "enunciado_narration_es": "Día 1. El Verbo eterno decide hacerse hombre. En el cielo eterno, el Hijo de Dios decide hacerse hombre por amor para salvarnos.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing a gentle 2D Studio Ghibli watercolor illustration of radiant golden heavenly light descending through deep indigo starry clouds over peaceful hills toward the tiny glowing grotto of Bethlehem far below. Warm candlelight, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; golden light shimmers softly over the hills of Bethlehem; candle glow flickers; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.1"
+}

@@ -1,0 +1,28 @@
+{
+  "note": "Geometria PROVISIONAL del libro. Calibrar una vez con el ultimo fotograma de escena_01b_casa_libro.mp4 y no volver a tocar.",
+  "calibrated": false,
+  "canvas": [1920, 1080],
+  "fonts": {
+    "page": "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
+    "ui": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "karaoke": "/System/Library/Fonts/Supplemental/Arial Black.ttf"
+  },
+  "hud": { "x": 192, "y": 108, "size_px": 28 },
+  "book": {
+    "left_page": { "x": 250, "y": 190, "w": 640, "h": 700 },
+    "right_page": { "x": 1030, "y": 190, "w": 640, "h": 700 },
+    "spread": { "x": 250, "y": 190, "w": 1420, "h": 700 }
+  },
+  "page_text": {
+    "title_px": 64,
+    "body_px": 56,
+    "line_gap_px": 10,
+    "ink_rgba": [58, 38, 24, 255],
+    "backing_rgba": [250, 240, 220, 235],
+    "backing": true,
+    "backing_padding_px": 24,
+    "max_words_per_page": 55
+  },
+  "mission_panel": { "size_px": 56, "gap_px": 24 },
+  "karaoke": { "size_px": 72, "bottom_margin_px": 120, "max_width_px": 1536 }
+}

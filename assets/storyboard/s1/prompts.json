@@ -1,0 +1,101 @@
+{
+  "section": "S1",
+  "note": "Imágenes fijas del storyboard visual (sin animar). Estilo constante + escena. Sin texto, sin letras, sin banderas.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S1-01",
+      "time": "0:00-0:08",
+      "title": "Montaje 1: plaza con faroles",
+      "needs_family": false,
+      "scene": "A small Andean town plaza at dusk on a Christmas novena evening, strings of warm paper lanterns hanging between whitewashed colonial houses with red tile roofs, a small white church with a bell tower in the background, open cobblestone plaza leading to the warm lit church doorway, soft golden glow, a few villagers in ruanas seen from behind. No Christmas tree, no nativity scene, no text, no letters, no flags."
+    },
+    {
+      "id": "S1-02",
+      "time": "0:08-0:14",
+      "title": "Montaje 2: pesebre con velitas",
+      "needs_family": false,
+      "scene": "A cozy home nativity scene on a wooden shelf: handmade clay figures of Mary, Joseph and the baby Jesus in a small stable with real moss, little candles lit around it, strings of tiny warm lights wrapped around the manger, soft golden glow. No people, no text."
+    },
+    {
+      "id": "S1-03",
+      "time": "0:14-0:20",
+      "title": "Montaje 3: buñuelos, natilla y chocolate",
+      "needs_family": false,
+      "scene": "A rustic wooden table by a window at night: a ceramic cup of steaming hot chocolate, a plate of golden round buñuelos, a bowl of natilla dusted with cinnamon, ceramic cups, warm candlelight, a deep indigo starry sky seen through the window. No people, no text."
+    },
+    {
+      "id": "S1-04",
+      "time": "0:20-0:28",
+      "title": "Cielo a casa (primer cuadro)",
+      "needs_family": false,
+      "scene": "Wide high view of a deep indigo starry sky over a quiet mountain village, a few warm glowing windows below, one small house in the lower center with a bright golden lit window, soft clouds, the Christmas star shining above. No people, no text."
+    },
+    {
+      "id": "S1-05",
+      "time": "0:28-0:35",
+      "title": "Llegada al libro (por la ventana)",
+      "needs_family": true,
+      "scene": "Warm interior seen from the window: a modern family of five (grandmother, mother, father, an older boy of ten and a little girl of five) sitting around a wooden table praying the Christmas novena by candlelight, a nativity in the corner, and in the center of the table a large open illustrated children's storybook. Soft golden light, cozy. No text. Everyone around the table has their eyes closed in prayer. The small fluffy white curly French poodle sleeps on the rug near the grandmother's chair with its eyes closed and a tiny round pom-pom tail. The grandmother has short chestnut-brown hair with a few silver streaks; the mother has a light chestnut-brown ponytail and bright green eyes; the father is clean-shaven; the boy has bright green eyes."
+    },
+    {
+      "id": "S1-06",
+      "time": "0:35-0:45",
+      "title": "Libro del Día 2: El sí de María",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of the archangel Gabriel with soft golden wings appearing before Mary, who listens with hands over her heart in a small humble room, warm candlelight. The book fills most of the frame."
+    },
+    {
+      "id": "S1-07",
+      "time": "0:45-0:55",
+      "title": "Detalle de la ilustración",
+      "needs_family": false,
+      "scene": "Close-up of the right page of the open storybook: the watercolor illustration of the archangel Gabriel and Mary face to face, Mary with hands over her heart, with soft paint texture and golden light; the left page edge shows blank cream paper with no text. Candle glow reflecting on the paper."
+    },
+    {
+      "id": "S1-08",
+      "time": "0:55-1:05",
+      "title": "Pasar de página",
+      "needs_family": false,
+      "scene": "Open illustrated storybook with a page in the middle of turning, the curling page catching candlelight, both pages cream paper with soft watercolor edges and no text, wooden table, a flickering candle beside it."
+    },
+    {
+      "id": "S1-10",
+      "time": "1:15-1:25",
+      "title": "Intención: la vela en el libro",
+      "needs_family": false,
+      "scene": "Top-down view of an open children's illustrated storybook on a wooden table. LEFT page: completely blank cream paper, no text, no letters. RIGHT page: a gentle watercolor illustration of a family's hands lighting a single candle together, warm glow. Candlelight, cozy."
+    },
+    {
+      "id": "S1-11",
+      "time": "1:25-1:40",
+      "title": "Vela que se comparte",
+      "needs_family": false,
+      "scene": "Close-up of a flame being passed from one small candle to another between two pairs of hands (an adult and a child), warm golden glow against deep indigo background, soft bokeh of a nativity behind. No text."
+    },
+    {
+      "id": "S1-12",
+      "time": "1:40-1:50",
+      "title": "La familia mira por la ventana",
+      "needs_family": true,
+      "scene": "Seen from behind, The same five modern family members seen from behind, exactly as in the family character sheet: a grandmother with short chestnut-brown hair with a few silver streaks and a lilac cardigan, a mother with a high light chestnut-brown ponytail and a mustard sweater, a father with short dark hair and a green plaid flannel shirt, an older boy of about ten with a maroon hoodie, and a little girl of about five with two small pigtails and a pink sweatshirt, standing close together side by side. They look out of a large window at a deep indigo starry night over quiet mountains, a warm cozy room around them with soft golden light, a lit nativity with tiny lights in a corner, the little girl on the grandmother's hand. No text. The small fluffy white curly French poodle sits beside the little girl, also looking out the window, its tiny round pom-pom tail visible from behind. The father is clean-shaven. The mother and the boy have bright green eyes. The family has a small white curly French poodle."
+    },
+    {
+      "id": "S1-13",
+      "time": "1:50-2:00",
+      "title": "La cámara sube al cielo de estrellas",
+      "needs_family": false,
+      "scene": "The view just outside the window rising up into a vast deep indigo night sky full of twinkling stars and soft clouds, the bright Christmas star of Bethlehem shining above quiet mountains, the warm lit window glowing at the very bottom of the frame. No people, no text."
+    },
+    {
+      "id": "S1-14",
+      "time": "0:47-1:02",
+      "title": "Vela en primer plano para Intención del día",
+      "needs_family": false,
+      "scene": "Intimate Studio Ghibli inspired 2D hand-painted close-up of a single warm lit cream wax candle resting in a handcrafted clay dish on a rustic wooden table at night, flanked by a small sprig of pine and red berries. Soft glowing golden light and gentle floating warm sparks against a deep dark-indigo night background with a softly out-of-focus home nativity scene and starry window far behind. Calm dark space in the upper-center so a reflection title card reads cleanly. NO hands, NO people, NO book, NO text."
+    }
+  ],
+  "skipped": {
+    "S1-09": "Transición (corte limpio con sonido de papel); no necesita imagen."
+  }
+}

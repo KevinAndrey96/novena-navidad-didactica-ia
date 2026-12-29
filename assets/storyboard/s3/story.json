@@ -1,0 +1,1235 @@
+{
+  "section": "S3",
+  "block": 3,
+  "title": "Oración para todos los días",
+  "hud": "ORACIÓN",
+  "total_s": 160.57,
+  "parts": [
+    {
+      "id": "3.0",
+      "name": "Apertura: Cruz, La Salve e intención por el mundo",
+      "scope": "común",
+      "purpose": "Señal de la Santa Cruz, La Salve e intención general por quienes pasan hambre o necesidad.",
+      "start_s": 0.0,
+      "end_s": 65.76,
+      "shots": [
+        "S3.00a",
+        "S3.00b",
+        "S3.00c"
+      ]
+    },
+    {
+      "id": "3.1",
+      "name": "Señal de la cruz",
+      "scope": "común",
+      "purpose": "Se abre el rezo juntos.",
+      "start_s": 65.76,
+      "end_s": 70.57,
+      "shots": [
+        "S3.01"
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "Por qué rezamos",
+      "scope": "común",
+      "purpose": "Un momento didáctico corto antes de leer la oración.",
+      "start_s": 70.57,
+      "end_s": 78.44,
+      "shots": [
+        "S3.02"
+      ]
+    },
+    {
+      "id": "3.3",
+      "name": "La oración",
+      "scope": "común",
+      "purpose": "Se lee en cuatro páginas del libro; la familia acompaña en voz baja.",
+      "start_s": 78.44,
+      "end_s": 130.57,
+      "shots": [
+        "S3.03",
+        "S3.05"
+      ]
+    },
+    {
+      "id": "3.4",
+      "name": "Tres Glorias",
+      "scope": "común",
+      "purpose": "La voz abre cada Gloria y la familia responde.",
+      "start_s": 130.57,
+      "end_s": 160.57,
+      "shots": [
+        "S3.08"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S3.00a",
+      "img": "S1-05",
+      "start_s": 0.0,
+      "end_s": 11.67,
+      "motion": "zoom_in",
+      "what": "La familia reunida inicia el rezo con la señal de la Santa Cruz.",
+      "sound": "Música muy suave; velas.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • ORACIÓN»"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Señal de la Santa Cruz"
+        },
+        {
+          "at": 3.0,
+          "kind": "pantalla",
+          "text": "Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro.\nEn el nombre del Padre, del Hijo y del Espíritu Santo. Amén."
+        },
+        {
+          "at": 3.5,
+          "kind": "familia",
+          "text": "Todos hacen la señal de la Santa Cruz"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S3.00b",
+      "img": "S5-01",
+      "start_s": 11.67,
+      "end_s": 56.67,
+      "motion": "slow_drift",
+      "what": "La Salve en el libro (2 páginas). La familia reza junta.",
+      "sound": "Voz cálida y pausada; música muy suave.",
+      "book": true,
+      "left_page_box": [
+        0.13,
+        0.14,
+        0.34,
+        0.72
+      ],
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "La Salve",
+          "text": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos,"
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos,"
+        },
+        {
+          "at": 2.0,
+          "kind": "familia",
+          "text": "Todos rezan La Salve juntos"
+        },
+        {
+          "at": 22.0,
+          "kind": "libro",
+          "title": "",
+          "text": "y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce siempre Virgen María! Ruega por nosotros, santa Madre de Dios, para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén."
+        },
+        {
+          "at": 23.8,
+          "kind": "narracion",
+          "text": "y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce siempre Virgen María! Ruega por nosotros, santa Madre de Dios, para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén."
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S3.00c",
+      "img": "S1-12",
+      "start_s": 56.67,
+      "end_s": 65.76,
+      "motion": "slow_drift",
+      "what": "Oración e intención general por el mundo: por quienes pasan hambre o necesidad.",
+      "sound": "Música suave y cálida.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Intención por el mundo"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Ofrecemos esta novena por todas las personas que hoy pasan hambre, soledad o necesidad, y por la paz en cada hogar del mundo."
+        },
+        {
+          "at": 5.2,
+          "kind": "familia",
+          "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S3.01",
+      "img": "S3-01",
+      "start_s": 65.76,
+      "end_s": 70.57,
+      "motion": "zoom_in",
+      "what": "La familia de pie frente al pesebre. Letrero «ORACIÓN».",
+      "sound": "Música muy suave; velas.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • ORACIÓN»"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Ahora rezamos juntos la Oración para todos los días."
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Oración para todos los días"
+        },
+        {
+          "at": 1.5,
+          "kind": "familia",
+          "text": "Todos se disponen para la oración"
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S3.02",
+      "img": "S3-04",
+      "start_s": 70.57,
+      "end_s": 78.44,
+      "motion": "zoom_in",
+      "what": "Libro: manos que ofrecen un corazón luminoso al pesebre; texto de gratitud en la página izquierda.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Con esta oración damos gracias a Dios por el mejor regalo de la Navidad: su Hijo, Jesús."
+        },
+        {
+          "at": 0.5,
+          "kind": "libro",
+          "title": "Gracias por el mejor regalo",
+          "text": "Con esta oración damos gracias a Dios por Jesús, su regalo de Navidad."
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S3.03",
+      "img": "S3-03",
+      "start_s": 78.44,
+      "end_s": 107.78,
+      "motion": "slow_drift",
+      "what": "Página 1 de 4 de la oración. Izquierda: texto; derecha: ilustración. (plano continuo, el texto cambia de página sin cambiar la ilustración)",
+      "sound": "Voz cálida y pausada; música suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "libro",
+          "title": "Oración para todos los días",
+          "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+        },
+        {
+          "at": 1.5,
+          "kind": "familia",
+          "text": "La familia acompaña en voz baja"
+        },
+        {
+          "at": 16.08,
+          "kind": "libro",
+          "title": "",
+          "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+        },
+        {
+          "at": 16.08,
+          "kind": "narracion",
+          "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+        },
+        {
+          "at": 17.58,
+          "kind": "familia",
+          "text": "Sigue la lectura con el dedo o con la mirada"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.16,
+        0.15,
+        0.3,
+        0.7
+      ],
+      "merged": [
+        "S3.03",
+        "S3.04"
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S3.05",
+      "img": "S3-05",
+      "start_s": 107.78,
+      "end_s": 130.57,
+      "motion": "slow_drift",
+      "what": "Página 3 de 4 de la oración. Izquierda: texto; derecha: ilustración. (plano continuo, el texto cambia de página sin cambiar la ilustración)",
+      "sound": "Voz cálida y pausada; música suave.",
+      "captions": [
+        {
+          "at": 0.3,
+          "kind": "libro",
+          "title": "",
+          "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+        },
+        {
+          "at": 0.3,
+          "kind": "narracion",
+          "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+        },
+        {
+          "at": 1.3,
+          "kind": "familia",
+          "text": "Sigue la lectura con el dedo o con la mirada"
+        },
+        {
+          "at": 11.25,
+          "kind": "familia",
+          "text": "Sigue la lectura con el dedo o con la mirada"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.16,
+        0.15,
+        0.3,
+        0.7
+      ],
+      "merged": [
+        "S3.05",
+        "S3.06"
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S3.08",
+      "img": "S3-03",
+      "start_s": 130.57,
+      "end_s": 160.57,
+      "motion": "zoom_in",
+      "what": "Gloria 1 de 3. Texto en el libro; barra de progreso para la respuesta. (plano continuo, el texto cambia de página sin cambiar la ilustración) Ilustración del libro: la estrella sobre el establo.",
+      "sound": "Voz y respuesta del coro; música muy suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "pantalla",
+          "text": "Gloria · 1/3"
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo.\nComo era en un principio, ahora y siempre, por los siglos de los siglos. Amén."
+        },
+        {
+          "at": 6.0,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 6.0,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        },
+        {
+          "at": 10.0,
+          "kind": "pantalla",
+          "text": "Gloria · 2/3"
+        },
+        {
+          "at": 11.0,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 16.0,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 16.0,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        },
+        {
+          "at": 20.0,
+          "kind": "pantalla",
+          "text": "Gloria · 3/3"
+        },
+        {
+          "at": 21.0,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 26.0,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 26.0,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "merged": [
+        "S3.08",
+        "S3.09",
+        "S3.10"
+      ],
+      "book": true,
+      "left_page_box": [
+        0.16,
+        0.15,
+        0.3,
+        0.7
+      ],
+      "speaker": "luz_mery"
+    }
+  ],
+  "day_variants": {
+    "1": {
+      "note": "Día 1: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por las familias que hoy empiezan estos nueve días, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 5.2,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 9.01
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.65
+        },
+        "S3.02": {
+          "duration_s": 7.13
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.65,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.65,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 18.15,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 30.38
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 12.2,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 24.7
+        }
+      }
+    },
+    "2": {
+      "note": "Día 2: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por quienes hoy deben decir que sí con confianza, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 5.2,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 9.09
+        }
+      }
+    },
+    "3": {
+      "note": "Día 3: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por los niños que van a nacer y por sus madres, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 5.2,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 9.09
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.81
+        },
+        "S3.02": {
+          "duration_s": 7.87
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.65,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.65,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 18.15,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 30.38
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 12.2,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 24.7
+        }
+      }
+    },
+    "4": {
+      "note": "Día 4: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por quienes buscan un rato de silencio para rezar, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 5.2,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 9.01
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.81
+        },
+        "S3.02": {
+          "duration_s": 8.18
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.34,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.34,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 17.84,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 30.3
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 11.52,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 23.34
+        }
+      }
+    },
+    "5": {
+      "note": "Día 5: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por quienes esperan una buena noticia, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 4.3,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 7.55
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.81
+        },
+        "S3.02": {
+          "duration_s": 7.87
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.65,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.65,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 18.15,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 30.38
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 12.2,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 24.7
+        }
+      }
+    },
+    "6": {
+      "note": "Día 6: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por quienes viajan lejos de su tierra, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 4.3,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 7.55
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.81
+        },
+        "S3.02": {
+          "duration_s": 8.18
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.08,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.08,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 17.58,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 29.34
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 11.25,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 22.79
+        }
+      }
+    },
+    "7": {
+      "note": "Día 7: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por quienes hacen un camino largo y cansado, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 4.9,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 8.59
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.81
+        },
+        "S3.02": {
+          "duration_s": 7.87
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.34,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.34,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 17.84,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 30.3
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 11.52,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 23.34
+        }
+      }
+    },
+    "8": {
+      "note": "Día 8: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por quienes esta noche no tienen posada, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 4.9,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 8.59
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.65
+        },
+        "S3.02": {
+          "duration_s": 7.13
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.34,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.34,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 17.84,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 30.3
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 11.52,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 23.34
+        }
+      }
+    },
+    "9": {
+      "note": "Día 9: intención por el mundo propia de este día.",
+      "replace": {
+        "S3.00c": {
+          "what": "Oración e intención por el mundo, distinta en cada día.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Intención por el mundo"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Ofrecemos esta novena por cada casa que recibe a Jesús en Navidad, y por la paz en cada hogar del mundo."
+            },
+            {
+              "at": 4.7,
+              "kind": "familia",
+              "text": "Unimos nuestra intención por el mundo y por nuestras familias"
+            }
+          ],
+          "duration_s": 8.12
+        },
+        "S3.00a": {
+          "duration_s": 11.67
+        },
+        "S3.01": {
+          "duration_s": 4.65
+        },
+        "S3.02": {
+          "duration_s": 7.13
+        },
+        "S3.03": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Benignísimo Dios de infinita caridad, que nos has amado tanto y que nos diste en tu Hijo la mejor prenda de tu amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio:"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "La familia acompaña en voz baja"
+            },
+            {
+              "at": 16.08,
+              "kind": "libro",
+              "title": "",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 16.08,
+              "kind": "narracion",
+              "text": "yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio. En retorno de él, te ofrezco la pobreza, humildad y demás virtudes de tu Hijo humanado,"
+            },
+            {
+              "at": 17.58,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 29.34
+        },
+        "S3.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "libro",
+              "title": "",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "suplicándote por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén."
+            },
+            {
+              "at": 1.3,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            },
+            {
+              "at": 11.25,
+              "kind": "familia",
+              "text": "Sigue la lectura con el dedo o con la mirada"
+            }
+          ],
+          "duration_s": 22.79
+        }
+      }
+    }
+  }
+}

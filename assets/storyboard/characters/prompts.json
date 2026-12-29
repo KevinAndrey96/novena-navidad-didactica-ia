@@ -1,0 +1,25 @@
+{
+  "section": "FAMILIA",
+  "note": "Ficha fija de personajes v2 (familia moderna; niño ~10 años mayor, niña ~5 años menor). Las escenas con la familia se generan justo después, referenciando esta hoja.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "FAMILIA",
+      "time": "ficha",
+      "title": "Familia protagonista (hoja de personajes)",
+      "scene": "Character reference sheet of a modern, warm Colombian family of five standing side by side facing the viewer on a plain soft cream paper background, full body, simple evenly lit, contemporary everyday clothes: a grandmother in her late 60s with short silver hair, round glasses, a soft cardigan over a t-shirt and comfortable pants; a mother in her mid 30s with dark hair in a high ponytail, a casual knit sweater, jeans and sneakers; a father in his late 30s with short dark hair and light stubble, a casual flannel shirt over a t-shirt, jeans and boots; a boy about ten years old, the older child, with short dark hair, a hoodie, jeans and sneakers; a little girl about five years old, the youngest child, with two small pigtails, a colorful sweatshirt, leggings and little shoes. The boy is clearly older and taller than the little girl. Friendly expressions, distinct silhouettes, consistent colors. No text, no letters, no labels."
+    },
+    {
+      "id": "FAMILIA_B",
+      "time": "ficha",
+      "title": "Familia con abuela de pelo castaño y perrito poodle",
+      "scene": "Character reference sheet of a modern, warm Colombian family of five with their small white curly French poodle standing side by side facing the viewer on a plain soft cream paper background, and at their feet a small fluffy white French poodle (caniche blanco) with a tight curly white coat and dark eyes, sitting calmly, full body, simple evenly lit, contemporary everyday clothes: a grandmother in her late 60s with short chestnut-brown hair with only a few silver streaks at the temples, round glasses, a soft cardigan over a t-shirt and comfortable pants; a mother in her mid 30s with dark hair in a high ponytail, a casual knit sweater, jeans and sneakers; a father in his late 30s with short dark hair and light stubble, a casual flannel shirt over a t-shirt, jeans and boots; a boy about ten years old, the older child, with short dark hair, a hoodie, jeans and sneakers; a little girl about five years old, the youngest child, with two small pigtails, a colorful sweatshirt, leggings and little shoes. The boy is clearly older and taller than the little girl. Friendly expressions, distinct silhouettes, consistent colors. No text, no letters, no labels."
+    },
+    {
+      "id": "FAMILIA_C",
+      "time": "ficha",
+      "title": "Familia final: abuela castaña, mamá castaña de ojos verdes, papá sin barba, niño de ojos verdes, poodle",
+      "scene": "Character reference sheet of a modern, warm Colombian family of five with their small white curly French poodle standing side by side facing the viewer on a plain soft cream paper background, and at their feet a small fluffy white French poodle (caniche blanco) with a tight curly white coat and dark eyes, sitting calmly with a tiny round pom-pom ball tail, full body, simple evenly lit, contemporary everyday clothes: a grandmother in her late 60s with short chestnut-brown hair with only a few silver streaks at the temples, round glasses, a soft cardigan over a t-shirt and comfortable pants; a mother in her mid 30s with light chestnut-brown hair in a high ponytail and bright green eyes, a casual knit sweater, jeans and sneakers; a father in his late 30s with short dark hair, clean-shaven with no beard and no stubble, a casual flannel shirt over a t-shirt, jeans and boots; a boy about ten years old, the older child, with short dark hair and bright green eyes, a hoodie, jeans and sneakers; a little girl about five years old, the youngest child, with two small pigtails, a colorful sweatshirt, leggings and little shoes. The boy is clearly older and taller than the little girl. Friendly expressions, distinct silhouettes, consistent colors. No text, no letters, no labels."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+---
+description: Pipeline de video 4K para la Novena de Aguinaldos (v1.0 LIVE)
+alwaysApply: true
+---
+
+# Novena de Aguinaldos 4K — Reglas de agente
+
+**Autocontexto completo:** lee [`AGENTS.md`](../../AGENTS.md), [`docs/INDEX.md`](../../docs/INDEX.md) y [`docs/STATUS.md`](../../docs/STATUS.md) antes de hacer cambios.
+
+## Invariantes
+
+- **Estado:** `v1.0.0 LIVE` (`9/9` videos 4K `Public` en YouTube, playlist `PLdapk0_TyBXw`, `0` reclamos Content ID).
+- **Evergreen:** sin año en títulos, miniaturas ni descripciones.
+- **YPP / Monetización:** `1` URL por día, `No Made for Kids`, `Altered content: No`, `0` Content ID.
+- **TV Safe ≥ 10%:** `x=192..1728, y=108..972` en 1080p.
+- **Libro ilustrado:** nunca pedir párrafos de texto a modelos IA; tipografía dibujada con Pillow + `page_warp.py`. Homebrew `ffmpeg` no trae `drawtext`/`subtitles`.
+- **Personajes (`docs/design/CHARACTERS.md`):** siempre adjuntar `FAMILIA.png` + escena canónica; paleta neutra sin tinte amarillo; caniche blanco con cola corta en bolita literal; 1 solo pesebre.
+- **Privacidad:** `voice_id` reales y `GEMINI_URL` viven solo en `.env` (gitignored).
+- **Renders:** no ejecutar `render_full_day.py` ni `export_youtube_4k.py` salvo pedido explícito del usuario.
+- **Cierre obligatorio:** correr `.venv/bin/python scripts/validate.py --sync` → **`0 errors · 0 warnings`**.

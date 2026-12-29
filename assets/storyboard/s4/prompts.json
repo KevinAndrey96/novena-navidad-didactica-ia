@@ -1,0 +1,49 @@
+{
+  "section": "S4",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S4-01",
+      "time": "",
+      "title": "Nazaret de noche",
+      "needs_family": false,
+      "scene": "A small humble whitewashed stone house in Nazareth at night, a single warm candle glow in the window, deep indigo starry sky, olive trees and quiet hills around; in the far distance, very faint in the haze, a tiny colonial village bell tower. Peaceful and sacred mood. No people. No text."
+    },
+    {
+      "id": "S4-02",
+      "time": "",
+      "title": "María ora a solas",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of Mary kneeling alone in prayer at night in a small humble room lit by an oil lamp, blue cloak, hands joined, eyes closed, deep peace. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S4-04",
+      "time": "",
+      "title": "El ángel Gabriel anuncia a María",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration, a close-up half-length portrait of Mary at the exact moment she says yes: she stands in front of the arched night window of her humble room, white veil and blue cloak, both hands over her heart, eyes lifted with a serene radiant smile and lips just parting to speak; soft golden light on her face, a few tiny glowing golden sparks and one white feather drifting down in the air, a small vase of white lilies on a shelf. The archangel has vanished: NO angel, NO wings, NO second person in the picture. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S4-03",
+      "time": "",
+      "title": "Júbilo angélico y silencio de María (libro)",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight, matching the exact book, wooden table, and red poinsettia & green leaf floral border of S4-02 and S4-04. LEFT page: completely blank cream paper with the soft floral border, absolutely no text and no letters. RIGHT page: gentle watercolor illustration of Mary kneeling alone in the humble room of Nazareth (the archangel has departed), head bowed gently in deep serene silence with hands over her heart, bathed in soft warm golden light; through the arched night window, a luminous subtle choir of heavenly angels rejoices among bright stars in the indigo sky. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S4-05",
+      "time": "",
+      "title": "La familia conversa",
+      "needs_family": true,
+      "scene": "Family sitting around the table after prayer, quietly talking and smiling by candlelight, the little girl raising her hand to speak, nativity behind. No text. The small fluffy white curly French poodle is curled up on a cushion nearby, its tiny round pom-pom tail visible. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S4-06",
+      "time": "",
+      "title": "Para reflexionar: la familia conversa (libro)",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of a modern family of five sitting around a wooden table after prayer, quietly talking and smiling by candlelight with steaming mugs, the little girl raising her hand to speak, a small fluffy white curly poodle with a tiny round pom-pom tail sleeping on a cushion; the grandmother wears round glasses and a lilac cardigan, the mother has a chestnut ponytail and green eyes, the father is clean-shaven, the boy has green eyes. The book fills most of the frame. No text."
+    }
+  ]
+}

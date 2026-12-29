@@ -1,0 +1,42 @@
+{
+  "section": "S3",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S3-01",
+      "time": "",
+      "title": "La familia reza ante el pesebre",
+      "needs_family": true,
+      "scene": "Warm living room by candlelight: the family stands in a half circle in front of the home nativity, hands joined, heads slightly bowed, seen from the front, soft golden light. No text. Everyone has their eyes closed in prayer. The small fluffy white curly French poodle sits calmly at their feet with its eyes closed too. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    },
+    {
+      "id": "S3-02",
+      "time": "",
+      "title": "Manos juntas con la vela",
+      "needs_family": false,
+      "scene": "Close-up of ONLY TWO pairs of hands gently resting near a single small lit cream candle in a clay dish on a warm wooden table: on the left, one older adult's hands in a warm knitted beige cardigan; on the right, one five-year-old child's hands in a soft pink knitted sweater. Strictly normal human anatomy with five clear fingers per hand, NO extra hands, NO overlapping tangled fingers, NO baby hands. Warm golden candlelight glow, soft out-of-focus home nativity scene in the dark background. No text."
+    },
+    {
+      "id": "S3-03",
+      "time": "",
+      "title": "Estrella sobre el pesebre humilde",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of a humble wooden stable with the bright Christmas star shining above it, soft golden light. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S3-04",
+      "time": "",
+      "title": "Manos que ofrecen un corazón",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of two small hands offering a glowing heart toward the baby in the manger, warm light. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S3-05",
+      "time": "",
+      "title": "El Niño en el pesebre",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of the baby Jesus sleeping in the manger with a soft halo of light, Mary and Joseph watching gently. The book fills most of the frame. No text."
+    }
+  ]
+}

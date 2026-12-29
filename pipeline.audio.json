@@ -1,0 +1,188 @@
+{
+  "name": "browser-audio-generation",
+  "description": "ElevenLabs narrations + Suno original villancicos, aligned to the 9-block run of show.",
+  "providers": {
+    "narration": {
+      "name": "elevenlabs",
+      "channel": "browser",
+      "entry_url": "https://elevenlabs.io/app/speech-synthesis",
+      "model": "eleven_v4"
+    },
+    "music": {
+      "name": "suno",
+      "channel": "browser",
+      "entry_url": "https://suno.com/create",
+      "original_only": true,
+      "style_notes": "Original Andean-Colombian Christmas instrumental beds (no vocals, no marked percussion) and original villancicos"
+    }
+  },
+  "voices": {
+    "alexander": {
+      "role": "Padre",
+      "name": "Alexander",
+      "voice_id": "${ELEVENLABS_VOICE_ALEXANDER}",
+      "status": "cloned"
+    },
+    "luz_mery": {
+      "role": "Madre",
+      "name": "Luz Mery",
+      "voice_id": "${ELEVENLABS_VOICE_LUZ_MERY}",
+      "status": "cloned"
+    },
+    "kevin_andrey": {
+      "role": "Hijo",
+      "name": "Kevin Andrey",
+      "voice_id": "${ELEVENLABS_VOICE_KEVIN_ANDREY}",
+      "status": "cloned"
+    },
+    "paula_vanessa": {
+      "role": "Hija",
+      "name": "Paula Vanessa",
+      "voice_id": "${ELEVENLABS_VOICE_PAULA_VANESSA}",
+      "status": "cloned"
+    }
+  },
+  "queue_common": [
+    {
+      "id": "n01_bienvenida",
+      "speaker": "alexander",
+      "note": "Temporal: Alexander hasta clonar a Paula Vanessa (D-057)",
+      "dest": "assets/common/narration_01_bienvenida.mp3"
+    },
+    {
+      "id": "n01_intencion",
+      "speaker": "alexander",
+      "note": "Temporal: Alexander hasta clonar a Paula Vanessa (D-057)",
+      "dest": "assets/common/narration_01_intencion.mp3"
+    },
+    {
+      "id": "n02_lector_azar",
+      "speaker": "kevin_andrey",
+      "dest": "assets/common/narration_02_lector_azar.mp3"
+    },
+    {
+      "id": "n03_cruz",
+      "speaker": "alexander",
+      "dest": "assets/common/narration_03_cruz.mp3"
+    },
+    {
+      "id": "n03_oracion",
+      "speaker": "luz_mery",
+      "dest": "assets/common/narration_03_oracion.mp3",
+      "note": "Temporal hasta clonar a Paula Vanessa (D-057)"
+    },
+    {
+      "id": "n05_virgen",
+      "speaker": "luz_mery",
+      "dest": "assets/common/narration_05_virgen.mp3"
+    },
+    {
+      "id": "n05_sanjose",
+      "speaker": "alexander",
+      "dest": "assets/common/narration_05_sanjose.mp3"
+    },
+    {
+      "id": "n06_gozos_intro",
+      "speaker": "kevin_andrey",
+      "dest": "assets/common/narration_06_gozos.mp3"
+    },
+    {
+      "id": "n06_gozos_lectura",
+      "speaker": [
+        "alexander",
+        "luz_mery",
+        "paula_vanessa",
+        "kevin_andrey"
+      ],
+      "order": [
+        "alexander",
+        "luz_mery",
+        "paula_vanessa",
+        "kevin_andrey",
+        "luz_mery",
+        "alexander",
+        "kevin_andrey",
+        "paula_vanessa",
+        "alexander",
+        "kevin_andrey",
+        "luz_mery",
+        "paula_vanessa"
+      ],
+      "dest": "assets/common/narration_06_gozos_1_12.mp3"
+    },
+    {
+      "id": "gozos_estribillo",
+      "provider": "suno",
+      "dest": "assets/common/gozos_estribillo.mp3",
+      "brief": "Estribillo coral '¡Ven, ven, ven!' ≤20 s, intro corta y final marcado, coro de niños y jóvenes en novena de barrio colombiana (guitarra, tiple, pandereta, maracas, guacharaca, palmas)"
+    },
+    {
+      "id": "n07_nino",
+      "speaker": "kevin_andrey",
+      "dest": "assets/common/narration_07_nino.mp3"
+    },
+    {
+      "id": "n08_mision",
+      "speaker": "kevin_andrey",
+      "dest": "assets/common/narration_08_mision.mp3",
+      "note": "Temporal hasta clonar a Paula Vanessa (D-057)"
+    },
+    {
+      "id": "n09_compartir",
+      "speaker": "alexander",
+      "dest": "assets/common/narration_09_compartir.mp3"
+    },
+    {
+      "id": "bed_recogimiento",
+      "provider": "suno",
+      "dest": "assets/common/bed_recogimiento.mp3",
+      "brief": "Instrumental andino navideño suave (~60-70 BPM, sin percusión marcada) para oraciones y consideración"
+    },
+    {
+      "id": "bed_gozos",
+      "provider": "suno",
+      "dest": "assets/common/bed_gozos.mp3",
+      "brief": "Instrumental andino navideño suave con algo más de luz y expectativa para la lectura de los gozos"
+    },
+    {
+      "id": "bed_hogar",
+      "provider": "suno",
+      "dest": "assets/common/bed_hogar.mp3",
+      "brief": "Instrumental andino navideño cálido y alegre (~70-75 BPM, sin ritmo marcado) para bienvenida, sorteo, misión y compartir"
+    },
+    {
+      "id": "villancico_finale",
+      "provider": "suno",
+      "dest": "assets/common/villancico_finale.mp3"
+    }
+  ],
+  "queue_per_day": [
+    {
+      "id": "enunciado",
+      "speaker": "alexander",
+      "note": "Temporal: Alexander hasta clonar a Paula Vanessa (D-057)",
+      "dest": "assets/dia_{n}/narration_01_enunciado.mp3",
+      "text_from": "days/day_{nn}.json → enunciado_narration_es"
+    },
+    {
+      "id": "consideracion_guias",
+      "speaker": "luz_mery",
+      "dest": "assets/dia_{n}/narration_04_guias.mp3"
+    },
+    {
+      "id": "consideracion",
+      "speaker_rotation": [
+        "alexander",
+        "paula_vanessa",
+        "luz_mery",
+        "kevin_andrey"
+      ],
+      "dest": "assets/dia_{n}/narration_04_consideracion.mp3"
+    },
+    {
+      "id": "cierre",
+      "speaker": "alexander",
+      "dest": "assets/dia_{n}/narration_09_cierre.mp3"
+    }
+  ]
+}

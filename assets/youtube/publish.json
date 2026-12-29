@@ -1,0 +1,734 @@
+{
+  "made_for_kids": false,
+  "visibility": "public",
+  "generated_from": "scripts/build_youtube_package.py",
+  "note": "No marcar Made for Kids. Público. Sin año en el título. Capítulos exactos desde los storyboards vigentes (8 bloques activos: 1, 3, 4, 5, 6, 7, 8, 9).",
+  "playlist": {
+    "title": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+    "description": "Novena de Aguinaldos completa, del Día 1 al Día 9, narrada con voz familiar y gozos con letra en pantalla en 4K. Diseñada para rezar en familia cada Navidad desde Smart TV o celular: incluye Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración tradicional, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús, Misión del día, capítulos navegables y música original.",
+    "visibility": "public",
+    "order": "Día 1 → Día 9"
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Novena de Aguinaldos Día 1 Completa con Voz y Gozos | El Verbo Eterno",
+      "duration_s": 1189.43,
+      "duration_mmss": "19:49",
+      "church": "Catedral de Sal, Zipaquirá",
+      "description": "Reza la Novena de Aguinaldos Día 1 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nEn el cielo eterno, el Hijo de Dios decide hacerse hombre por amor para salvarnos.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 1, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Catedral de Sal, Zipaquirá.\nMañana continúa con el Día 2 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:33 Oración para todos los días\n03:15 Consideración del Día 1\n05:52 Oración a la Virgen y a San José\n09:06 Gozos (todos cantamos)\n16:53 Oración al Niño Jesús\n18:42 Misión del día\n19:19 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:33",
+          "start_s": 32.55,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:15",
+          "start_s": 195.09,
+          "title": "Consideración del Día 1"
+        },
+        {
+          "time": "05:52",
+          "start_s": 351.95,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "09:06",
+          "start_s": 545.95,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "16:53",
+          "start_s": 1013.21,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "18:42",
+          "start_s": 1121.6,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:19",
+          "start_s": 1158.9,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 1",
+        "novena de aguinaldos dia 1",
+        "novena de aguinaldos completa",
+        "novena navideña dia 1",
+        "novena de navidad dia 1",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "zipaquirá",
+        "catedral de sal"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 1 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 2.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_1.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_1.srt",
+      "srt_cues": 268
+    },
+    {
+      "day": 2,
+      "title": "Novena de Aguinaldos Día 2 Completa con Voz y Gozos | El Sí de María",
+      "duration_s": 1194.12,
+      "duration_mmss": "19:54",
+      "church": "Iglesia Nuestra Señora del Rosario, Villa de Leyva",
+      "description": "Reza la Novena de Aguinaldos Día 2 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nEl ángel Gabriel le pide a María ser la madre de Jesús, y ella responde que sí.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 2, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Iglesia Nuestra Señora del Rosario, Villa de Leyva.\nMañana continúa con el Día 3 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:34 Oración para todos los días\n03:14 Consideración del Día 2\n05:56 Oración a la Virgen y a San José\n09:10 Gozos (todos cantamos)\n16:58 Oración al Niño Jesús\n18:46 Misión del día\n19:23 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:34",
+          "start_s": 33.51,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:14",
+          "start_s": 194.08,
+          "title": "Consideración del Día 2"
+        },
+        {
+          "time": "05:56",
+          "start_s": 356.41,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "09:10",
+          "start_s": 550.41,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "16:58",
+          "start_s": 1017.67,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "18:46",
+          "start_s": 1126.06,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:23",
+          "start_s": 1163.36,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 2",
+        "novena de aguinaldos dia 2",
+        "novena de aguinaldos completa",
+        "novena navideña dia 2",
+        "novena de navidad dia 2",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "villa de leyva",
+        "iglesia nuestra señora del rosario"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 2 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 3.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_2.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_2.srt",
+      "srt_cues": 269
+    },
+    {
+      "day": 3,
+      "title": "Novena de Aguinaldos Día 3 Completa con Voz y Gozos | El Niño Jesús",
+      "duration_s": 1217.22,
+      "duration_mmss": "20:17",
+      "church": "Catedral Metropolitana, Medellín",
+      "description": "Reza la Novena de Aguinaldos Día 3 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nContemplamos el alma gloriosa y el pequeño cuerpo del Niño Jesús, hecho humilde por amor.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 3, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Catedral Metropolitana, Medellín.\nMañana continúa con el Día 4 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:34 Oración para todos los días\n03:17 Consideración del Día 3\n06:20 Oración a la Virgen y a San José\n09:34 Gozos (todos cantamos)\n17:21 Oración al Niño Jesús\n19:10 Misión del día\n19:46 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:34",
+          "start_s": 33.51,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:17",
+          "start_s": 197.03,
+          "title": "Consideración del Día 3"
+        },
+        {
+          "time": "06:20",
+          "start_s": 380.02,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "09:34",
+          "start_s": 574.02,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "17:21",
+          "start_s": 1041.28,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "19:10",
+          "start_s": 1149.67,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:46",
+          "start_s": 1186.31,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 3",
+        "novena de aguinaldos dia 3",
+        "novena de aguinaldos completa",
+        "novena navideña dia 3",
+        "novena de navidad dia 3",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "medellín",
+        "catedral metropolitana de medellín"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 3 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 4.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_3.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_3.srt",
+      "srt_cues": 275
+    },
+    {
+      "day": 4,
+      "title": "Novena de Aguinaldos Día 4 Completa con Voz y Gozos | Oración en María",
+      "duration_s": 1185.27,
+      "duration_mmss": "19:45",
+      "church": "Catedral Basílica, Santa Marta",
+      "description": "Reza la Novena de Aguinaldos Día 4 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nEl Niño Jesús ora desde el seno de María: su humildad y su silencio nos enseñan a rezar.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 4, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Catedral Basílica, Santa Marta.\nMañana continúa con el Día 5 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:33 Oración para todos los días\n03:15 Consideración del Día 4\n05:49 Oración a la Virgen y a San José\n09:03 Gozos (todos cantamos)\n16:50 Oración al Niño Jesús\n18:39 Misión del día\n19:15 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:33",
+          "start_s": 32.55,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:15",
+          "start_s": 194.86,
+          "title": "Consideración del Día 4"
+        },
+        {
+          "time": "05:49",
+          "start_s": 349.21,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "09:03",
+          "start_s": 543.21,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "16:50",
+          "start_s": 1010.47,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "18:39",
+          "start_s": 1118.86,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:15",
+          "start_s": 1155.43,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 4",
+        "novena de aguinaldos dia 4",
+        "novena de aguinaldos completa",
+        "novena navideña dia 4",
+        "novena de navidad dia 4",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "santa marta",
+        "catedral basílica de santa marta"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 4 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 5.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_4.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_4.srt",
+      "srt_cues": 273
+    },
+    {
+      "day": 5,
+      "title": "Novena de Aguinaldos Día 5 Completa con Voz y Gozos | La Espera de María",
+      "duration_s": 1218.54,
+      "duration_mmss": "20:19",
+      "church": "La Ermita, Cali",
+      "description": "Reza la Novena de Aguinaldos Día 5 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nMaría espera con alegría ver el rostro de Jesús, y esa espera nos enseña a recibirlo en nosotros.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 5, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: La Ermita, Cali.\nMañana continúa con el Día 6 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:34 Oración para todos los días\n03:15 Consideración del Día 5\n06:22 Oración a la Virgen y a San José\n09:36 Gozos (todos cantamos)\n17:23 Oración al Niño Jesús\n19:13 Misión del día\n19:49 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:34",
+          "start_s": 33.51,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:15",
+          "start_s": 195.49,
+          "title": "Consideración del Día 5"
+        },
+        {
+          "time": "06:22",
+          "start_s": 381.57,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "09:36",
+          "start_s": 575.57,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "17:23",
+          "start_s": 1042.83,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "19:13",
+          "start_s": 1152.84,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:49",
+          "start_s": 1189.41,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 5",
+        "novena de aguinaldos dia 5",
+        "novena de aguinaldos completa",
+        "novena navideña dia 5",
+        "novena de navidad dia 5",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "cali",
+        "la ermita"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 5 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 6.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_5.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_5.srt",
+      "srt_cues": 275
+    },
+    {
+      "day": 6,
+      "title": "Novena de Aguinaldos Día 6 Completa con Voz y Gozos | Camino a Belén",
+      "duration_s": 1181.73,
+      "duration_mmss": "19:42",
+      "church": "Santuario de Las Lajas, Ipiales",
+      "description": "Reza la Novena de Aguinaldos Día 6 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nEl censo lleva a María y a José a Belén, porque allí debía nacer el Mesías.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 6, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Santuario de Las Lajas, Ipiales.\nMañana continúa con el Día 7 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:33 Oración para todos los días\n03:12 Consideración del Día 6\n05:45 Oración a la Virgen y a San José\n08:59 Gozos (todos cantamos)\n16:46 Oración al Niño Jesús\n18:35 Misión del día\n19:12 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:33",
+          "start_s": 32.55,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:12",
+          "start_s": 191.89,
+          "title": "Consideración del Día 6"
+        },
+        {
+          "time": "05:45",
+          "start_s": 345.1,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "08:59",
+          "start_s": 539.1,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "16:46",
+          "start_s": 1006.36,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "18:35",
+          "start_s": 1114.75,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:12",
+          "start_s": 1152.12,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 6",
+        "novena de aguinaldos dia 6",
+        "novena de aguinaldos completa",
+        "novena navideña dia 6",
+        "novena de navidad dia 6",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "ipiales",
+        "santuario de las lajas"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 6 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 7.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_6.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_6.srt",
+      "srt_cues": 269
+    },
+    {
+      "day": 7,
+      "title": "Novena de Aguinaldos Día 7 Completa con Voz y Gozos | El Viaje a Belén",
+      "duration_s": 1138.36,
+      "duration_mmss": "18:58",
+      "church": "Basílica del Voto Nacional, Quito",
+      "description": "Reza la Novena de Aguinaldos Día 7 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nMaría y José viajan a Belén llevando al creador del universo, todavía no nacido.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 7, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Basílica del Voto Nacional, Quito.\nMañana continúa con el Día 8 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:34 Oración para todos los días\n03:15 Consideración del Día 7\n05:01 Oración a la Virgen y a San José\n08:15 Gozos (todos cantamos)\n16:03 Oración al Niño Jesús\n17:53 Misión del día\n18:29 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:34",
+          "start_s": 33.51,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:15",
+          "start_s": 195.09,
+          "title": "Consideración del Día 7"
+        },
+        {
+          "time": "05:01",
+          "start_s": 301.3,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "08:15",
+          "start_s": 495.3,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "16:03",
+          "start_s": 962.56,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "17:53",
+          "start_s": 1072.57,
+          "title": "Misión del día"
+        },
+        {
+          "time": "18:29",
+          "start_s": 1109.14,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 7",
+        "novena de aguinaldos dia 7",
+        "novena de aguinaldos completa",
+        "novena navideña dia 7",
+        "novena de navidad dia 7",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "quito",
+        "basílica del voto nacional"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 7 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 8.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_7.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_7.srt",
+      "srt_cues": 258
+    },
+    {
+      "day": 8,
+      "title": "Novena de Aguinaldos Día 8 Completa con Voz y Gozos | Sin Posada en Belén",
+      "duration_s": 1160.71,
+      "duration_mmss": "19:21",
+      "church": "Catedral Metropolitana, Caracas",
+      "description": "Reza la Novena de Aguinaldos Día 8 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nEn Belén no hay posada para María y José, y aun así guardan la paz.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 8, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Catedral Metropolitana, Caracas.\nMañana continúa con el Día 9 en la playlist oficial.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:34 Oración para todos los días\n03:14 Consideración del Día 8\n05:23 Oración a la Virgen y a San José\n08:37 Gozos (todos cantamos)\n16:24 Oración al Niño Jesús\n18:13 Misión del día\n18:50 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:34",
+          "start_s": 33.51,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:14",
+          "start_s": 194.19,
+          "title": "Consideración del Día 8"
+        },
+        {
+          "time": "05:23",
+          "start_s": 323.01,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "08:37",
+          "start_s": 517.01,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "16:24",
+          "start_s": 984.27,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "18:13",
+          "start_s": 1092.66,
+          "title": "Misión del día"
+        },
+        {
+          "time": "18:50",
+          "start_s": 1130.03,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 8",
+        "novena de aguinaldos dia 8",
+        "novena de aguinaldos completa",
+        "novena navideña dia 8",
+        "novena de navidad dia 8",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "caracas",
+        "catedral metropolitana de caracas"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 8 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. Nos vemos mañana en el Día 9.",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_8.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_8.srt",
+      "srt_cues": 266
+    },
+    {
+      "day": 9,
+      "title": "Novena de Aguinaldos Día 9 Completa con Voz y Gozos | Noche de Navidad",
+      "duration_s": 1227.46,
+      "duration_mmss": "20:27",
+      "church": "Santuario de Monserrate, Bogotá",
+      "description": "Reza la Novena de Aguinaldos Día 9 completa, narrada con voz familiar y gozos con letra en pantalla en 4K. Ideal para ver en Smart TV y rezar en familia cada Navidad.\n\nJesús nace de noche en una gruta de Belén, y los ángeles y los pastores vienen a adorarlo.\nIncluye: Señal de la Santa Cruz, La Salve, Oración para todos los días, Consideración del Día 9, Oración a la Virgen María, Oración a San José, los 12 Gozos «Ven, ven, ven», Oración al Niño Jesús y Misión del día.\n\nIglesia que nos acompaña hoy: Santuario de Monserrate, Bogotá.\n¡Feliz Navidad! Que la paz de Jesús acompañe tu hogar.\n\nCapítulos:\n00:00 Bienvenida e intención del día\n00:33 Oración para todos los días\n03:11 Consideración del Día 9\n06:28 Oración a la Virgen y a San José\n09:42 Gozos (todos cantamos)\n17:29 Oración al Niño Jesús\n19:19 Misión del día\n19:55 Compartir y cierre\n\nPlaylist completa: Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K\n\n#NovenaDeAguinaldos #NovenaNavideña #GozosNavideños #NavidadEnFamilia #Colombia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "start_s": 0.0,
+          "title": "Bienvenida e intención del día"
+        },
+        {
+          "time": "00:33",
+          "start_s": 32.55,
+          "title": "Oración para todos los días"
+        },
+        {
+          "time": "03:11",
+          "start_s": 191.25,
+          "title": "Consideración del Día 9"
+        },
+        {
+          "time": "06:28",
+          "start_s": 387.51,
+          "title": "Oración a la Virgen y a San José"
+        },
+        {
+          "time": "09:42",
+          "start_s": 581.51,
+          "title": "Gozos (todos cantamos)"
+        },
+        {
+          "time": "17:29",
+          "start_s": 1048.77,
+          "title": "Oración al Niño Jesús"
+        },
+        {
+          "time": "19:19",
+          "start_s": 1158.78,
+          "title": "Misión del día"
+        },
+        {
+          "time": "19:55",
+          "start_s": 1195.42,
+          "title": "Compartir y cierre"
+        }
+      ],
+      "tags": [
+        "novena de aguinaldos",
+        "novena dia 9",
+        "novena de aguinaldos dia 9",
+        "novena de aguinaldos completa",
+        "novena navideña dia 9",
+        "novena de navidad dia 9",
+        "novena con voz",
+        "novena rezada",
+        "novena narrada",
+        "novena para rezar en familia",
+        "gozos navideños",
+        "ven ven ven novena",
+        "oracion para todos los dias",
+        "oracion al niño jesus",
+        "novena colombiana",
+        "novena smart tv",
+        "novena 4k",
+        "navidad en familia",
+        "bogotá",
+        "santuario del señor de monserrate"
+      ],
+      "pinned_comment": "¡Gracias por rezar el Día 9 en familia! Si quieres, deja en los comentarios una intención o un agradecimiento para acompañarnos en oración. ¡Feliz Navidad a todas las familias!",
+      "visibility": "public",
+      "made_for_kids": false,
+      "playlist": "Novena de Aguinaldos Completa (Días 1 al 9) | Con Voz y Gozos 4K",
+      "content_id": "Audio 100% original (voces de familia + música propia); verificar en YouTube Studio que no haya reclamos antes de publicar.",
+      "thumbnail": "assets/youtube/thumbnails/dia_9.jpg",
+      "subtitles_srt": "assets/youtube/subtitles/dia_9.srt",
+      "srt_cues": 279
+    }
+  ]
+}

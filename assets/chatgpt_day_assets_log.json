@@ -1,0 +1,397 @@
+{
+  "D7-S4-04": {
+    "file": "assets/dia_7/raw/D7-S4-04.png",
+    "prompt_sha256": "7424ef31ebaf269ebbccbc40e5df60f5998bee59a0609de1b03ff18fac4453fa",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T20:24:27+00:00"
+  },
+  "D7-S4-05": {
+    "file": "assets/dia_7/raw/D7-S4-05.png",
+    "prompt_sha256": "8db30110793654495c6b9d7e0051a7e99a475a08624c2e0509164efca7489974",
+    "refs": [
+      "assets/dia_4/raw/D4-S4-05.png",
+      "assets/storyboard/characters/FAMILIA.png",
+      "assets/storyboard/s7/S7-03.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T20:30:01+00:00"
+  },
+  "D7-S4-07": {
+    "file": "assets/dia_7/raw/D7-S4-07.png",
+    "tool": "chatgpt-images-web",
+    "note": "recovered from the thread after reload",
+    "generated_at": "2026-12-19T20:49:53+00:00"
+  },
+  "D7-S8-02": {
+    "file": "assets/dia_7/raw/D7-S8-02.png",
+    "prompt_sha256": "b17bd5679784f33eda8faac1f896430ff39128fc57743dc5ca47babf8632f1d5",
+    "refs": [
+      "assets/dia_4/raw/D4-S8-02.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:00:58+00:00"
+  },
+  "D7-S9-02": {
+    "file": "assets/dia_7/raw/D7-S9-02.png",
+    "prompt_sha256": "c0c7070bee15be206d7bdeef2939ba101494b4de9298698afa41dc3ca575f9fe",
+    "refs": [
+      "assets/dia_4/raw/D4-S9-02.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:12:10+00:00"
+  },
+  "D7-S9-03": {
+    "file": "assets/dia_7/raw/D7-S9-03.png",
+    "prompt_sha256": "13c357cf95834ded5f73953e51c32fe24a78168ec47496483357c587c4cd519e",
+    "refs": [
+      "assets/dia_4/raw/D4-S9-03.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:23:14+00:00"
+  },
+  "D8-S4-01": {
+    "file": "assets/dia_8/raw/D8-S4-01.png",
+    "prompt_sha256": "8aab3332ea54d2d22691b89c0c16205e7471435795ad7066bc4c3d180aa0fe1a",
+    "refs": [
+      "assets/dia_4/raw/D4-S4-01.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:34:28+00:00"
+  },
+  "D8-S1-06": {
+    "file": "assets/dia_8/raw/D8-S1-06.png",
+    "prompt_sha256": "9c8421f732ed7a039e38db5b36a3d3c68f014cc8e7fca1c6e86fadbbab34b0eb",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:35:09+00:00"
+  },
+  "D8-S4-02": {
+    "file": "assets/dia_8/raw/D8-S4-02.png",
+    "prompt_sha256": "70202719c0e1997f580a543e44f1d4aa3850b7afd1fc5d20637b71b6d1e6995e",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:46:09+00:00"
+  },
+  "D8-S4-04": {
+    "file": "assets/dia_8/raw/D8-S4-04.png",
+    "prompt_sha256": "c99a5955a2136ae478fe3cba12e0622d1e6f48d5f2529985e02a82cea48f3572",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:46:46+00:00"
+  },
+  "D8-S4-05": {
+    "file": "assets/dia_8/raw/D8-S4-05_chatgpt.png",
+    "prompt_sha256": "d1cc56f8db125f307e41e0a77bd0884d5d9a0f6c298c66f1d6cc7e063b4afddb",
+    "refs": [
+      "assets/dia_8/book_clean_hd/D8-S4-05.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T04:52:43+00:00"
+  },
+  "D8-S4-07": {
+    "file": "assets/dia_8/raw/D8-S4-07.png",
+    "prompt_sha256": "c4ed66065286f90f3439d080c02e2c9113837c0666572013a4824c76de1baa30",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-07.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:58:47+00:00"
+  },
+  "D8-S8-02": {
+    "file": "assets/dia_8/raw/D8-S8-02.png",
+    "prompt_sha256": "b17bd5679784f33eda8faac1f896430ff39128fc57743dc5ca47babf8632f1d5",
+    "refs": [
+      "assets/dia_4/raw/D4-S8-02.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T21:59:41+00:00"
+  },
+  "D8-S9-02": {
+    "file": "assets/dia_8/raw/D8-S9-02.png",
+    "prompt_sha256": "3726182f6e5f5da274f9b96eea1341810f09b7d7815853cc6da05094fdd23861",
+    "refs": [
+      "assets/dia_4/raw/D4-S9-02.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T22:13:16+00:00"
+  },
+  "D8-S9-03": {
+    "file": "assets/dia_8/raw/D8-S9-03.png",
+    "prompt_sha256": "74a1456ca95781cb9a064577e9501dafb7d799796a16f0c4a1091b899645e666",
+    "refs": [
+      "assets/dia_4/raw/D4-S9-03.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T22:01:27+00:00"
+  },
+  "D9-S4-01": {
+    "file": "assets/dia_9/raw/D9-S4-01.png",
+    "prompt_sha256": "868bda6b7597b2b7f30c8fe4c273b5eee6b55f3109606f2d2b2c56350c0c8a43",
+    "refs": [
+      "assets/dia_4/raw/D4-S4-01.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T22:02:04+00:00"
+  },
+  "D9-S1-06": {
+    "file": "assets/dia_9/raw/D9-S1-06.png",
+    "tool": "chatgpt-images-web",
+    "recovered_from_thread": true,
+    "generated_at": "2026-12-19T22:24:34+00:00"
+  },
+  "D9-S4-02": {
+    "file": "assets/dia_9/raw/D9-S4-02.png",
+    "prompt_sha256": "19adcb5e2919a21b4c62f0e402ec24795d0aab5f3de09e92457efa0f2ad6289e",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-19T22:24:56+00:00"
+  },
+  "D9-S4-04": {
+    "file": "assets/dia_9/raw/D9-S4-04_chatgpt.png",
+    "prompt_sha256": "741bc65ddcda13da57cf06892ce681133087e575fe05b139a5ebd29a687ba623",
+    "refs": [
+      "assets/dia_9/book_clean_hd/D9-S4-04.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T04:56:04+00:00"
+  },
+  "D9-S4-05": {
+    "file": "assets/dia_9/raw/D9-S4-05_chatgpt.png",
+    "prompt_sha256": "0ec40ada2756d4a76c5fdd493bb1941b57f95594077c358811ea49657398bd4c",
+    "refs": [
+      "assets/dia_9/book_clean_hd/D9-S4-05.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:04:02+00:00"
+  },
+  "D9-S4-07": {
+    "file": "assets/dia_9/raw/D9-S4-07.png",
+    "prompt_sha256": "c2dee5e69b49677e84b331f3703d6a43ed99a15d716eced4d2eeea4499503c51",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-07.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-20T00:51:35+00:00"
+  },
+  "D9-S8-02": {
+    "file": "assets/dia_9/raw/D9-S8-02.png",
+    "prompt_sha256": "b17bd5679784f33eda8faac1f896430ff39128fc57743dc5ca47babf8632f1d5",
+    "refs": [
+      "assets/dia_4/raw/D4-S8-02.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-20T00:52:21+00:00"
+  },
+  "D9-S9-02": {
+    "file": "assets/dia_9/raw/D9-S9-02.png",
+    "prompt_sha256": "21d35a835f0f4225aa19a426a50cd8046619de5e47d8f3d9086240dfe9981f60",
+    "refs": [
+      "assets/dia_4/raw/D4-S9-02.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-20T00:53:18+00:00"
+  },
+  "D9-S9-03": {
+    "file": "assets/dia_9/raw/D9-S9-03.png",
+    "prompt_sha256": "0c3636b552bf602f0aa3bfb85c4647557873c10a232e71c6c3ddefb18f083d03",
+    "refs": [
+      "assets/dia_4/raw/D4-S9-03.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-20T00:54:08+00:00"
+  },
+  "D3-S4-05": {
+    "file": "assets/dia_3/raw/D3-S4-05_chatgpt.png",
+    "prompt_sha256": "70b39c2b4d4efc56b1495c3b2537697353ce7deac51b9f72ee9ff3c9d964f5f4",
+    "refs": [
+      "assets/dia_3/book_clean_hd/D3-S4-05.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T04:37:25+00:00"
+  },
+  "D4-S4-05": {
+    "file": "assets/dia_4/raw/D4-S4-05_chatgpt.png",
+    "prompt_sha256": "e201d26c79e989007455d9b28bc1e70d353760b5e72bcae8e56d088cfc1b1785",
+    "refs": [
+      "assets/dia_4/book_clean_hd/D4-S4-05.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T04:42:11+00:00"
+  },
+  "D5-S4-05": {
+    "file": "assets/dia_5/raw/D5-S4-05_chatgpt.png",
+    "prompt_sha256": "1662a428959467f0de42385d0f809e096c0651664174eb5ab60d362c8724cedc",
+    "refs": [
+      "assets/dia_5/book_clean_hd/D5-S4-05.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T04:45:28+00:00"
+  },
+  "D1-S4-02-celeste": {
+    "file": "assets/dia_1/raw/D1-S4-02_v2_gen.png",
+    "prompt_sha256": "f36cff3ea2a7fa4bdcb45871d91b4d41de25283a15ce8eb81831ea63cf52ee27",
+    "refs": [
+      "assets/dia_1/raw/D1-S4-02.jpg"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:18:32+00:00"
+  },
+  "D2-S4-02-nazaret": {
+    "file": "assets/storyboard/s4/S4-02_v2_gen.png",
+    "prompt_sha256": "e66020a7ff054be38ad2efb55c1894fe2caf676bd8e274b6d90418514bfac5ab",
+    "refs": [
+      "assets/storyboard/s4/S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:32:26+00:00"
+  },
+  "D3-S4-02-belen-estrella": {
+    "file": "assets/dia_3/raw/D3-S4-02_v2_gen.png",
+    "prompt_sha256": "db30bc7e0dcb00e62784745711147a588c35ff233765cab5737b3f32790f9ee0",
+    "refs": [
+      "assets/dia_3/book_clean_hd/D3-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:35:38+00:00"
+  },
+  "D3-S4-04-establo-puerta": {
+    "file": "assets/dia_3/raw/D3-S4-04_v2_gen.png",
+    "prompt_sha256": "06bfb1f29f07595cb0d49069b793c4cd277be88435ea6caf0ed01858635d8143",
+    "refs": [
+      "assets/dia_3/book_clean_hd/D3-S4-04.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:36:18+00:00"
+  },
+  "D5-S4-02-pozo-amanecer": {
+    "file": "assets/dia_5/raw/D5-S4-02_v2_gen.png",
+    "prompt_sha256": "8b24d93168a2d4432c158a213f90d33a36c93d58f74a0ea913366d206107b663",
+    "refs": [
+      "assets/dia_5/book_clean_hd/D5-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:39:44+00:00"
+  },
+  "D7-S4-02-camino-vacio": {
+    "file": "assets/dia_7/raw/D7-S4-02_v2_gen.png",
+    "prompt_sha256": "2e4e3c6634f90a18c22967948fd8734f6719116d9f2831325a6e68e0c05a30de",
+    "refs": [
+      "assets/dia_7/book_clean_hd/D7-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:42:16+00:00"
+  },
+  "D8-S4-04-cueva-colina": {
+    "file": "assets/dia_8/raw/D8-S4-04_v2_gen.png",
+    "prompt_sha256": "3c27ddbb24a042c0fa87fca24d22ba376194c14a384d3ca00379b2dde378a32f",
+    "refs": [
+      "assets/dia_8/book_clean_hd/D8-S4-04.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:44:16+00:00"
+  },
+  "D8-S4-05-tejados-atardecer": {
+    "file": "assets/dia_8/raw/D8-S4-05_v2_gen.png",
+    "prompt_sha256": "10873aa34689c5060f19fb03203288e201f567bd845b3bf5c448d4ddb54ea1fb",
+    "refs": [
+      "assets/dia_8/book_clean_hd/D8-S4-05.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:44:57+00:00"
+  },
+  "D9-S4-02-coro-angeles": {
+    "file": "assets/dia_9/raw/D9-S4-02_v2_gen.png",
+    "prompt_sha256": "891ae76ee68986872e588aa4f0d10efb3a87fd8445dc09ba0426a753012f9ab3",
+    "refs": [
+      "assets/dia_9/book_clean_hd/D9-S4-02.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:51:20+00:00"
+  },
+  "D9-S4-04-mesa-nochebuena": {
+    "file": "assets/dia_9/raw/D9-S4-04_v2_gen.png",
+    "prompt_sha256": "b01e2c3969b4338b28084a2ed2823b9d56299e98decdfe9df3f97c0ee903f1e1",
+    "refs": [
+      "assets/dia_9/book_clean_hd/D9-S4-04.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:52:01+00:00"
+  },
+  "S5-salve-ojos": {
+    "file": "assets/storyboard/s5/S5-salve_gen.png",
+    "prompt_sha256": "7bea8b33adafab47665d7fb889d3c89d788333777566d2ec540b2bcfabf12dd7",
+    "refs": [
+      "assets/storyboard_hd/s5/S5-01.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T05:58:02+00:00"
+  },
+  "S5-gloria-capilla": {
+    "file": "assets/storyboard/s5/gloria_jose_v2_gen.png",
+    "prompt_sha256": "91f3f09398b319deb8e6b7f8accb89c7a7b973503e1fcee333806a549b8d0546",
+    "refs": [
+      "assets/common/book_clean_hd/gloria_jose.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T06:02:13+00:00"
+  },
+  "S6-11-ofrenda": {
+    "file": "assets/storyboard/s6/S6-11_v2_gen.png",
+    "prompt_sha256": "cb39cfc9c439bd3d349b9ef624f0e81212ef44dadd8c6b518b17aff7182f2aad",
+    "refs": [
+      "assets/storyboard_hd/s6/S6-11.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T06:08:29+00:00"
+  },
+  "S6-11-manitas": {
+    "file": "assets/storyboard/s6/S6-11_v3_gen.png",
+    "prompt_sha256": "e5ec1286c970e0da654a37300d82bf935fc32c7cce287a4186ee7f301fcdcc61",
+    "refs": [
+      "assets/storyboard_hd/s6/S6-11.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T06:10:47+00:00"
+  },
+  "S6-11-pastorcito": {
+    "file": "assets/storyboard/s6/S6-11_v4_gen.png",
+    "prompt_sha256": "d47da830df78f2e65244dafa188607d8c1ea28b9e1c7318f7075cd03bd2a09f0",
+    "refs": [
+      "assets/storyboard_hd/s6/S6-11_pre_manitas_bak.png",
+      "assets/storyboard/characters/FAMILIA.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T06:12:21+00:00"
+  },
+  "D9-S4-04-cueva-linterna": {
+    "file": "assets/dia_9/raw/D9-S4-04_v3_gen.png",
+    "prompt_sha256": "98686cadcfa4229412dfc0a7628db1aef280a8a5acf22443ec5ac5a249daa121",
+    "refs": [
+      "assets/dia_9/book_clean_hd/D9-S4-04.png"
+    ],
+    "tool": "chatgpt-images-web",
+    "generated_at": "2026-12-22T20:31:18+00:00"
+  }
+}

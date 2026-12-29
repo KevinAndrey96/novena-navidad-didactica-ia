@@ -1,0 +1,874 @@
+{
+  "section": "S8",
+  "block": 8,
+  "title": "Misión del día",
+  "hud": "MISIÓN DEL DÍA",
+  "total_s": 37.3,
+  "parts": [
+    {
+      "id": "8.1",
+      "name": "Qué es la misión",
+      "scope": "común",
+      "purpose": "El video explica que la novena sigue en lo que hacemos.",
+      "start_s": 0.0,
+      "end_s": 10.1,
+      "shots": [
+        "S8.01",
+        "S8.02"
+      ]
+    },
+    {
+      "id": "8.2",
+      "name": "Las cuatro misiones",
+      "scope": "día",
+      "purpose": "Las cuatro misiones del día se muestran en pantalla; la voz invita a escoger cualquiera y comprometerse a realizarla.",
+      "start_s": 10.1,
+      "end_s": 18.6,
+      "shots": [
+        "S8.03"
+      ]
+    },
+    {
+      "id": "8.3",
+      "name": "Cada quien escoge",
+      "scope": "común",
+      "purpose": "Cada persona escoge una al azar; la comparte o la guarda para sí. El video nunca dice cuál tocó.",
+      "start_s": 18.6,
+      "end_s": 37.3,
+      "shots": [
+        "S8.04",
+        "S8.05"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S8.01",
+      "img": "S8-01",
+      "start_s": 0.0,
+      "end_s": 4.63,
+      "motion": "zoom_in",
+      "what": "Cuatro tarjetas sobre la mesa. Letrero «MISIÓN DEL DÍA».",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Misión del día"
+        }
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S8.02",
+      "img": "S8-01",
+      "start_s": 4.63,
+      "end_s": 10.1,
+      "motion": "slow_drift",
+      "what": "Las cuatro tarjetas con sus números.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+        }
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S8.03",
+      "img": "S8-02",
+      "start_s": 10.1,
+      "end_s": 18.6,
+      "motion": "slow_drift",
+      "what": "Se abre una página del libro con las cuatro misiones juntas. La ilustración de la derecha muestra una escena pequeña de cada una.",
+      "sound": "Sonido de papel; música suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "libro",
+          "title": "",
+          "text": "1. Colocar o acomodar una figura del pesebre y decir por qué la eligieron hoy.\n2. Dar las gracias a quien cocinó o limpió, con una frase concreta.\n3. Escribir en un papel tres cosas por las que están agradecidos hoy.\n4. Limpiar juntos el área del pesebre y ponerle una flor o adorno sencillo."
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S8.04",
+      "img": "S8-02",
+      "start_s": 18.6,
+      "end_s": 31.1,
+      "motion": "zoom_in",
+      "what": "La misma página; aparece un aviso sobre cómo elegir.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.3,
+          "kind": "narracion",
+          "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+        },
+        {
+          "at": 0.3,
+          "kind": "pantalla",
+          "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+        },
+        {
+          "at": 4.5,
+          "kind": "familia",
+          "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "kevin_andrey"
+    },
+    {
+      "id": "S8.05",
+      "img": "S8-01",
+      "start_s": 31.1,
+      "end_s": 37.3,
+      "motion": "zoom_in",
+      "what": "Las tarjetas junto a la vela.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.3,
+          "kind": "narracion",
+          "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+        },
+        {
+          "at": 4.4,
+          "kind": "familia",
+          "text": "Todos dicen «¡Prometido!»"
+        }
+      ],
+      "speaker": "kevin_andrey"
+    }
+  ],
+  "day_variants": {
+    "1": {
+      "note": "Día 1: Enganche, invitar y abrir la novena en familia (assets/common/misiones_del_dia.json#by_day.1).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 1 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Invitar a un amigo o primo a unirse a la novena (aunque sea por videollamada).\n2. Elegir al «velador» de mañana: enciende la vela y abre la novena.\n3. Invitar a alguien tímido de la sala a leer solo una frase mañana.\n4. Compartir un dulce, pan o chocolate con alguien de la casa o un vecino."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.63
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.4,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.2
+        }
+      }
+    },
+    "3": {
+      "note": "Día 3: Atención y servicio en casa (assets/common/misiones_del_dia.json#by_day.3).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 3 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Dejar el celular en otra habitación durante toda la novena de mañana.\n2. Hacer la cama o un oficio de casa por alguien más, sin que lo pida.\n3. Ofrecer el mejor puesto del sofá a otra persona en la próxima novena.\n4. Mirar a los ojos a quien habla durante la cena y escuchar de verdad."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.26
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.11
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.47,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.27
+        }
+      }
+    },
+    "4": {
+      "note": "Día 4: Recogimiento frente al pesebre (assets/common/misiones_del_dia.json#by_day.4).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 4 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Hacer 5 minutos de silencio en familia mirando el pesebre (sin celulares).\n2. Dibujar o escribir una intención y dejarla bajo el pesebre hasta Navidad.\n3. Hacer un dibujo del Niño Jesús o del pesebre y pegarlo en la nevera.\n4. Aprenderse una línea de los gozos y enseñársela a alguien mañana."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.26
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.11
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.4,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.2
+        }
+      }
+    },
+    "5": {
+      "note": "Día 5: Generosidad y barrio (assets/common/misiones_del_dia.json#by_day.5).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 5 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Recoger un juguete, ropa o útil escolar para donar esta semana.\n2. Llevar agua o un favor pequeño a alguien mayor del edificio o la cuadra.\n3. Guardar monedas o un aporte pequeño para una causa o la olla del barrio.\n4. Saludar con amabilidad a un vecino, portero o trabajador del barrio."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.26
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.11
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.4,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.2
+        }
+      }
+    },
+    "6": {
+      "note": "Día 6: Perdón y palabras buenas (assets/common/misiones_del_dia.json#by_day.6).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 6 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Perdonar una molestia pequeña de hoy y dejarla ir en voz alta (con cariño).\n2. Pedir perdón por algo concreto (aunque sea chiquito) y dar un abrazo.\n3. Rezar en silencio 1 minuto por un enemigo o por alguien con quien hay fricción.\n4. Decir solo palabras amables en la mesa de mañana (reto de un día)."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.63
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.47,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.27
+        }
+      }
+    },
+    "7": {
+      "note": "Día 7: Transmitir fe y cariño cercano (assets/common/misiones_del_dia.json#by_day.7).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 7 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Leer a un niño un cuento o la consideración de mañana en voz alta.\n2. Cantar juntos un villancico corto después de apagar la TV.\n3. Elegir a alguien para que mañana lea la consideración en voz alta.\n4. Compartir el control remoto / la decisión de la película con quien menos elige."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.26
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.11
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.4,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.2
+        }
+      }
+    },
+    "8": {
+      "note": "Día 8: Víspera: alegría y cariño (assets/common/misiones_del_dia.json#by_day.8).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 8 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Elegir una canción alegre y bailar un minuto en familia (sin vergüenza).\n2. Contar en familia un recuerdo bonito de Navidades pasadas.\n3. Decir «te quiero» o «gracias por estar» a alguien con quien casi no se dice.\n4. Hacerle un cumplido sincero a cada persona presente en la sala."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.63
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.47,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.27
+        }
+      }
+    },
+    "9": {
+      "note": "Día 9: Navidad: cierre memorable (assets/common/misiones_del_dia.json#by_day.9).",
+      "replace": {
+        "S8.03": {
+          "what": "Se abre una página del libro con las cuatro misiones del Día 9 juntas y sus 4 viñetas ilustradas a la derecha.",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "1. Tomar una foto de toda la familia junto con el pesebre familiar.\n2. Llamar o escribirle a un familiar lejos solo para desearle paz.\n3. Escribir una carta corta de agradecimiento y entregarla en casa.\n4. Sonreír y saludar a tres personas mañana en el camino o el trabajo/colegio."
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Aquí tienen las cuatro misiones de hoy. Escojan cualquiera de las que están en pantalla y comprométanse a realizarla."
+            }
+          ],
+          "duration_s": 8.5
+        },
+        "S8.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • MISIÓN DEL DÍA»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Esta es nuestra misión del día. Hoy hay cuatro opciones."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Misión del día"
+            }
+          ],
+          "duration_s": 4.26
+        },
+        "S8.02": {
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "La novena no termina al apagar el televisor: continúa en lo que hacemos."
+            }
+          ],
+          "duration_s": 5.11
+        },
+        "S8.04": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cada persona escoge una al azar: piensa un número del 1 al 4. Si quiere, la comparte con todos; si no, la guarda para sí. No hace falta decir cuál le tocó."
+            },
+            {
+              "at": 0.3,
+              "kind": "pantalla",
+              "text": "Elige una al azar\nCompártela si quieres, o guárdala"
+            },
+            {
+              "at": 4.5,
+              "kind": "familia",
+              "text": "Cada quien piensa un número del 1 al 4; nadie tiene que decir cuál es"
+            }
+          ],
+          "duration_s": 12.5
+        },
+        "S8.05": {
+          "captions": [
+            {
+              "at": 0.3,
+              "kind": "narracion",
+              "text": "Cumplan su misión antes de mañana, en silencio o contándola."
+            },
+            {
+              "at": 4.47,
+              "kind": "familia",
+              "text": "Todos dicen «¡Prometido!»"
+            }
+          ],
+          "duration_s": 6.27
+        }
+      }
+    }
+  }
+}

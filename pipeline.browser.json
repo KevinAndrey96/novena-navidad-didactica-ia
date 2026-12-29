@@ -1,0 +1,93 @@
+{
+  "name": "gemini-browser-generation",
+  "description": "9-block run of show inside an illustrated children's book (docs/BOOK_FORMAT.md). Common visuals once; per day: escena_01c (day spread) and escena_04 (consideracion).",
+  "gemini": {
+    "entry_url": "https://gemini.google.com/app/<SET_IN_ENV>",
+    "prefer_existing_tab": true,
+    "single_conversation": true,
+    "media": {
+      "image": "nano_banana",
+      "video": "gemini_omni_flash",
+      "flow": "keyframe_png_first__then_reference_to_omni_flash"
+    }
+  },
+  "storage": {
+    "log": "assets/generation_log.json"
+  },
+  "queue_common": [
+    {
+      "id": "01a_intro_montage",
+      "dest_png": "assets/common/escena_01a_intro_montage.png",
+      "dest_mp4": "assets/common/escena_01a_intro_montage.mp4",
+      "note": "20 s. Montaje de lugares y tradiciones navideñas (3–4 planos de 5–8 s unidos con ffmpeg). Sin texto, sin banderas."
+    },
+    {
+      "id": "01b_casa_libro",
+      "dest_png": "assets/common/escena_01b_casa_libro.png",
+      "dest_mp4": "assets/common/escena_01b_casa_libro.mp4",
+      "note": "15 s. Del cielo a la casa de la familia, hasta llenar el cuadro con el libro abierto. Su último fotograma calibra assets/common/book/layout.json."
+    },
+    {
+      "id": "01d_libro_intencion",
+      "dest_png": "assets/common/escena_01d_libro_intencion.png",
+      "dest_mp4": "assets/common/escena_01d_libro_intencion.mp4",
+      "note": "45 s. Doble página: izquierda vacía; derecha familia que enciende una vela."
+    },
+    {
+      "id": "lector_azar",
+      "dest_png": "assets/common/escena_02_lector_azar.png",
+      "dest_mp4": "assets/common/escena_02_lector_azar.mp4"
+    },
+    {
+      "id": "oracion",
+      "dest_png": "assets/common/escena_03_oracion.png",
+      "dest_mp4": "assets/common/escena_03_oracion.mp4"
+    },
+    {
+      "id": "virgen_jose",
+      "dest_png": "assets/common/escena_05_virgen_jose.png",
+      "dest_mp4": "assets/common/escena_05_virgen_jose.mp4"
+    },
+    {
+      "id": "gozos",
+      "dest_png": "assets/common/escena_06_gozos.png",
+      "dest_mp4": "assets/common/escena_06_gozos.mp4"
+    },
+    {
+      "id": "nino",
+      "dest_png": "assets/common/escena_07_nino.png",
+      "dest_mp4": "assets/common/escena_07_nino.mp4"
+    },
+    {
+      "id": "mision",
+      "dest_png": "assets/common/escena_08_mision.png",
+      "dest_mp4": "assets/common/escena_08_mision.mp4"
+    },
+    {
+      "id": "villancico",
+      "dest_png": "assets/common/escena_09_villancico.png",
+      "dest_mp4": "assets/common/escena_09_villancico.mp4"
+    }
+  ],
+  "queue_per_day": [
+    {
+      "id": "01c_libro_dia",
+      "prompt_from": "days/day_{nn}.json → libro_dia.right_page_image_prompt / right_page_video_prompt",
+      "dest_png": "assets/dia_{n}/escena_01c_libro_dia.png",
+      "dest_mp4": "assets/dia_{n}/escena_01c_libro_dia.mp4",
+      "note": "40 s. Doble página con la ilustración de lo que pasó ese día."
+    },
+    {
+      "id": "consideracion",
+      "prompt_from": "days/day_{nn}.json → consideracion.image_prompt / video_prompt",
+      "dest_png": "assets/dia_{n}/escena_04_consideracion.png",
+      "dest_mp4": "assets/dia_{n}/escena_04_consideracion.mp4"
+    }
+  ],
+  "churches": "assets/common/churches.json",
+  "book": {
+    "doc": "docs/BOOK_FORMAT.md",
+    "layout": "assets/common/book/layout.json",
+    "rule": "Toda escena sale como doble página de libro: página izquierda en blanco (el texto lo superpone ffmpeg), página derecha ilustrada y animada."
+  }
+}

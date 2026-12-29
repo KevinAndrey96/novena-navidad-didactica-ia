@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "note": "Catálogo para el bloque 9 (Villancico y compartir). Regiones aproximadas: validar con fuente cultural antes de publicar. Sin animar todavía.",
+  "pais_principal": "CO",
+  "items": [
+    {
+      "id": "co_natilla",
+      "pais": "CO",
+      "region": "Nacional (Bogotá y Andes)",
+      "plato": "Natilla",
+      "descripcion": "Postre espeso de leche, panela y maíz con canela y clavo; símbolo de la Navidad colombiana.",
+      "ingredientes_clave": [
+        "leche",
+        "panela",
+        "harina de maíz",
+        "canela",
+        "clavo de olor",
+        "cáscara de naranja"
+      ],
+      "en_navidad": true,
+      "acompana": "buñuelos",
+      "prompt_imagen_en": "Colombian natilla in a clay bowl on a Christmas table, cinnamon sticks and orange peel, warm candlelight, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_bunuelos",
+      "pais": "CO",
+      "region": "Nacional",
+      "plato": "Buñuelos",
+      "descripcion": "Bolitas de masa de queso y harina, fritas y crujientes por fuera; se comen con natilla o miel.",
+      "ingredientes_clave": [
+        "harina de trigo o almidón de yuca",
+        "queso costeño o campesino",
+        "huevo",
+        "anís",
+        "miel de caña"
+      ],
+      "en_navidad": true,
+      "acompana": "natilla",
+      "prompt_imagen_en": "Golden Colombian buñuelos piled on a plate with a small bowl of thick syrup, Christmas table, warm light, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_ajiaco",
+      "pais": "CO",
+      "region": "Andina (Bogotá y Cundinamarca)",
+      "plato": "Ajiaco santafereño",
+      "descripcion": "Sopa de pollo con tres tipos de papa, guascas, mazorca, crema de leche, alcaparras y aguacate.",
+      "ingredientes_clave": [
+        "pollo",
+        "papa criolla",
+        "papa sabanera",
+        "guascas",
+        "mazorca",
+        "crema de leche",
+        "alcaparras",
+        "aguacate"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Bowl of Bogotá ajiaco with chicken, corn cobs, capers, avocado and cream on top, rustic Andean kitchen, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_tamal",
+      "pais": "CO",
+      "region": "Andina (Boyacá, Bogotá, Tolima)",
+      "plato": "Tamal",
+      "descripcion": "Masa de maíz rellena de carne de cerdo y pollo, arveja y zanahoria, envuelta en hoja de plátano; el plato de la mesa de Navidad.",
+      "ingredientes_clave": [
+        "masa de maíz",
+        "pollo",
+        "cerdo",
+        "arveja",
+        "zanahoria",
+        "arroz",
+        "hoja de plátano"
+      ],
+      "en_navidad": true,
+      "prompt_imagen_en": "Colombian Christmas tamal wrapped in banana leaf and opened on a wooden board, a family dinner table behind, warm light, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_lechona",
+      "pais": "CO",
+      "region": "Tolima y Huila",
+      "plato": "Lechona tolimense",
+      "descripcion": "Cerdo relleno de arroz, arveja y cebolla, cocido lentamente; plato de fiesta y de Navidad.",
+      "ingredientes_clave": [
+        "cerdo entero",
+        "arroz",
+        "arveja",
+        "cebolla",
+        "especias"
+      ],
+      "en_navidad": true,
+      "prompt_imagen_en": "Whole roasted lechona on a big tray at a festive Colombian table, family gathered around, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_bandeja_paisa",
+      "pais": "CO",
+      "region": "Antioquia (paisa)",
+      "plato": "Bandeja paisa",
+      "descripcion": "Fríjoles, arroz, carne molida, chicharrón, chorizo, huevo frito, arepa, aguacate y plátano maduro en un solo plato.",
+      "ingredientes_clave": [
+        "fríjoles",
+        "arroz",
+        "carne molida",
+        "chicharrón",
+        "chorizo",
+        "huevo",
+        "arepa",
+        "aguacate",
+        "plátano maduro"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Colombian bandeja paisa served on a large plate with beans, rice, chicharrón, sausage, egg and avocado, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_mute",
+      "pais": "CO",
+      "region": "Santanderes (Santander)",
+      "plato": "Mute santandereano",
+      "descripcion": "Sopa espesa de maíz pelado, fríjol, carne de cerdo y costilla, con cilantro y cebolla.",
+      "ingredientes_clave": [
+        "maíz pelado",
+        "fríjol",
+        "cerdo",
+        "costilla",
+        "cilantro",
+        "cebolla"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Steaming bowl of mute santandereano with corn kernels, beans and pork ribs, herbs on top, rustic kitchen, storybook illustration, no text",
+      "tier": "regional"
+    },
+    {
+      "id": "co_arroz_coco",
+      "pais": "CO",
+      "region": "Caribe (Costa Atlántica)",
+      "plato": "Arroz con coco",
+      "descripcion": "Arroz cocinado en leche de coco, servido con pescado frito o carne; sabor caribe.",
+      "ingredientes_clave": [
+        "arroz",
+        "leche de coco",
+        "coco rallado",
+        "pescado frito"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Caribbean coconut rice with fried fish on a colorful plate, sea breeze and palm trees in background, storybook illustration, no text",
+      "tier": "regional"
+    },
+    {
+      "id": "co_sancocho_gallina",
+      "pais": "CO",
+      "region": "Valle del Cauca (Cali)",
+      "plato": "Sancocho de gallina",
+      "descripcion": "Sopa de gallina criolla con plátano, yuca, mazorca y papa; se come en familia los domingos y festivos.",
+      "ingredientes_clave": [
+        "gallina criolla",
+        "plátano verde",
+        "yuca",
+        "mazorca",
+        "papa",
+        "cilantro cimarrón"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Big pot of Cali sancocho de gallina with plantain and corn, family sharing at a wooden table, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "co_encocado_pescado",
+      "pais": "CO",
+      "region": "Pacífico (Chocó y Nariño costero)",
+      "plato": "Encocado de pescado",
+      "descripcion": "Pescado cocido en salsa de leche de coco con plátano y arroz; sabor del Pacífico.",
+      "ingredientes_clave": [
+        "pescado",
+        "leche de coco",
+        "plátano",
+        "arroz",
+        "cilantro cimarrón"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Pacific coast encocado de pescado in a clay pot with coconut sauce, green plantain and rice, storybook illustration, no text",
+      "tier": "regional"
+    },
+    {
+      "id": "co_cuy_asado",
+      "pais": "CO",
+      "region": "Nariño (Pasto e Ipiales)",
+      "plato": "Cuy asado",
+      "descripcion": "Cuy (cobayo) asado con papas y ají; plato tradicional de los Andes del sur.",
+      "ingredientes_clave": [
+        "cuy",
+        "papas",
+        "ají",
+        "maíz tostado"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Roasted cuy with potatoes and ají sauce on a wooden plate, Andean market scene, storybook illustration, no text",
+      "tier": "regional"
+    },
+    {
+      "id": "co_carne_llanera",
+      "pais": "CO",
+      "region": "Llanos orientales (Meta y Casanare)",
+      "plato": "Carne a la llanera",
+      "descripcion": "Carne de res asada a las brasas, con yuca, arepa y cebolla larga; comida del llano.",
+      "ingredientes_clave": [
+        "carne de res",
+        "yuca",
+        "arepa",
+        "cebolla larga",
+        "sal"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Llanos carne asada over open fire with yuca and arepas, wide grassland sunset, storybook illustration, no text",
+      "tier": "regional"
+    },
+    {
+      "id": "co_manoco",
+      "pais": "CO",
+      "region": "Amazonía",
+      "plato": "Mañoco",
+      "descripcion": "Harina de yuca tostada, mezclada con pescado o carne de monte; base de la comida amazónica.",
+      "ingredientes_clave": [
+        "harina de yuca",
+        "pescado",
+        "cebolla",
+        "ají"
+      ],
+      "en_navidad": false,
+      "prompt_imagen_en": "Amazon riverside meal of toasted cassava flour with fish on a banana leaf, lush jungle background, storybook illustration, no text",
+      "tier": "regional"
+    },
+    {
+      "id": "co_ponche_navideno",
+      "pais": "CO",
+      "region": "Nacional",
+      "plato": "Ponche navideño (sin alcohol)",
+      "descripcion": "Bebida caliente de frutas, panela y canela, servida en la noche de Navidad; versión familiar sin licor.",
+      "ingredientes_clave": [
+        "guayaba",
+        "naranja",
+        "caña",
+        "panela",
+        "canela",
+        "clavo de olor"
+      ],
+      "en_navidad": true,
+      "prompt_imagen_en": "Steaming cups of Colombian ponche navideño with fruit slices and cinnamon sticks, Christmas family table, storybook illustration, no text",
+      "tier": "conocido"
+    },
+    {
+      "id": "ec_hornado",
+      "pais": "EC",
+      "region": "Sierra (Quito)",
+      "plato": "Hornado",
+      "descripcion": "Cerdo horneado entero con cuero crujiente, servido con mote, tostado de maíz y llapingachos; plato más representativo de Quito.",
+      "ingredientes_clave": [
+        "cerdo",
+        "mote",
+        "tostado de maíz",
+        "llapingachos",
+        "ají de cebolla"
+      ],
+      "en_navidad": true,
+      "principal_ecuador": true,
+      "prompt_imagen_en": "Quito hornado: crispy roast pork with mote and llapingachos on a platter, Andean Christmas table, storybook illustration, no text",
+      "tier": "vecino"
+    },
+    {
+      "id": "ve_hallaca",
+      "pais": "VE",
+      "region": "Nacional (Venezuela)",
+      "plato": "Hallaca",
+      "descripcion": "Masa de maíz rellena de guiso de carne de res, cerdo y pollo, con aceitunas y alcaparras, envuelta en hoja de plátano y amarrada; es el plato principal de la Navidad venezolana.",
+      "ingredientes_clave": [
+        "masa de maíz",
+        "carne de res",
+        "cerdo",
+        "pollo",
+        "aceitunas",
+        "alcaparras",
+        "pasas",
+        "hoja de plátano"
+      ],
+      "en_navidad": true,
+      "principal_venezuela": true,
+      "prompt_imagen_en": "Venezuelan hallacas wrapped in banana leaves and tied with string on a Christmas table, storybook illustration, no text",
+      "tier": "vecino"
+    }
+  ],
+  "uso": {
+    "bloque": "villancico y compartir (bloque 9)",
+    "momento": "Se muestran cuando se anuncia la hora del compartir, después de 'Compartan algo en familia'.",
+    "cantidad": "3 por día",
+    "pendiente": null
+  },
+  "seleccion": {
+    "regla": "3 platos por día en el bloque de compartir. Slot 1: conocido. Slot 2: regional. Slot 3: regional o vecino (vecino en el día de su iglesia ancla).",
+    "tiers": {
+      "conocido": "platos que casi todo el público colombiano reconoce",
+      "regional": "platos de una región; menos conocidos",
+      "vecino": "plato principal de Ecuador o Venezuela"
+    },
+    "tabla_fija": "Elegida una sola vez; el video no cambia al re-renderizar.",
+    "por_dia": {
+      "1": [
+        "co_natilla",
+        "co_mute",
+        "co_arroz_coco"
+      ],
+      "2": [
+        "co_bunuelos",
+        "co_encocado_pescado",
+        "co_carne_llanera"
+      ],
+      "3": [
+        "co_tamal",
+        "co_cuy_asado",
+        "co_manoco"
+      ],
+      "4": [
+        "co_ajiaco",
+        "co_arroz_coco",
+        "co_mute"
+      ],
+      "5": [
+        "co_bandeja_paisa",
+        "co_carne_llanera",
+        "co_encocado_pescado"
+      ],
+      "6": [
+        "co_lechona",
+        "co_manoco",
+        "co_cuy_asado"
+      ],
+      "7": [
+        "co_sancocho_gallina",
+        "co_mute",
+        "ec_hornado"
+      ],
+      "8": [
+        "co_ponche_navideno",
+        "co_arroz_coco",
+        "ve_hallaca"
+      ],
+      "9": [
+        "co_natilla",
+        "co_manoco",
+        "co_cuy_asado"
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "day": 9,
+  "title": "La noche de Navidad",
+  "theme": "En la noche de Navidad, Jesús nace en una gruta y el cielo se llena de alegría.",
+  "cierre_narration_es": "Feliz Navidad. Que la paz de Jesús acompañe nuestra casa.",
+  "assets": {
+    "image": "assets/dia_9/escena_04_consideracion.png",
+    "video": "assets/dia_9/escena_04_consideracion.mp4",
+    "narration": "assets/dia_9/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_9/narration_09_cierre.mp3",
+    "status": "pending",
+    "enunciado": "assets/dia_9/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_9/book_pages_hd/D9-S1-06.png",
+    "libro_dia_video": "assets/dia_9/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "La noche ha cerrado del todo en las campiñas de Belén. Desechados por los hombres, y viéndose sin abrigo, María y José han salido de la inhospitalaria población, y se han refugiado en una gruta que se encontraba al pie de la colina. Seguía a la reina de los Ángeles el jumento que le había servido de humilde cabalgadura durante el viaje, y en aquella cueva hallaron un manso buey, dejado allí probablemente por alguno de los caminantes que habían ido a buscar hospedaje en la ciudad. El Divino Niño, desconocido por sus criaturas racionales, va a tener que acudir a las irracionales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno, y le manifiesten con esto, y con su humilde actitud, el respeto y la adoración que le había negado Belén. La rojiza linterna que José tiene en la mano ilumina tenuemente ese pobrísimo recinto, ese pesebre lleno de paja que es figura profética de las maravillas del altar, y de la íntima y prodigiosa unión eucarística que Jesús ha de contraer con los hombres. María está en oración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio. Pero ha llegado la medianoche, y de repente vemos dentro de ese pesebre, poco antes vacío, al divino Niño esperado, vaticinado, deseado durante cuatro mil años con inefable anhelo. A sus pies se postra su Santísima Madre, en los transportes de una adoración de la cual nada puede dar idea. José también se acerca y le rinde el homenaje con que inaugura su misterioso e imponderable oficio de padre adoptivo del Redentor de los hombres. La multitud de ángeles que desciende de los cielos a contemplar esa maravilla sin par, dejan estallar su alegría y hacen vibrar en los aires las armonías de ese «Gloria in excelsis» que es el eco de la adoración que se produce en torno del Altísimo, hecha perceptible por un instante a los oídos de la pobre Tierra. Convocados por ellos, vienen en tropel los pastores de la comarca a adorar al «recién nacido» y presentarle sus humildes ofrendas. Ya brilla en oriente la misteriosa estrella de Jacob, y ya se pone en marcha hacia Belén la caravana espléndida de los Reyes Magos, que dentro de pocos días vendrán a depositar a los pies del Divino Niño el oro, el incienso, y la mirra, que son símbolos de la caridad, la adoración y la mortificación.",
+    "on_screen_text": [
+      "Día 9",
+      "La noche de Navidad"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Monserrate iluminado sobre Bogotá en la noche"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "Jesús nace en la gruta, entre María, José y los animales"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "Ángeles, pastores y la estrella celebran el nacimiento"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of the nativity in a humble cave at midnight, Mary kneeling, Joseph with a small lantern, ox and donkey, Baby Jesus in the straw, warm gold light against deep blue night, no text",
+    "video_prompt": "Very slow push-in on the nativity cave at midnight, lantern glow, gentle breath of the animals, stars outside",
+    "church_anchor_id": "co_monserrate",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_monserrate",
+    "name": "Santuario del Señor de Monserrate",
+    "city": "Bogotá",
+    "country": "CO",
+    "image": "assets/common/churches/co_monserrate.png",
+    "video": "assets/common/churches/co_monserrate.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.9",
+  "family_question": "Jesús nació en una gruta sencilla. ¿Cómo podemos recibir hoy a Jesús en nuestra casa, con lo que tenemos?",
+  "enunciado": "Día 9: La noche de Navidad",
+  "resumen_una_frase": "Jesús nace de noche en una gruta de Belén, y los ángeles y los pastores vienen a adorarlo.",
+  "enunciado_narration_es": "Día 9. La noche de Navidad. Jesús nace de noche en una gruta de Belén, y los ángeles y los pastores vienen a adorarlo.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing the nativity in a humble cave, Mary, Joseph, ox, donkey and the Baby in the straw. Warm gold light, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; lantern glow flickers; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.9"
+}

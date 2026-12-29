@@ -1,0 +1,9 @@
+# Python dependencies for typesetting, warping, QA validation, galleries, and YouTube packaging
+pillow>=12.0.0
+numpy>=2.0.0
+scipy>=1.15.0
+
+# External system tools (not installed via pip):
+# - ffmpeg / ffprobe (macOS: brew install ffmpeg; Apple Silicon hevc_videotoolbox recommended for 4K)
+# - Real-ESRGAN ncnn-vulkan binary under tools/realesrgan/ (for scripts/upscale.py)
+# - browser-use CLI (only needed for browser-automated AI asset generation & YouTube Studio scripts)

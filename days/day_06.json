@@ -1,0 +1,63 @@
+{
+  "day": 6,
+  "title": "El censo: por qué Belén",
+  "theme": "Dios conduce a María y a José a Belén, y ellos se dejan llevar.",
+  "cierre_narration_es": "Hasta mañana, en el día siete de la novena.",
+  "assets": {
+    "image": "assets/dia_6/escena_04_consideracion.png",
+    "video": "assets/dia_6/escena_04_consideracion.mp4",
+    "narration": "assets/dia_6/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_6/narration_09_cierre.mp3",
+    "status": "pending",
+    "enunciado": "assets/dia_6/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_6/book_pages_hd/D6-S1-06.png",
+    "libro_dia_video": "assets/dia_6/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "Jesús había sido concebido en Nazaret, domicilio de San José y de María, y allí era de creerse que había de nacer, según todas las probabilidades. Mas Dios lo tenía dispuesto de otra manera y los profetas habían anunciado que el Mesías nacería en Belén de Judá, ciudad de David. Para que se cumpliese esa predicción, Dios se sirvió de un medio que no parecía tener ninguna relación con este objeto, a saber: la orden dada por el emperador de que todos los súbditos del imperio romano se empadronasen en el lugar de donde eran originarios. María y José como descendientes que eran de David, no estaban dispensados de ir a Belén, y ni la situación de la Virgen Santísima ni la necesidad en que estaba José del trabajo diario que les aseguraba la subsistencia, pudo eximirles de este largo y penoso viaje, la estación más rigurosa e incómoda del año. No ignoraba Jesús en qué lugar debería nacer e inspiraba a sus padres que se entreguen a la Providencia, y que de esta manera concurran inconscientemente a la ejecución de sus designios. Almas interiores observad este manejo del Divino Niño, porque es el más importante de la vida espiritual: aprended que quien se haya entregado a Dios ya no ha de pertenecerse a sí mismo, ni ha de querer en cada instante sino lo que Dios quiera para él; siguiéndole ciegamente aun en las cosas exteriores, tales como el cambio de lugar donde quiera que le plazca conducirle. Ocasión tendréis de observar esta dependencia y esta fidelidad inviolable en toda la vida de Jesús, y este es el punto sobre el cual se han esmerado en imitarle los santos y las almas verdaderamente interiores, renunciando absolutamente a su propia voluntad.",
+    "on_screen_text": [
+      "Día 6",
+      "El censo: por qué Belén"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Santuario de Las Lajas al atardecer sobre el cañón"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "El edicto del censo llama a María y a José hacia Belén"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "María y José se dejan conducir por Dios"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of a Roman census notice on a wooden door in Nazareth, Mary and Joseph preparing a humble journey with a donkey, warm late-afternoon light, no text, no readable letters",
+    "video_prompt": "Slow drift from a wooden door in Nazareth to Mary and Joseph starting down a dusty road with a donkey, warm afternoon light",
+    "church_anchor_id": "co_las_lajas",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_las_lajas",
+    "name": "Santuario de Las Lajas",
+    "city": "Ipiales",
+    "country": "CO",
+    "image": "assets/common/churches/co_las_lajas.png",
+    "video": "assets/common/churches/co_las_lajas.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.6",
+  "family_question": "María y José aceptaron un viaje que no habían planeado. ¿Qué cambio pequeño podemos aceptar hoy con confianza?",
+  "enunciado": "Día 6: El censo: por qué Belén",
+  "resumen_una_frase": "El censo lleva a María y a José a Belén, porque allí debía nacer el Mesías.",
+  "enunciado_narration_es": "Día 6. El censo: por qué Belén. El censo lleva a María y a José a Belén, porque allí debía nacer el Mesías.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing Mary and Joseph setting out from Nazareth with a donkey. Warm light, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; dust motes in warm light; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.6"
+}

@@ -1,0 +1,239 @@
+{
+  "section": "S1",
+  "title": "Bienvenida",
+  "total_s": 33.51,
+  "note": "Guion visual optimizado de la bienvenida (Opción B, 35 s, D-056): iglesia ancla del día -> libro del día -> intención centrada sobre vela -> vela opcional en familia. Placeholders del día: {enunciado}, {resumen}, {enunciado_narracion}.",
+  "hud": {
+    "from_s": 5,
+    "text": "DÍA {day} • BIENVENIDA"
+  },
+  "parts": [
+    {
+      "id": "01a",
+      "name": "Apertura con iglesia del día",
+      "scope": "por día",
+      "start_s": 0.0,
+      "end_s": 4.5,
+      "purpose": "Identificación visual inmediata del día mediante su iglesia ancla (churches.json) y bienvenida en 4.5 segundos.",
+      "shots": [
+        "S1-01"
+      ]
+    },
+    {
+      "id": "01c",
+      "name": "Libro del día",
+      "scope": "por día",
+      "start_s": 4.5,
+      "end_s": 16.0,
+      "purpose": "Primera página del libro: enunciado del día y resumen en una frase a la izquierda; ilustración del tema a la derecha.",
+      "shots": [
+        "S1-06"
+      ]
+    },
+    {
+      "id": "01d",
+      "name": "Intención y vela",
+      "scope": "común",
+      "start_s": 16.0,
+      "end_s": 33.51,
+      "purpose": "Cada uno dedica la novena de hoy con fe y se invita opcionalmente a encender una vela en familia antes de empezar.",
+      "shots": [
+        "S1-10",
+        "S1-11"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1-01",
+      "start_s": 0.0,
+      "end_s": 4.5,
+      "motion": "zoom_in",
+      "what": "Iglesia ancla del día iluminada al anochecer (Día 1 Catedral de Sal, Día 2 Villa de Leyva… rotación fija en churches.json).",
+      "sound": "Música suave; ambiente cálido.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Bienvenidos a la Novena de Aguinaldos."
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Novena de Aguinaldos"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S1-06",
+      "start_s": 4.5,
+      "end_s": 16.0,
+      "motion": "slow_drift",
+      "what": "El libro llena el cuadro. Izquierda: enunciado y resumen nativos en papel. Derecha: ilustración del día.",
+      "sound": "Narración del día. Música suave.",
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "{enunciado_narracion}"
+        },
+        {
+          "at": 0.5,
+          "kind": "libro",
+          "title": "{enunciado}",
+          "text": "{resumen}"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S1-10",
+      "img": "S1-14",
+      "start_s": 16.0,
+      "end_s": 27.05,
+      "motion": "slow_drift",
+      "what": "Reflexión de bienvenida fuera del libro: vela encendida en primer plano con el pesebre desenfocado al fondo; tarjeta centrada de Intención del día.",
+      "sound": "Narración de la intención. Música suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Antes de empezar, cada uno piense a quién o a qué le quiere dedicar la novena de hoy. Puede ser una persona, una necesidad o un agradecimiento."
+        },
+        {
+          "at": 0.5,
+          "kind": "reflexion",
+          "title": "Intención del día",
+          "text": "¿A quién o a qué le dedicas la novena de hoy?\nTen presente tu intención de hoy, con fe."
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S1-11",
+      "start_s": 27.05,
+      "end_s": 33.51,
+      "motion": "zoom_in",
+      "what": "Primer plano: la llama pasa de una vela a otra, de una mano de niño a una de adulto.",
+      "sound": "Narración. Música suave.",
+      "captions": [
+        {
+          "at": 0.3,
+          "kind": "narracion",
+          "text": "Tengan presente su intención y recen con fe. Si pueden, encendamos una vela."
+        },
+        {
+          "at": 0.8,
+          "kind": "pantalla",
+          "text": "(Opcional)\nEncendamos una vela en familia"
+        }
+      ],
+      "speaker": "alexander"
+    }
+  ],
+  "skipped": {
+    "S1-02": "Retirado en Opción B (35 s): el pesebre ya aparece en S1-14, S1-11, Bloque 3 y Bloque 5.",
+    "S1-04": "Retirado en Opción B (35 s): plano mudo sin narración.",
+    "S1-05": "Retirado en Opción B (35 s): plano mudo sin narración.",
+    "S1-07": "Retirado en Opción B (35 s): plano mudo redundante tras S1-06.",
+    "S1-09": "Corte de página (sonido de papel), sin imagen propia.",
+    "S1-13": "Retirado en Opción B (35 s): redundante antes del cielo estrellado de Lector al azar (S2.01)."
+  },
+  "day_variants": {
+    "1": {
+      "note": "Día 1: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 10.5
+        },
+        "S1-11": {
+          "duration_s": 6.05
+        }
+      }
+    },
+    "3": {
+      "note": "Día 3: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 11.05
+        },
+        "S1-11": {
+          "duration_s": 6.46
+        }
+      }
+    },
+    "4": {
+      "note": "Día 4: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 10.5
+        },
+        "S1-11": {
+          "duration_s": 6.05
+        }
+      }
+    },
+    "5": {
+      "note": "Día 5: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 11.05
+        },
+        "S1-11": {
+          "duration_s": 6.46
+        }
+      }
+    },
+    "6": {
+      "note": "Día 6: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 10.5
+        },
+        "S1-11": {
+          "duration_s": 6.05
+        }
+      }
+    },
+    "7": {
+      "note": "Día 7: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 11.05
+        },
+        "S1-11": {
+          "duration_s": 6.46
+        }
+      }
+    },
+    "8": {
+      "note": "Día 8: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 11.05
+        },
+        "S1-11": {
+          "duration_s": 6.46
+        }
+      }
+    },
+    "9": {
+      "note": "Día 9: tiempos ajustados a la duración de su voz.",
+      "replace": {
+        "S1-10": {
+          "duration_s": 10.5
+        },
+        "S1-11": {
+          "duration_s": 6.05
+        }
+      }
+    }
+  }
+}

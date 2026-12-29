@@ -1,0 +1,63 @@
+{
+  "day": 2,
+  "title": "El sí de María",
+  "theme": "Decir sí a Dios con confianza y humildad.",
+  "cierre_narration_es": "Hasta mañana, en el día tres de la novena.",
+  "assets": {
+    "image": "assets/dia_2/escena_04_consideracion.png",
+    "video": "assets/dia_2/escena_04_consideracion.mp4",
+    "narration": "assets/dia_2/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_2/narration_09_cierre.mp3",
+    "status": "pending",
+    "enunciado": "assets/dia_2/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_2/escena_01c_libro_dia.png",
+    "libro_dia_video": "assets/dia_2/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "El Verbo eterno se halla a punto de tomar su naturaleza creada en la santa casa de Nazaret, en donde moraban María y José. Cuando la sombra del secreto divino vino a deslizarse sobre ella, María estaba sola y engolfada en la oración. Pasaba las silenciosas horas de la noche en la unión más estrecha con Dios; y mientras oraba, el Verbo tomó posesión de su morada creada. Sin embargo, no llegó inopinadamente: antes de presentarse envió a un mensajero, que fue Arcángel San Gabriel para pedir a María de parte de Dios su consentimiento para la encarnación. El creador no quiso efectuar ese gran misterio sin la aquiescencia de su criatura. Aquel momento fue muy solemne: era potestativo en María rehusar… Con qué adorables delicias, con qué inefable complacencia aguardaría la Santísima Trinidad a que María abriese los labios y pronunciase el «sí» que debió ser suave melodía para sus oídos, y con el cual se conformaba su profunda humildad a la omnipotente voluntad divina. La Virgen Inmaculada ha dado su asentimiento. El arcángel ha desaparecido. Dios se ha revestido de una naturaleza creada; la voluntad eterna está cumplida y la creación completa. En las regiones del mundo angélico estalla el júbilo inmenso, pero la Virgen María ni le oía ni le hubiese prestado atención a él. Tenía inclinada la cabeza y su alma estaba sumida en el silencio que se asemejaba al de Dios. El Verbo se había hecho carne, y aunque todavía invisible para el mundo, habitaba ya entre los hombres que su inmenso amor había venido a rescatar. No era ya sólo el Verbo eterno; era el Niño Jesús revestido de la apariencia humana, y justificando ya el elogio que de él han hecho todas las generaciones en llamarle el más hermoso de los hijos de los hombres.",
+    "on_screen_text": [
+      "Día 2",
+      "El sí de María"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Casita de Nazaret de noche"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "María reza sola; luego el ángel Gabriel"
+      },
+      {
+        "at_s": 150,
+        "shot": "payoff",
+        "desc": "La familia reflexiona sobre decir «sí»"
+      }
+    ],
+    "image_prompt": "Nazareth house at night with warm candle glow, Mary praying, archangel Gabriel, Studio Ghibli inspired hand-painted storybook illustration, no text",
+    "video_prompt": "Gentle slow drift over a candle-lit room in Nazareth where Mary prays, soft golden light grows as the archangel appears, calm hand-drawn animation",
+    "church_anchor_id": "co_villa_leyva",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_villa_leyva",
+    "name": "Iglesia Nuestra Señora del Rosario",
+    "city": "Villa de Leyva",
+    "country": "CO",
+    "image": "assets/common/churches/co_villa_leyva.png",
+    "video": "assets/common/churches/co_villa_leyva.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.2",
+  "family_question": "María dijo «sí» a Dios con confianza. ¿A qué cosa buena podemos decir «sí» esta semana?",
+  "enunciado": "Día 2: El sí de María",
+  "resumen_una_frase": "El ángel Gabriel le pide a María ser la madre de Jesús, y ella responde que sí.",
+  "enunciado_narration_es": "Día 2. El sí de María. El ángel Gabriel le pide a María ser la madre de Jesús, y ella responde que sí.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with soft ornament and NO text, right page showing a gentle watercolor illustration of: the archangel Gabriel with soft golden wings appearing before Mary, who listens with hands over her heart in a small humble room. Warm candlelight, soft storybook style, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; the illustration on the right page comes softly alive with subtle motion; candle glow flickers; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.2"
+}

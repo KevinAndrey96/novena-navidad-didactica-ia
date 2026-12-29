@@ -1,0 +1,102 @@
+{
+  "version": 3,
+  "mechanic": "random_pick_within_day",
+  "max_per_day": 4,
+  "on_screen_prompt": "Misión del día — elijan una al azar de la lista de hoy",
+  "how_it_works": [
+    "Al cierre: mostrar las misiones del Día N.",
+    "La familia sortea una al azar entre las de ese día (ruleta o número del 1 al 4).",
+    "La leen en voz alta y se comprometen a cumplirla."
+  ],
+  "discarded_v1": [3, 14, 16, 32, 37, 40, 45, 47, 48],
+  "by_day": {
+    "1": {
+      "note": "Enganche: invitar, abrir la novena en familia",
+      "misiones": [
+        {"id": 21, "texto": "Invitar a un amigo o primo a unirse a la novena (aunque sea por videollamada)."},
+        {"id": 15, "texto": "Elegir al «velador» de mañana: enciende la vela y abre la novena."},
+        {"id": 8, "texto": "Invitar a alguien tímido de la sala a leer solo una frase mañana."},
+        {"id": 2, "texto": "Compartir un dulce, pan o chocolate con alguien de la casa o un vecino."}
+      ]
+    },
+    "2": {
+      "note": "Pesebre y gratitud",
+      "misiones": [
+        {"id": 4, "texto": "Colocar o acomodar una figura del pesebre y decir por qué la eligieron hoy."},
+        {"id": 6, "texto": "Dar las gracias a quien cocinó o limpió, con una frase concreta."},
+        {"id": 19, "texto": "Escribir en un papel tres cosas por las que están agradecidos hoy."},
+        {"id": 44, "texto": "Limpiar juntos el área del pesebre y ponerle una flor o adorno sencillo."}
+      ]
+    },
+    "3": {
+      "note": "Atención y servicio en casa",
+      "misiones": [
+        {"id": 17, "texto": "Dejar el celular en otra habitación durante toda la novena de mañana."},
+        {"id": 18, "texto": "Hacer la cama o un oficio de casa por alguien más, sin que lo pida."},
+        {"id": 30, "texto": "Ofrecer el mejor puesto del sofá a otra persona en la próxima novena."},
+        {"id": 43, "texto": "Mirar a los ojos a quien habla durante la cena y escuchar de verdad."}
+      ]
+    },
+    "4": {
+      "note": "Recogimiento frente al pesebre",
+      "misiones": [
+        {"id": 7, "texto": "Hacer 5 minutos de silencio en familia mirando el pesebre (sin celulares)."},
+        {"id": 12, "texto": "Dibujar o escribir una intención y dejarla bajo el pesebre hasta Navidad."},
+        {"id": 29, "texto": "Hacer un dibujo del Niño Jesús o del pesebre y pegarlo en la nevera."},
+        {"id": 42, "texto": "Aprenderse una línea de los gozos y enseñársela a alguien mañana."}
+      ]
+    },
+    "5": {
+      "note": "Generosidad y barrio",
+      "misiones": [
+        {"id": 10, "texto": "Recoger un juguete, ropa o útil escolar para donar esta semana."},
+        {"id": 33, "texto": "Llevar agua o un favor pequeño a alguien mayor del edificio o la cuadra."},
+        {"id": 41, "texto": "Guardar monedas o un aporte pequeño para una causa o la olla del barrio."},
+        {"id": 13, "texto": "Saludar con amabilidad a un vecino, portero o trabajador del barrio."}
+      ]
+    },
+    "6": {
+      "note": "Perdón y palabras buenas",
+      "misiones": [
+        {"id": 5, "texto": "Perdonar una molestia pequeña de hoy y dejarla ir en voz alta (con cariño)."},
+        {"id": 23, "texto": "Pedir perdón por algo concreto (aunque sea chiquito) y dar un abrazo."},
+        {"id": 49, "texto": "Rezar en silencio 1 minuto por un enemigo o por alguien con quien hay fricción."},
+        {"id": 34, "texto": "Decir solo palabras amables en la mesa de mañana (reto de un día)."}
+      ]
+    },
+    "7": {
+      "note": "Transmitir fe y cariño cercano",
+      "misiones": [
+        {"id": 24, "texto": "Leer a un niño un cuento o la consideración de mañana en voz alta."},
+        {"id": 20, "texto": "Cantar juntos un villancico corto después de apagar la TV."},
+        {"id": 35, "texto": "Elegir a alguien para que mañana lea la consideración en voz alta."},
+        {"id": 39, "texto": "Compartir el control remoto / la decisión de la película con quien menos elige."}
+      ]
+    },
+    "8": {
+      "note": "Víspera: alegría y cariño",
+      "misiones": [
+        {"id": 28, "texto": "Elegir una canción alegre y bailar un minuto en familia (sin vergüenza)."},
+        {"id": 31, "texto": "Contar en familia un recuerdo bonito de Navidades pasadas."},
+        {"id": 11, "texto": "Decir «te quiero» o «gracias por estar» a alguien con quien casi no se dice."},
+        {"id": 46, "texto": "Hacerle un cumplido sincero a cada persona presente en la sala."}
+      ]
+    },
+    "9": {
+      "note": "Navidad: cierre memorable",
+      "misiones": [
+        {"id": 50, "texto": "Tomar una foto de toda la familia junto con el pesebre familiar."},
+        {"id": 1, "texto": "Llamar o escribirle a un familiar lejos solo para desearle paz."},
+        {"id": 38, "texto": "Escribir una carta corta de agradecimiento y entregarla en casa."},
+        {"id": 26, "texto": "Sonreír y saludar a tres personas mañana en el camino o el trabajo/colegio."}
+      ]
+    }
+  },
+  "reserva": [
+    {"id": 9, "texto": "Preparar un plato o bebida sencilla para la próxima noche de novena."},
+    {"id": 22, "texto": "Comprar o preparar algo dulce para compartir con quien viva solo cerca."},
+    {"id": 25, "texto": "Regar una planta o cuidar algo vivo de la casa como signo de cuidado."},
+    {"id": 27, "texto": "Guardar 10 minutos para ordenar juntos un rincón de la casa."},
+    {"id": 36, "texto": "Apagar luces innecesarias y dejar solo la del pesebre un rato en silencio."}
+  ]
+}

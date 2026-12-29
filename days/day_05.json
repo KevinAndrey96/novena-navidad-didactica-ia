@@ -1,0 +1,63 @@
+{
+  "day": 5,
+  "title": "La espera de María",
+  "theme": "María espera ver el rostro de Jesús, y esa espera es el modelo de la vida cristiana.",
+  "cierre_narration_es": "Hasta mañana, en el día seis de la novena.",
+  "assets": {
+    "image": "assets/dia_5/escena_04_consideracion.png",
+    "video": "assets/dia_5/escena_04_consideracion.mp4",
+    "narration": "assets/dia_5/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_5/narration_09_cierre.mp3",
+    "status": "pending",
+    "enunciado": "assets/dia_5/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_5/book_pages_hd/D5-S1-06.png",
+    "libro_dia_video": "assets/dia_5/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "Ya hemos visto la vida que llevaba el Niño Jesús en el seno de su purísima Madre; veamos hoy toda la vida que llevaba también María durante el mismo espacio de tiempo. Necesidad hay de que nos detengamos en ella si queremos comprender, en cuanto es posible a nuestra limitada capacidad, los sublimes misterios de la encarnación y el modo como hemos de corresponder a ellos. María no cesaba de aspirar por el momento en que gozaría de esa visión beatífica terrestre; la faz de Dios encarnado. Estaba a punto de ver aquella faz humana que debía iluminar el cielo durante toda la eternidad. Iba a leer el amor filial en aquellos mismos ojos cuyos rayos deberían esparcir para siempre la felicidad en millones de elegidos. Iba a ver aquel rostro todos los días, a todas horas, cada instante, durante muchos años. Iba a verle en la ignorancia aparente de la infancia, en los encantos particulares de la juventud y en la serenidad reflexiva de la edad madura… Haría todo lo que quisiese de aquella faz divina; podría estrecharla contra la suya con toda la libertad del amor materno; cubrir de besos los labios que deberían pronunciar la sentencia a todos los hombres; contemplarla a su gusto durante su sueño o despierta, hasta que la hubiese aprendido de memoria… ¡cuán ardientemente deseaba ese día! Tal era la expectativa de María… era inaudita en sí misma, mas no por eso dejaba de ser el tipo magnífico de toda la vida cristiana. No nos contentemos con admirar a Jesús residiendo en María, sino por esencia, potencia y presencia. Sí, Jesús nace continuamente en nosotros y de nosotros, por las buenas obras que nos hace capaces de cumplir y por nuestra cooperación a la gracia; de manera que el alma del que se halla en gracia es un seno perpetuo de María, un Belén interior sin fin. Después de la comunión Jesús habita en nosotros, durante algunos instantes, real y sustancialmente como Dios y como hombre, porque el mismo Niño que estaba en María está también en el Santísimo Sacramento. ¿Qué es todo esto sino una participación de la vida de María durante esos maravillosos meses, y una expectativa llena de delicias como la suya?",
+    "on_screen_text": [
+      "Día 5",
+      "La espera de María"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "La Ermita de Cali iluminada al anochecer"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "María espera en silencio ver el rostro de Jesús"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "La familia se prepara para recibir a Jesús en casa"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of Mary waiting in quiet joy inside the little house of Nazareth at night, a soft golden glow near her, a single candle, deep indigo window, no text",
+    "video_prompt": "Very slow push-in on Mary waiting in silence in the candlelit house of Nazareth, soft golden glow, candle flicker, stars in the window",
+    "church_anchor_id": "co_cali_ermita",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_cali_ermita",
+    "name": "La Ermita",
+    "city": "Cali",
+    "country": "CO",
+    "image": "assets/common/churches/co_cali_ermita.png",
+    "video": "assets/common/churches/co_cali_ermita.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.5",
+  "family_question": "María esperaba con alegría el momento de ver a Jesús. ¿Qué podemos esperar y preparar hoy, en familia, para recibirlo?",
+  "enunciado": "Día 5: La espera de María",
+  "resumen_una_frase": "María espera con alegría ver el rostro de Jesús, y esa espera nos enseña a recibirlo en nosotros.",
+  "enunciado_narration_es": "Día 5. La espera de María. María espera con alegría ver el rostro de Jesús, y esa espera nos enseña a recibirlo en nosotros.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing Mary waiting in quiet joy by candlelight with a soft golden glow. Warm candlelight, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; candlelight flickers softly; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.5"
+}

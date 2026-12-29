@@ -1,0 +1,63 @@
+{
+  "day": 8,
+  "title": "Sin posada en Belén",
+  "theme": "En Belén no hay posada, y María y José guardan la paz.",
+  "cierre_narration_es": "Hasta mañana, en el día nueve de la novena.",
+  "assets": {
+    "image": "assets/dia_8/escena_04_consideracion.png",
+    "video": "assets/dia_8/escena_04_consideracion.mp4",
+    "narration": "assets/dia_8/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_8/narration_09_cierre.mp3",
+    "status": "pending",
+    "enunciado": "assets/dia_8/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_8/book_pages_hd/D8-S1-06.png",
+    "libro_dia_video": "assets/dia_8/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "Llegan a Belén José y María buscando hospedaje en los mesones, pero no encuentran, ya por hallarse todos ocupados, ya porque se les deseche a causa de su pobreza. Empero, nada puede turbar la paz interior de los que están fijos en Dios. Si José experimentaba tristeza cuando era rechazado de casa en casa, porque pensaba en María y en el niño, sonreíase también con santa tranquilidad cuando fijaba la mirada en su casta esposa. El ruido de cada puerta que se cerraba ante ellos era una dulce melodía para sus oídos. Eso era lo que había venido a buscar. El deseo de esas humillaciones era lo que había contribuido a hacerle tomar la forma humana. ¡Oh, Divino Niño de Belén! Estos días que tantos han pasado en fiestas y diversiones o descansando muellemente en cómodas y ricas mansiones, ha sido para vuestros padres un día de fatiga y vejaciones de toda clase. ¡Ay! El espíritu de Belén es el de un mundo que ha olvidado a Dios. ¿Cuántas veces no ha sido también el nuestro? Pónese el sol el 24 de diciembre detrás de los tejados de Belén y sus últimos rayos doran la cima de las rocas escarpadas que lo rodean. Hombres groseros, codean rudamente al Señor en las calles de aquella aldea oriental y cierran sus puertas al ver a su madre. La bóveda de los cielos aparece purpurina por encima de aquellas colinas frecuentadas por los pastores. Las estrellas van apareciendo unas tras otras. Algunas horas más y aparecerá el Verbo eterno.",
+    "on_screen_text": [
+      "Día 8",
+      "Sin posada en Belén"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Catedral de Caracas al anochecer"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "Una puerta de Belén se cierra ante María y José"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "El sol se pone sobre Belén y salen las primeras estrellas"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of a closed wooden inn door in Bethlehem at dusk, Mary and Joseph standing humbly outside, warm window light inside and cool blue street, no text, no readable letters",
+    "video_prompt": "Slow push toward a closed inn door in Bethlehem at dusk, Mary and Joseph waiting calmly, a window glow inside",
+    "church_anchor_id": "ve_caracas_catedral",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "ve_caracas_catedral",
+    "name": "Catedral Metropolitana de Caracas",
+    "city": "Caracas",
+    "country": "VE",
+    "image": "assets/common/churches/ve_caracas_catedral.png",
+    "video": "assets/common/churches/ve_caracas_catedral.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.8",
+  "family_question": "A María y a José les cerraron las puertas. ¿A quién podemos abrir la puerta de nuestra casa o de nuestro trato esta semana?",
+  "enunciado": "Día 8: Sin posada en Belén",
+  "resumen_una_frase": "En Belén no hay posada para María y José, y aun así guardan la paz.",
+  "enunciado_narration_es": "Día 8. Sin posada en Belén. En Belén no hay posada para María y José, y aun así guardan la paz.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing a closed inn door in Bethlehem at dusk with Mary and Joseph outside. 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; dusk light deepens; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.8"
+}

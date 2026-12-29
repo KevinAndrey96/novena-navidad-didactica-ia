@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "style_suffix_image": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "style_suffix_video": "Gentle traditional 2D hand-drawn animation in a calm Studio Ghibli style, slow and steady camera movement, subtle ambient motion (flickering candle flames, rising steam, twinkling stars, soft breathing and blinking), peaceful contemplative pacing, no abrupt cuts",
+  "usage_by_block": {
+    "consideracion": [
+      "rotate_per_day"
+    ],
+    "oracion_virgen_jose": [
+      "co_las_lajas",
+      "ec_quito_basilica"
+    ],
+    "gozos": [
+      "co_cali_ermita",
+      "co_villa_leyva"
+    ],
+    "villancico": [
+      "co_monserrate"
+    ]
+  },
+  "day_rotation_consideracion": {
+    "1": "co_zipaquira",
+    "2": "co_villa_leyva",
+    "3": "co_medellin",
+    "4": "co_santa_marta",
+    "5": "co_cali_ermita",
+    "6": "co_las_lajas",
+    "7": "ec_quito_basilica",
+    "8": "ve_caracas_catedral",
+    "9": "co_monserrate"
+  },
+  "churches": [
+    {
+      "id": "co_monserrate",
+      "country": "CO",
+      "city": "Bogotá",
+      "name": "Santuario del Señor de Monserrate",
+      "priority": "star",
+      "assets": {
+        "image": "assets/common/churches/co_monserrate.png",
+        "video": "assets/common/churches/co_monserrate.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Santuario del Señor de Monserrate on the mountain above Bogotá Colombia at warm dusk, recognizable white church and city valley below, Christmas soft lights far away",
+      "video_prompt": "Slow aerial-like drift toward Monserrate sanctuary above Bogotá at dusk, gentle clouds, reverent Christmas mood",
+      "note": "Iglesia más importante del producto (decisión del productor, bogotano). Día 9."
+    },
+    {
+      "id": "co_villa_leyva",
+      "country": "CO",
+      "city": "Villa de Leyva",
+      "name": "Iglesia Nuestra Señora del Rosario",
+      "priority": "primary",
+      "assets": {
+        "image": "assets/common/churches/co_villa_leyva.png",
+        "video": "assets/common/churches/co_villa_leyva.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "White colonial church of Villa de Leyva Colombia on the large stone plaza at golden hour, Christmas novena peaceful town atmosphere",
+      "video_prompt": "Slow lateral arc across the cobblestone plaza, church facade staying recognizable and stable. Townspeople walk naturally across the square and up the steps. Lanterns, doorway candles and balcony string lights twinkle. Fountain water stirs gently. Mountains and white church do not morph. No full 360 spin, no text."
+    },
+    {
+      "id": "co_santa_marta",
+      "country": "CO",
+      "city": "Santa Marta",
+      "name": "Catedral Basílica de Santa Marta",
+      "priority": "primary",
+      "assets": {
+        "image": "assets/common/churches/co_santa_marta.png",
+        "video": "assets/common/churches/co_santa_marta.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Cathedral Basilica of Santa Marta Colombia, Caribbean dusk sky, warm stone facade, Christmas peaceful reverence",
+      "video_prompt": "Slow orbit of Santa Marta cathedral facade under soft Caribbean dusk light"
+    },
+    {
+      "id": "co_medellin",
+      "country": "CO",
+      "city": "Medellín",
+      "name": "Catedral Metropolitana de Medellín",
+      "priority": "primary",
+      "assets": {
+        "image": "assets/common/churches/co_medellin.png",
+        "video": "assets/common/churches/co_medellin.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Metropolitan Cathedral of Medellín Colombia, brick neo-Romanesque mass at dusk, Andean city Christmas glow, educational storybook realism",
+      "video_prompt": "Slow tilt up the Medellín cathedral brick facade with soft dusk Christmas atmosphere"
+    },
+    {
+      "id": "co_bucaramanga",
+      "country": "CO",
+      "city": "Bucaramanga",
+      "name": "Catedral de la Sagrada Familia",
+      "priority": "reserve",
+      "assets": {
+        "image": "assets/common/churches/co_bucaramanga.png",
+        "video": "assets/common/churches/co_bucaramanga.mp4",
+        "status": "pending"
+      },
+      "image_prompt": "Cathedral of the Holy Family in Bucaramanga Colombia, elegant facade at warm evening light, Christmas novena mood",
+      "video_prompt": "Gentle push-in to Bucaramanga cathedral facade with soft evening lights",
+      "note": "Salió de las 9 (la menos representativa). Disponible como reserva."
+    },
+    {
+      "id": "co_cali_ermita",
+      "country": "CO",
+      "city": "Cali",
+      "name": "La Ermita",
+      "priority": "primary",
+      "assets": {
+        "image": "assets/common/churches/co_cali_ermita.png",
+        "video": "assets/common/churches/co_cali_ermita.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "La Ermita gothic-revival church in Cali Colombia by the river, illuminated facade at dusk, festive but reverent Christmas mood",
+      "video_prompt": "Slow lateral move along Cali La Ermita illuminated at dusk, gentle river reflection"
+    },
+    {
+      "id": "co_las_lajas",
+      "country": "CO",
+      "city": "Ipiales",
+      "name": "Santuario de Las Lajas",
+      "priority": "primary",
+      "assets": {
+        "image": "assets/common/churches/co_las_lajas.png",
+        "video": "assets/common/churches/co_las_lajas.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Santuario de Las Lajas spanning the canyon near Ipiales Colombia, dramatic bridge-church architecture at soft sunset, awe and reverence, Christmas novena mood",
+      "video_prompt": "Slow majestic drift along the bridge toward the canyon sanctuary. Small pilgrims walk across the bridge. River water flows. Window lights and garlands twinkle, clouds drift. The gothic church and bridge stay exactly the reference architecture. No orbit that reveals an unseen back, no text."
+    },
+    {
+      "id": "co_zipaquira",
+      "country": "CO",
+      "city": "Zipaquirá",
+      "name": "Catedral de Sal",
+      "priority": "primary",
+      "assets": {
+        "image": "assets/common/churches/co_zipaquira.png",
+        "video": "assets/common/churches/co_zipaquira.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Underground Salt Cathedral of Zipaquira Colombia, glowing cross carved in salt chambers, mystical soft light, respectful Christmas mood",
+      "video_prompt": "Slow steady dolly forward down the salt-cathedral aisle toward the glowing cross. The cross light breathes softly. Candles and string lights flicker. The standing visitor walks a few calm steps toward the altar; seated people stay still. Keep the carved rock arches and the cross exactly as in the reference. No spin, no new architecture.",
+      "note": "Incluida por decisión del productor. Día 1."
+    },
+    {
+      "id": "co_cartagena",
+      "country": "CO",
+      "city": "Cartagena",
+      "name": "Catedral de Santa Catalina de Alejandría",
+      "priority": "optional",
+      "assets": {
+        "image": "assets/common/churches/co_cartagena.png",
+        "video": "assets/common/churches/co_cartagena.mp4",
+        "status": "pending"
+      },
+      "image_prompt": "Cartagena Colombia cathedral dome and facade in walled old city at dusk, Caribbean colonial Christmas calm",
+      "video_prompt": "Slow drift toward Cartagena cathedral dome at dusk in the old city"
+    },
+    {
+      "id": "ec_quito_basilica",
+      "country": "EC",
+      "city": "Quito",
+      "name": "Basílica del Voto Nacional",
+      "priority": "principal_ecuador",
+      "note": "Ancla principal de Ecuador; eco del origen quiteño de la novena",
+      "assets": {
+        "image": "assets/common/churches/ec_quito_basilica.png",
+        "video": "assets/common/churches/ec_quito_basilica.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Basílica del Voto Nacional in Quito Ecuador, neo-Gothic towers at Andean dusk, Christmas novena reverence, storybook cinematic",
+      "video_prompt": "Slow gentle rise and slight arc up the neo-Gothic towers, facade locked to the reference. People carrying small candles walk up the steps around the nativity. Stained-glass windows and city lights twinkle. No spinning around the building, no text, clocks stay still."
+    },
+    {
+      "id": "ec_quito_catedral",
+      "country": "EC",
+      "city": "Quito",
+      "name": "Catedral Metropolitana de Quito",
+      "priority": "alternate_ecuador",
+      "assets": {
+        "image": "assets/common/churches/ec_quito_catedral.png",
+        "video": "assets/common/churches/ec_quito_catedral.mp4",
+        "status": "pending"
+      },
+      "image_prompt": "Metropolitan Cathedral of Quito on Plaza Grande, colonial white facade at dusk, Christmas calm",
+      "video_prompt": "Gentle push across Plaza Grande toward Quito cathedral at dusk"
+    },
+    {
+      "id": "ve_caracas_catedral",
+      "country": "VE",
+      "city": "Caracas",
+      "name": "Catedral Metropolitana de Caracas",
+      "priority": "principal_venezuela",
+      "note": "Ancla principal de Venezuela",
+      "assets": {
+        "image": "assets/common/churches/ve_caracas_catedral.png",
+        "video": "assets/common/churches/ve_caracas_catedral.mp4",
+        "status": "video_done"
+      },
+      "image_prompt": "Metropolitan Cathedral of Caracas Venezuela on Plaza Bolivar, warm dusk facade, Christmas novena reverence",
+      "video_prompt": "Slow arc across Plaza Bolivar toward the white cathedral, architecture locked to the reference. Townspeople walk the plaza. Street lamps, string lights and the nativity glow flicker softly. Palm trees sway slightly. No full 360, no text."
+    },
+    {
+      "id": "ve_coromoto",
+      "country": "VE",
+      "city": "Guanare",
+      "name": "Basílica de Nuestra Señora de Coromoto",
+      "priority": "optional_venezuela",
+      "assets": {
+        "image": "assets/common/churches/ve_coromoto.png",
+        "video": "assets/common/churches/ve_coromoto.mp4",
+        "status": "pending"
+      },
+      "image_prompt": "Basilica of Our Lady of Coromoto in Guanare Venezuela, modern Marian shrine architecture at soft evening light",
+      "video_prompt": "Gentle approach to Coromoto basilica under soft evening sky"
+    }
+  ],
+  "presence_in_consideracion": "subtle_background",
+  "presence_note": "La iglesia aparece detrás, sutil, con animación suave (nubes, luz, velas). Nunca es la protagonista de la escena.",
+  "novena_nine": [
+    "co_zipaquira",
+    "co_villa_leyva",
+    "co_medellin",
+    "co_santa_marta",
+    "co_cali_ermita",
+    "co_las_lajas",
+    "ec_quito_basilica",
+    "ve_caracas_catedral",
+    "co_monserrate"
+  ]
+}

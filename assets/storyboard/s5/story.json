@@ -1,0 +1,518 @@
+{
+  "section": "S5",
+  "block": 5,
+  "title": "Oración a la Virgen y a San José",
+  "hud": "VIRGEN Y SAN JOSÉ",
+  "total_s": 194.0,
+  "parts": [
+    {
+      "id": "5.1",
+      "name": "Apertura · Oración a la Virgen María",
+      "scope": "común",
+      "purpose": "Se presenta la oración a la Virgen María.",
+      "start_s": 0.0,
+      "end_s": 8.0,
+      "shots": [
+        "S5.01"
+      ],
+      "hud": "ORACIÓN A LA VIRGEN MARÍA"
+    },
+    {
+      "id": "5.2",
+      "name": "Oración a la Santísima Virgen María",
+      "scope": "común",
+      "purpose": "Tres páginas del libro y tres Avemarías.",
+      "start_s": 8.0,
+      "end_s": 104.0,
+      "shots": [
+        "S5.03",
+        "S5.06",
+        "S5.07",
+        "S5.08"
+      ],
+      "hud": "ORACIÓN A LA VIRGEN MARÍA"
+    },
+    {
+      "id": "5.3",
+      "name": "Oración a San José",
+      "scope": "común",
+      "purpose": "Oración a San José, Padre Nuestro, Avemaría y Gloria.",
+      "start_s": 104.0,
+      "end_s": 194.0,
+      "shots": [
+        "S5.09",
+        "S5.10",
+        "S5.12",
+        "S5.13",
+        "S5.14"
+      ],
+      "hud": "ORACIÓN A SAN JOSÉ"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S5.01",
+      "img": "S1-02",
+      "start_s": 0.0,
+      "end_s": 8.0,
+      "motion": "zoom_in",
+      "what": "El pesebre de la casa. El letrero cambia a «ORACIÓN A LA VIRGEN MARÍA».",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • ORACIÓN A LA VIRGEN MARÍA»"
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Oración a la Santísima Virgen María, Madre de Dios y Madre nuestra."
+        },
+        {
+          "at": 1.0,
+          "kind": "pantalla",
+          "text": "Oración a la Virgen María"
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S5.03",
+      "img": "S5-01",
+      "start_s": 8.0,
+      "end_s": 47.0,
+      "motion": "slow_drift",
+      "what": "Página 1 de 3 de la oración a la Virgen. (plano continuo, el texto cambia de página sin cambiar la ilustración)",
+      "sound": "Voz cálida y pausada; música suave.",
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "Oración a la Virgen María",
+          "text": "Soberana María, que por tus grandes virtudes y especialmente por tu humildad, mereciste que todo un Dios te escogiera por madre suya: te suplico que tú misma prepares y dispongas mi alma y la de todos los que en este tiempo hagan esta novena, para el nacimiento espiritual de tu adorado Hijo."
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Soberana María, que por tus grandes virtudes y especialmente por tu humildad, mereciste que todo un Dios te escogiera por madre suya: te suplico que tú misma prepares y dispongas mi alma y la de todos los que en este tiempo hagan esta novena, para el nacimiento espiritual de tu adorado Hijo."
+        },
+        {
+          "at": 2.0,
+          "kind": "familia",
+          "text": "La familia acompaña en voz baja"
+        },
+        {
+          "at": 13.0,
+          "kind": "familia",
+          "text": "Sigue la lectura"
+        },
+        {
+          "at": 22.0,
+          "kind": "libro",
+          "title": "",
+          "text": "¡Oh dulcísima Madre!, comunícame algo del profundo recogimiento y divina ternura con que lo aguardaste tú, para que nos hagas menos indignos de verle, amarle y adorarle por toda la eternidad. Amén."
+        },
+        {
+          "at": 22.0,
+          "kind": "narracion",
+          "text": "¡Oh dulcísima Madre!, comunícame algo del profundo recogimiento y divina ternura con que lo aguardaste tú, para que nos hagas menos indignos de verle, amarle y adorarle por toda la eternidad. Amén."
+        },
+        {
+          "at": 28.0,
+          "kind": "familia",
+          "text": "Sigue la lectura"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "merged": [
+        "S5.03",
+        "S5.04",
+        "S5.05"
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S5.06",
+      "img": "S5-04",
+      "start_s": 47.0,
+      "end_s": 66.0,
+      "motion": "zoom_in",
+      "what": "Avemaría 1 de 3. La voz abre y la familia responde.",
+      "sound": "Voz y coro; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0,
+          "kind": "pantalla",
+          "text": "Avemaría · 1/3"
+        },
+        {
+          "at": 1,
+          "kind": "narracion",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 12,
+          "kind": "libro",
+          "title": "",
+          "text": "Santa María, Madre de Dios, ruega por nosotros los pecadores, ahora y en la hora de nuestra muerte. Amén."
+        },
+        {
+          "at": 12,
+          "kind": "familia",
+          "text": "Responde la familia: «Santa María, Madre de Dios…»"
+        },
+        {
+          "at": 12,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S5.07",
+      "img": "S5-04",
+      "start_s": 66.0,
+      "end_s": 85.0,
+      "motion": "zoom_in",
+      "what": "Avemaría 2 de 3. La voz abre y la familia responde.",
+      "sound": "Voz y coro; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0,
+          "kind": "pantalla",
+          "text": "Avemaría · 2/3"
+        },
+        {
+          "at": 1,
+          "kind": "narracion",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 12,
+          "kind": "libro",
+          "title": "",
+          "text": "Santa María, Madre de Dios, ruega por nosotros los pecadores, ahora y en la hora de nuestra muerte. Amén."
+        },
+        {
+          "at": 12,
+          "kind": "familia",
+          "text": "Responde la familia: «Santa María, Madre de Dios…»"
+        },
+        {
+          "at": 12,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S5.08",
+      "img": "S5-04",
+      "start_s": 85.0,
+      "end_s": 104.0,
+      "motion": "zoom_in",
+      "what": "Avemaría 3 de 3. La voz abre y la familia responde.",
+      "sound": "Voz y coro; música casi inaudible.",
+      "captions": [
+        {
+          "at": 0,
+          "kind": "pantalla",
+          "text": "Avemaría · 3/3"
+        },
+        {
+          "at": 1,
+          "kind": "narracion",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 12,
+          "kind": "libro",
+          "title": "",
+          "text": "Santa María, Madre de Dios, ruega por nosotros los pecadores, ahora y en la hora de nuestra muerte. Amén."
+        },
+        {
+          "at": 12,
+          "kind": "familia",
+          "text": "Responde la familia: «Santa María, Madre de Dios…»"
+        },
+        {
+          "at": 12,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S5.09",
+      "img": "S5-03",
+      "start_s": 104.0,
+      "end_s": 108.0,
+      "motion": "slow_drift",
+      "what": "El letrero cambia a «ORACIÓN A SAN JOSÉ».",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • ORACIÓN A SAN JOSÉ»"
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Oración a San José"
+        }
+      ]
+    },
+    {
+      "id": "S5.10",
+      "img": "S5-02",
+      "start_s": 108.0,
+      "end_s": 142.0,
+      "motion": "slow_drift",
+      "what": "Página 1 de 2 de la oración a San José. (plano continuo, el texto cambia de página sin cambiar la ilustración)",
+      "sound": "Voz cálida y pausada; música suave.",
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "Oración a San José",
+          "text": "¡Oh santísimo José, esposo de María y padre adoptivo de Jesús! Infinitas gracias doy a Dios porque te escogió para tan altos ministerios y te adornó con todos los dones proporcionados a tan excelente grandeza."
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "¡Oh santísimo José, esposo de María y padre adoptivo de Jesús! Infinitas gracias doy a Dios porque te escogió para tan altos ministerios y te adornó con todos los dones proporcionados a tan excelente grandeza."
+        },
+        {
+          "at": 2.0,
+          "kind": "familia",
+          "text": "La familia acompaña en voz baja"
+        },
+        {
+          "at": 17.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Te ruego, por el amor que le tuviste al Divino Niño, me abraces en fervorosos deseos de verle y recibirle sacramentalmente, mientras en su divina esencia le veo y le gozo en el cielo. Amén."
+        },
+        {
+          "at": 17.0,
+          "kind": "narracion",
+          "text": "Te ruego, por el amor que le tuviste al Divino Niño, me abraces en fervorosos deseos de verle y recibirle sacramentalmente, mientras en su divina esencia le veo y le gozo en el cielo. Amén."
+        },
+        {
+          "at": 19.0,
+          "kind": "familia",
+          "text": "La familia acompaña en voz baja"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "merged": [
+        "S5.10",
+        "S5.11"
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S5.12",
+      "img": "S5-02",
+      "start_s": 142.0,
+      "end_s": 165.0,
+      "motion": "zoom_in",
+      "what": "Padre Nuestro: la voz abre y la familia responde.",
+      "sound": "Voz y coro.",
+      "captions": [
+        {
+          "at": 0,
+          "kind": "pantalla",
+          "text": "Padre Nuestro"
+        },
+        {
+          "at": 1,
+          "kind": "narracion",
+          "text": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo."
+        },
+        {
+          "at": 10.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+        },
+        {
+          "at": 10,
+          "kind": "familia",
+          "text": "Responde la familia: «Danos hoy nuestro pan de cada día…»"
+        },
+        {
+          "at": 10,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S5.13",
+      "img": "S5-04",
+      "start_s": 165.0,
+      "end_s": 184.0,
+      "motion": "zoom_in",
+      "what": "Avemaría: la voz abre y la familia responde.",
+      "sound": "Voz y coro.",
+      "captions": [
+        {
+          "at": 0,
+          "kind": "pantalla",
+          "text": "Avemaría"
+        },
+        {
+          "at": 1,
+          "kind": "narracion",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+        },
+        {
+          "at": 12,
+          "kind": "libro",
+          "title": "",
+          "text": "Santa María, Madre de Dios, ruega por nosotros los pecadores, ahora y en la hora de nuestra muerte. Amén."
+        },
+        {
+          "at": 12,
+          "kind": "familia",
+          "text": "Responde la familia: «Santa María, Madre de Dios…»"
+        },
+        {
+          "at": 12,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S5.14",
+      "img": "S5-02",
+      "start_s": 184.0,
+      "end_s": 194.0,
+      "motion": "zoom_in",
+      "what": "Gloria: la voz abre y la familia responde.",
+      "sound": "Voz y coro.",
+      "captions": [
+        {
+          "at": 0,
+          "kind": "pantalla",
+          "text": "Gloria"
+        },
+        {
+          "at": 1,
+          "kind": "narracion",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo."
+        },
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "",
+          "text": "Gloria al Padre, Gloria al Hijo, Gloria al Espíritu Santo.\nComo era en un principio, ahora y siempre, por los siglos de los siglos. Amén."
+        },
+        {
+          "at": 6,
+          "kind": "familia",
+          "text": "Ahora responde la familia: «Como era en un principio…»"
+        },
+        {
+          "at": 6,
+          "kind": "pantalla",
+          "text": "Ahora responde la familia"
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "alexander"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+# Secrets & local runtime config
+.env
+.env.*
+!.env.example
+
+# Python / OS / IDE caches
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Local upscaling binaries (Real-ESRGAN)
+tools/
+
+# Generated renders & HTML previews (rebuilt locally)
+output/*
+!output/.gitkeep
+
+# Local generation cache & runtime logs (contains local paths/IDs)
+assets/generation_log.json
+
+# Heavy binary media (kept locally; never committed to Git)
+assets/downloads/*
+!assets/downloads/.gitkeep
+assets/audio/*
+!assets/audio/.gitkeep
+
+assets/common/*
+!assets/common/.gitkeep
+!assets/common/gozos.srt
+!assets/common/churches.json
+!assets/common/misiones_del_dia.json
+!assets/common/comidas_tipicas.json
+!assets/common/book/
+assets/common/book/*
+!assets/common/book/layout.json
+!assets/common/churches/
+assets/common/churches/*
+!assets/common/churches/.gitkeep
+
+assets/dia_*/*
+!assets/dia_*/.gitkeep
+
+# Storyboards: track specs (prompts.json / story.json), ignore heavy images & videos
+assets/storyboard/*/*
+!assets/storyboard/*/prompts.json
+!assets/storyboard/*/story.json
+assets/storyboard_hd/
+assets/storyboard_text/
+assets/storyboard_text_hd/
+assets/storyboard_chatgpt/
+assets/storyboard_video/
+assets/covers/
+assets/covers_tone_hd/

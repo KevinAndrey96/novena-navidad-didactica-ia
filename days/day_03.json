@@ -1,0 +1,63 @@
+{
+  "day": 3,
+  "title": "El Niño Jesús: alma y cuerpo",
+  "theme": "Contemplamos el alma gloriosa y el pequeño cuerpo del Niño Jesús, hecho humilde por amor.",
+  "cierre_narration_es": "Hasta mañana, en el día cuatro de la novena.",
+  "assets": {
+    "image": "assets/dia_3/escena_04_consideracion.png",
+    "video": "assets/dia_3/escena_04_consideracion.mp4",
+    "narration": "assets/dia_3/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_3/narration_09_cierre.mp3",
+    "status": "ready",
+    "enunciado": "assets/dia_3/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_3/book_pages_hd/D3-S1-06.png",
+    "libro_dia_video": "assets/dia_3/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "Así había comenzado su vida encarnada el Niño. Consideremos el alma gloriosa y el santo cuerpo que había tomado, adorándolos profundamente. Admirando en el primer lugar el alma de ese Divino Niño, consideremos en ella la plenitud de su gracia santificadora; la de su ciencia beatífica, por la cual desde el primer momento de su vida vio la divina esencia más claramente que todos los ángeles y leyó lo pasado, lo porvenir, con todos sus arcanos conocimientos. No supo nunca por adquisición voluntaria nada que no supiese por infusión desde el primer momento de su ser; pero él adoptó todas las enfermedades de nuestra naturaleza a que dignamente podía someterse, aun cuando no fuesen necesarias para la grande obra que debía cumplir. Pidámosle que sus divinas facultades suplan la debilidad de las nuestras y les den nueva energía; que su memoria nos enseñe a recordar sus beneficios, su entendimiento a pensar en él, su voluntad a no hacer sino lo que él quiere y en servicio suyo. Del alma del Niño Jesús pasemos ahora a su cuerpo. Que era un mundo de maravillas, una obra maestra de la mano de Dios. No era, como el nuestro, una traba para el alma: era, por el contrario, un nuevo elemento de santidad. Quiso que fuese pequeño y débil como el de todos los niños, y sujeto a todas las incomodidades de la infancia, para asemejarse más a nosotros y participar de nuestras humillaciones. El Espíritu Santo formó ese cuerpecillo divino con tal delicadeza y tal capacidad de sentir, que pudiese sufrir hasta el exceso para cumplir la grande obra de nuestra redención. La belleza de ese cuerpo del Divino Niño fue superior a cuanto se ha imaginado jamás; la divina sangre que por sus venas empezó a circular desde el momento de la encarnación es la que lava todas las manchas del mundo culpable. Pidámosle que lave las nuestras en el sacramento de la penitencia, para que el día de su Navidad nos encuentre purificados, perdonados y dispuestos a recibirle con amor y provecho espiritual.",
+    "on_screen_text": [
+      "Día 3",
+      "El Niño Jesús: alma y cuerpo"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Catedral Metropolitana de Medellín iluminada al anochecer"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "El alma gloriosa y el pequeño cuerpo del Niño Jesús"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "La familia reflexiona sobre gestos sencillos de servicio y cariño"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of quiet cozy Bethlehem stable interior at night with golden celestial light streaming down onto a humble straw-lined crib, warm candles, no text",
+    "video_prompt": "Gentle slow drift inside the peaceful Bethlehem stable as golden starlight warms the humble manger, subtle candle flicker",
+    "church_anchor_id": "co_medellin",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_medellin",
+    "name": "Catedral Metropolitana de Medellín",
+    "city": "Medellín",
+    "country": "CO",
+    "image": "assets/common/churches/co_medellin.png",
+    "video": "assets/common/churches/co_medellin.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.3",
+  "family_question": "El Niño Jesús se hizo pequeño y humilde para parecerse a nosotros. ¿Qué gesto sencillo de servicio o cariño podemos tener hoy con alguien en casa?",
+  "enunciado": "Día 3: El Niño Jesús: alma y cuerpo",
+  "resumen_una_frase": "Contemplamos el alma gloriosa y el pequeño cuerpo del Niño Jesús, hecho humilde por amor.",
+  "enunciado_narration_es": "Día 3. El Niño Jesús: alma y cuerpo. Contemplamos el alma gloriosa y el pequeño cuerpo del Niño Jesús, hecho humilde por amor.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing a tender 2D Studio Ghibli watercolor illustration of the tiny Baby Jesus with a soft golden halo resting peacefully in a humble straw manger under a deep indigo starry sky. Warm candlelight, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; golden halo glow and candlelight flicker softly; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.3"
+}

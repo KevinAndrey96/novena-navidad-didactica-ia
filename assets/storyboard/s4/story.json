@@ -1,0 +1,1848 @@
+{
+  "section": "S4",
+  "block": 4,
+  "title": "Consideración del día",
+  "hud": "CONSIDERACIÓN",
+  "total_s": 162.33,
+  "parts": [
+    {
+      "id": "4.1",
+      "name": "Apertura",
+      "scope": "común",
+      "purpose": "Se presenta el día y se anuncia quién lee.",
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "shots": [
+        "S4.01"
+      ]
+    },
+    {
+      "id": "4.2",
+      "name": "Lectura de la consideración",
+      "scope": "común",
+      "purpose": "Lee una persona de la familia en 3 páginas del libro; cada cambio de página cambia la ilustración de la derecha acorde a lo que se lee.",
+      "start_s": 9.0,
+      "end_s": 137.33,
+      "shots": [
+        "S4.02",
+        "S4.04",
+        "S4.05"
+      ]
+    },
+    {
+      "id": "4.3",
+      "name": "Para reflexionar",
+      "scope": "común",
+      "purpose": "Una pregunta corta para pensar en familia, sin cortar el rezo.",
+      "start_s": 137.33,
+      "end_s": 155.33,
+      "shots": [
+        "S4.07"
+      ]
+    },
+    {
+      "id": "4.4",
+      "name": "Cierre",
+      "scope": "común",
+      "purpose": "Se guarda la consideración y se sigue rezando.",
+      "start_s": 155.33,
+      "end_s": 162.33,
+      "shots": [
+        "S4.09"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S4.01",
+      "img": "S4-01",
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "motion": "zoom_in_down",
+      "what": "Casita de Nazaret de noche, con una luz cálida en la ventana, cielo estrellado y colinas tranquilas.",
+      "sound": "Cuerdas suaves; grillos de la noche.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+        },
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Consideración del día dos. El sí de María."
+        },
+        {
+          "at": 1.0,
+          "kind": "pantalla",
+          "text": "Día {day}\n{day_title}\n{resumen}"
+        },
+        {
+          "at": 4,
+          "kind": "familia",
+          "text": "Quien va a leer toma el libreto"
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S4.02",
+      "img": "S4-02",
+      "start_s": 9.0,
+      "end_s": 49.51,
+      "motion": "slow_drift",
+      "what": "Página 1 de 3. Izquierda: texto; derecha: María reza sola de noche en Nazaret y Dios envía al mensajero.",
+      "sound": "Lee una persona de la familia; música muy suave.",
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "libro",
+          "title": "Día {day} · El sí de María",
+          "text": "El Verbo eterno se halla a punto de tomar su naturaleza creada en la santa casa de Nazaret, en donde moraban María y José. Cuando la sombra del secreto divino vino a deslizarse sobre ella, María estaba sola y engolfada en la oración."
+        },
+        {
+          "at": 1.0,
+          "kind": "lector",
+          "text": "El Verbo eterno se halla a punto de tomar su naturaleza creada en la santa casa de Nazaret, en donde moraban María y José. Cuando la sombra del secreto divino vino a deslizarse sobre ella, María estaba sola y engolfada en la oración."
+        },
+        {
+          "at": 2.0,
+          "kind": "familia",
+          "text": "Lee una persona de la familia; los demás escuchan"
+        },
+        {
+          "at": 17.67,
+          "kind": "libro",
+          "title": "",
+          "text": "Pasaba las silenciosas horas de la noche en la unión más estrecha con Dios; y mientras oraba, el Verbo tomó posesión de su morada creada. Sin embargo, no llegó inopinadamente: antes de presentarse envió a un mensajero, que fue Arcángel San Gabriel para pedir a María de parte de Dios su consentimiento para la encarnación."
+        },
+        {
+          "at": 17.67,
+          "kind": "lector",
+          "text": "Pasaba las silenciosas horas de la noche en la unión más estrecha con Dios; y mientras oraba, el Verbo tomó posesión de su morada creada. Sin embargo, no llegó inopinadamente: antes de presentarse envió a un mensajero, que fue Arcángel San Gabriel para pedir a María de parte de Dios su consentimiento para la encarnación."
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker_note": "Solo versión Con voz; rota por día (Día 1 Alexander, Día 2 Paula Vanessa, Día 3 Luz Mery, Día 4 Kevin Andrey)",
+      "speaker": "paula_vanessa"
+    },
+    {
+      "id": "S4.04",
+      "img": "S4-04",
+      "start_s": 49.51,
+      "end_s": 86.65,
+      "motion": "slow_drift",
+      "what": "Página 2 de 3. Izquierda: texto; derecha: el arcángel San Gabriel pide el consentimiento y María pronuncia su «sí».",
+      "sound": "Lee una persona de la familia; música muy suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "libro",
+          "title": "",
+          "text": "El creador no quiso efectuar ese gran misterio sin la aquiescencia de su criatura. Aquel momento fue muy solemne: era potestativo en María rehusar… Con qué adorables delicias, con qué inefable complacencia aguardaría la Santísima Trinidad a que María abriese los labios y pronunciase el «sí»"
+        },
+        {
+          "at": 0.5,
+          "kind": "lector",
+          "text": "El creador no quiso efectuar ese gran misterio sin la aquiescencia de su criatura. Aquel momento fue muy solemne: era potestativo en María rehusar… Con qué adorables delicias, con qué inefable complacencia aguardaría la Santísima Trinidad a que María abriese los labios y pronunciase el «sí»"
+        },
+        {
+          "at": 1.5,
+          "kind": "familia",
+          "text": "Sigue leyendo la misma persona; los demás escuchan"
+        },
+        {
+          "at": 22.22,
+          "kind": "libro",
+          "title": "",
+          "text": "que debió ser suave melodía para sus oídos, y con el cual se conformaba su profunda humildad a la omnipotente voluntad divina. La Virgen Inmaculada ha dado su asentimiento. El arcángel ha desaparecido."
+        },
+        {
+          "at": 22.22,
+          "kind": "lector",
+          "text": "que debió ser suave melodía para sus oídos, y con el cual se conformaba su profunda humildad a la omnipotente voluntad divina. La Virgen Inmaculada ha dado su asentimiento. El arcángel ha desaparecido."
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker_note": "Solo versión Con voz; rota por día (Día 1 Alexander, Día 2 Paula Vanessa, Día 3 Luz Mery, Día 4 Kevin Andrey)",
+      "speaker": "paula_vanessa"
+    },
+    {
+      "id": "S4.05",
+      "img": "S4-03",
+      "start_s": 86.65,
+      "end_s": 137.33,
+      "motion": "slow_drift",
+      "what": "Página 3 de 3. Izquierda: texto; derecha: María en profundo silencio mientras el cielo angélico exulta de júbilo y el Verbo se hace carne.",
+      "sound": "Lee una persona de la familia; música muy suave.",
+      "captions": [
+        {
+          "at": 0.5,
+          "kind": "libro",
+          "title": "",
+          "text": "Dios se ha revestido de una naturaleza creada; la voluntad eterna está cumplida y la creación completa. En las regiones del mundo angélico estalla el júbilo inmenso, pero la Virgen María ni le oía ni le hubiese prestado atención a él. Tenía inclinada la cabeza y su alma estaba sumida en el silencio"
+        },
+        {
+          "at": 0.5,
+          "kind": "lector",
+          "text": "Dios se ha revestido de una naturaleza creada; la voluntad eterna está cumplida y la creación completa. En las regiones del mundo angélico estalla el júbilo inmenso, pero la Virgen María ni le oía ni le hubiese prestado atención a él. Tenía inclinada la cabeza y su alma estaba sumida en el silencio"
+        },
+        {
+          "at": 1.5,
+          "kind": "familia",
+          "text": "Sigue leyendo la misma persona; los demás escuchan"
+        },
+        {
+          "at": 21.51,
+          "kind": "libro",
+          "title": "",
+          "text": "que se asemejaba al de Dios. El Verbo se había hecho carne, y aunque todavía invisible para el mundo, habitaba ya entre los hombres que su inmenso amor había venido a rescatar. No era ya sólo el Verbo eterno; era el Niño Jesús revestido de la apariencia humana,"
+        },
+        {
+          "at": 21.51,
+          "kind": "lector",
+          "text": "que se asemejaba al de Dios. El Verbo se había hecho carne, y aunque todavía invisible para el mundo, habitaba ya entre los hombres que su inmenso amor había venido a rescatar. No era ya sólo el Verbo eterno; era el Niño Jesús revestido de la apariencia humana,"
+        },
+        {
+          "at": 40.74,
+          "kind": "libro",
+          "title": "",
+          "text": "y justificando ya el elogio que de él han hecho todas las generaciones en llamarle el más hermoso de los hijos de los hombres."
+        },
+        {
+          "at": 40.74,
+          "kind": "lector",
+          "text": "y justificando ya el elogio que de él han hecho todas las generaciones en llamarle el más hermoso de los hijos de los hombres."
+        }
+      ],
+      "book": true,
+      "left_page_box": [
+        0.09,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "speaker": "paula_vanessa"
+    },
+    {
+      "id": "S4.07",
+      "img": "S4-06",
+      "start_s": 137.33,
+      "end_s": 155.33,
+      "motion": "slow_drift",
+      "what": "Libro: la familia conversa alrededor de la mesa y la niña levanta la mano; pregunta para reflexionar en la página izquierda.",
+      "sound": "Música suave; sin narración mientras piensan y conversan unos 5 segundos.",
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Ahora, una pregunta para reflexionar en familia."
+        },
+        {
+          "at": 3,
+          "kind": "libro",
+          "title": "Para reflexionar",
+          "text": "María dijo «sí» a Dios con confianza. ¿A qué cosa buena podemos decir «sí» esta semana?"
+        },
+        {
+          "at": 4.9,
+          "kind": "narracion",
+          "text": "María dijo «sí» a Dios con confianza. ¿A qué cosa buena podemos decir «sí» esta semana?"
+        },
+        {
+          "at": 12.5,
+          "kind": "familia",
+          "text": "Conversen unos 5 segundos"
+        },
+        {
+          "at": 12.5,
+          "kind": "pantalla",
+          "text": "5 s"
+        }
+      ],
+      "speaker": "luz_mery"
+    },
+    {
+      "id": "S4.09",
+      "img": "S1-05",
+      "start_s": 155.33,
+      "end_s": 162.33,
+      "motion": "zoom_in",
+      "what": "La mesa de la familia, con el libro y la vela.",
+      "sound": "Música suave que sube un poco.",
+      "captions": [
+        {
+          "at": 1.0,
+          "kind": "narracion",
+          "text": "Guardemos esta consideración en el corazón y sigamos orando."
+        }
+      ],
+      "speaker": "luz_mery"
+    }
+  ],
+  "day_variants": {
+    "1": {
+      "note": "Día 1: El Verbo eterno decide hacerse hombre (Catedral de Sal de Zipaquirá + consideración tradicional del Día 1).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "Cielo estrellado sobre las colinas de Belén al anochecer, con luz dorada descendiendo desde lo alto.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día uno. El Verbo eterno decide hacerse hombre."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 1). Izquierda: texto; derecha: el Verbo eterno en la gloria del Padre antes de bajar a la Tierra.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · El Verbo eterno decide hacerse hombre",
+              "text": "En el principio de los tiempos el Verbo reposaba en el seno de su Padre en lo más alto de los cielos; allí era la causa, a la par que el modelo de toda la creación."
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "En el principio de los tiempos el Verbo reposaba en el seno de su Padre en lo más alto de los cielos; allí era la causa, a la par que el modelo de toda la creación."
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 12.87,
+              "kind": "libro",
+              "title": "",
+              "text": "En esas profundidades de una incalculable eternidad permanecía el Niño de Belén antes de que se dignara bajar a la Tierra y tomara visiblemente posesión de la gruta de Belén."
+            },
+            {
+              "at": 12.87,
+              "kind": "lector",
+              "text": "En esas profundidades de una incalculable eternidad permanecía el Niño de Belén antes de que se dignara bajar a la Tierra y tomara visiblemente posesión de la gruta de Belén."
+            },
+            {
+              "at": 24.74,
+              "kind": "libro",
+              "title": "",
+              "text": "Allí es donde debemos buscar sus principios que jamás han comenzado; de allí debemos datar la genealogía de lo eterno, que no tiene antepasados y contemplar la vida de complacencia infinita que allí llevaba."
+            },
+            {
+              "at": 24.74,
+              "kind": "lector",
+              "text": "Allí es donde debemos buscar sus principios que jamás han comenzado; de allí debemos datar la genealogía de lo eterno, que no tiene antepasados y contemplar la vida de complacencia infinita que allí llevaba."
+            }
+          ],
+          "duration_s": 39.24
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 1). Izquierda: texto; derecha: la misericordia divina busca la salvación de la humanidad.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "La vida del Verbo eterno en el seno de su Padre era una vida maravillosa y sin embargo, ¡misterio sublime!, busca otra morada, una mansión creada."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "La vida del Verbo eterno en el seno de su Padre era una vida maravillosa y sin embargo, ¡misterio sublime!, busca otra morada, una mansión creada."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 12.13,
+              "kind": "libro",
+              "title": "",
+              "text": "No era porque en su mansión eterna faltase algo a su infinita felicidad, sino porque su misericordia infinita anhelaba la redención y la salvación del género humano, que sin él no podría verificarse."
+            },
+            {
+              "at": 12.13,
+              "kind": "lector",
+              "text": "No era porque en su mansión eterna faltase algo a su infinita felicidad, sino porque su misericordia infinita anhelaba la redención y la salvación del género humano, que sin él no podría verificarse."
+            },
+            {
+              "at": 25.86,
+              "kind": "libro",
+              "title": "",
+              "text": "El pecado de Adán había ofendido a Dios y esa ofensa infinita no podía ser condonada sino por los méritos del mismo Dios."
+            },
+            {
+              "at": 25.86,
+              "kind": "lector",
+              "text": "El pecado de Adán había ofendido a Dios y esa ofensa infinita no podía ser condonada sino por los méritos del mismo Dios."
+            }
+          ],
+          "duration_s": 35.08
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 1). Izquierda: texto; derecha: la luz divina desciende hacia el humilde pesebre de Belén para redimir al mundo.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "La raza de Adán había desobedecido y merecido un castigo eterno; era pues necesario para salvarla y satisfacer su culpa, que Dios, sin dejar el cielo, tomase la forma del hombre sobre la Tierra y con la obediencia a los designios de su Padre expiase aquella desobediencia, ingratitud y rebeldía."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "La raza de Adán había desobedecido y merecido un castigo eterno; era pues necesario para salvarla y satisfacer su culpa, que Dios, sin dejar el cielo, tomase la forma del hombre sobre la Tierra y con la obediencia a los designios de su Padre expiase aquella desobediencia, ingratitud y rebeldía."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 21.59,
+              "kind": "libro",
+              "title": "",
+              "text": "Era necesario, en las miras de su amor, que tomase la forma, las debilidades e ignorancias sistemáticas del hombre; que creciese para darle crecimiento espiritual; que sufriese, para enseñarle a morir a sus pasiones y a su orgullo."
+            },
+            {
+              "at": 21.59,
+              "kind": "lector",
+              "text": "Era necesario, en las miras de su amor, que tomase la forma, las debilidades e ignorancias sistemáticas del hombre; que creciese para darle crecimiento espiritual; que sufriese, para enseñarle a morir a sus pasiones y a su orgullo."
+            },
+            {
+              "at": 37.87,
+              "kind": "libro",
+              "title": "",
+              "text": "Y por eso el Verbo eterno, ardiendo en deseos de salvar al hombre, resolvió hacerse hombre también y así redimir al culpable."
+            },
+            {
+              "at": 37.87,
+              "kind": "lector",
+              "text": "Y por eso el Verbo eterno, ardiendo en deseos de salvar al hombre, resolvió hacerse hombre también y así redimir al culpable."
+            }
+          ],
+          "duration_s": 48.54
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 1 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "Dios decidió acercarse a nosotros por amor. ¿Cómo podemos acercarnos con cariño a alguien de nuestra familia o comunidad hoy?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "Dios decidió acercarse a nosotros por amor. ¿Cómo podemos acercarnos con cariño a alguien de nuestra familia o comunidad hoy?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "3": {
+      "note": "Día 3: El Niño Jesús: alma y cuerpo (Catedral Metropolitana de Medellín + consideración tradicional del Día 3).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "Interior tranquilo del humilde pesebre de Belén al anochecer, con luz dorada descendiendo desde el cielo estrellado sobre la cuna de paja.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día tres. El Niño Jesús: alma y cuerpo."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 3). Izquierda: texto; derecha: el alma gloriosa del Divino Niño rodeada de gracia y luz celestial.",
+          "speaker": "luz_mery",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · El Niño Jesús: alma y cuerpo",
+              "text": "Así había comenzado su vida encarnada el Niño. Consideremos el alma gloriosa y el santo cuerpo que había tomado, adorándolos profundamente. Admirando en el primer lugar el alma de ese Divino Niño,"
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "Así había comenzado su vida encarnada el Niño. Consideremos el alma gloriosa y el santo cuerpo que había tomado, adorándolos profundamente. Admirando en el primer lugar el alma de ese Divino Niño,"
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 16.89,
+              "kind": "libro",
+              "title": "",
+              "text": "consideremos en ella la plenitud de su gracia santificadora; la de su ciencia beatífica, por la cual desde el primer momento de su vida vio la divina esencia más claramente que todos los ángeles y leyó lo pasado, lo porvenir, con todos sus arcanos conocimientos."
+            },
+            {
+              "at": 16.89,
+              "kind": "lector",
+              "text": "consideremos en ella la plenitud de su gracia santificadora; la de su ciencia beatífica, por la cual desde el primer momento de su vida vio la divina esencia más claramente que todos los ángeles y leyó lo pasado, lo porvenir, con todos sus arcanos conocimientos."
+            },
+            {
+              "at": 36.78,
+              "kind": "libro",
+              "title": "",
+              "text": "No supo nunca por adquisición voluntaria nada que no supiese por infusión desde el primer momento de su ser; pero él adoptó todas las enfermedades de nuestra naturaleza a que dignamente podía someterse, aun cuando no fuesen necesarias para la grande obra que debía cumplir."
+            },
+            {
+              "at": 36.78,
+              "kind": "lector",
+              "text": "No supo nunca por adquisición voluntaria nada que no supiese por infusión desde el primer momento de su ser; pero él adoptó todas las enfermedades de nuestra naturaleza a que dignamente podía someterse, aun cuando no fuesen necesarias para la grande obra que debía cumplir."
+            }
+          ],
+          "duration_s": 56.4
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 3). Izquierda: texto; derecha: el pequeño cuerpo del Niño Jesús envuelto en pañales humildes en el pesebre.",
+          "speaker": "luz_mery",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Pidámosle que sus divinas facultades suplan la debilidad de las nuestras y les den nueva energía; que su memoria nos enseñe a recordar sus beneficios, su entendimiento a pensar en él, su voluntad a no hacer sino lo que él quiere y en servicio suyo."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Pidámosle que sus divinas facultades suplan la debilidad de las nuestras y les den nueva energía; que su memoria nos enseñe a recordar sus beneficios, su entendimiento a pensar en él, su voluntad a no hacer sino lo que él quiere y en servicio suyo."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 18.61,
+              "kind": "libro",
+              "title": "",
+              "text": "Del alma del Niño Jesús pasemos ahora a su cuerpo. Que era un mundo de maravillas, una obra maestra de la mano de Dios. No era, como el nuestro, una traba para el alma: era, por el contrario, un nuevo elemento de santidad."
+            },
+            {
+              "at": 18.61,
+              "kind": "lector",
+              "text": "Del alma del Niño Jesús pasemos ahora a su cuerpo. Que era un mundo de maravillas, una obra maestra de la mano de Dios. No era, como el nuestro, una traba para el alma: era, por el contrario, un nuevo elemento de santidad."
+            },
+            {
+              "at": 36.02,
+              "kind": "libro",
+              "title": "",
+              "text": "Quiso que fuese pequeño y débil como el de todos los niños, y sujeto a todas las incomodidades de la infancia, para asemejarse más a nosotros y participar de nuestras humillaciones."
+            },
+            {
+              "at": 36.02,
+              "kind": "lector",
+              "text": "Quiso que fuese pequeño y débil como el de todos los niños, y sujeto a todas las incomodidades de la infancia, para asemejarse más a nosotros y participar de nuestras humillaciones."
+            }
+          ],
+          "duration_s": 48.46
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 3). Izquierda: texto; derecha: luz de estrella sobre una familia en oración ante la vela y el pesebre.",
+          "speaker": "luz_mery",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "El Espíritu Santo formó ese cuerpecillo divino con tal delicadeza y tal capacidad de sentir, que pudiese sufrir hasta el exceso para cumplir la grande obra de nuestra redención."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "El Espíritu Santo formó ese cuerpecillo divino con tal delicadeza y tal capacidad de sentir, que pudiese sufrir hasta el exceso para cumplir la grande obra de nuestra redención."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 13.41,
+              "kind": "libro",
+              "title": "",
+              "text": "La belleza de ese cuerpo del Divino Niño fue superior a cuanto se ha imaginado jamás; la divina sangre que por sus venas empezó a circular desde el momento de la encarnación es la que lava todas las manchas del mundo culpable."
+            },
+            {
+              "at": 13.41,
+              "kind": "lector",
+              "text": "La belleza de ese cuerpo del Divino Niño fue superior a cuanto se ha imaginado jamás; la divina sangre que por sus venas empezó a circular desde el momento de la encarnación es la que lava todas las manchas del mundo culpable."
+            },
+            {
+              "at": 29.38,
+              "kind": "libro",
+              "title": "",
+              "text": "Pidámosle que lave las nuestras en el sacramento de la penitencia, para que el día de su Navidad nos encuentre purificados, perdonados y dispuestos a recibirle con amor y provecho espiritual."
+            },
+            {
+              "at": 29.38,
+              "kind": "lector",
+              "text": "Pidámosle que lave las nuestras en el sacramento de la penitencia, para que el día de su Navidad nos encuentre purificados, perdonados y dispuestos a recibirle con amor y provecho espiritual."
+            }
+          ],
+          "duration_s": 44.13
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 3 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "El Niño Jesús se hizo pequeño y humilde para parecerse a nosotros. ¿Qué gesto sencillo de servicio o cariño podemos tener hoy con alguien en casa?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "El Niño Jesús se hizo pequeño y humilde para parecerse a nosotros. ¿Qué gesto sencillo de servicio o cariño podemos tener hoy con alguien en casa?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "4": {
+      "note": "Día 4: El Niño Jesús ora en el seno de María (consideración tradicional del Día 4).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "Interior sereno de la casita de Nazaret de noche: María sentada en silencio, en oración, con una vela tenue y luz dorada suave sobre su vientre.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día cuatro. El Niño Jesús ora en el seno de María."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 4). Izquierda: texto; derecha: el Niño Jesús en el seno de María, rodeado de un resplandor dorado suave, en silencio y adoración.",
+          "speaker": "kevin_andrey",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · El Niño Jesús ora en el seno de María",
+              "text": "Desde el seno de su madre comenzó el Niño Jesús a poner en práctica su entera sumisión a Dios, que continuó sin la menor interrupción durante toda su vida."
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "Desde el seno de su madre comenzó el Niño Jesús a poner en práctica su entera sumisión a Dios, que continuó sin la menor interrupción durante toda su vida."
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 10.65,
+              "kind": "libro",
+              "title": "",
+              "text": "Adoraba a su eterno padre, le amaba, se sometía a su voluntad; aceptaba con resignación el estado en que se hallaba conociendo toda su debilidad, toda su humillación, todas sus incomodidades."
+            },
+            {
+              "at": 10.65,
+              "kind": "lector",
+              "text": "Adoraba a su eterno padre, le amaba, se sometía a su voluntad; aceptaba con resignación el estado en que se hallaba conociendo toda su debilidad, toda su humillación, todas sus incomodidades."
+            },
+            {
+              "at": 24.37,
+              "kind": "libro",
+              "title": "",
+              "text": "¿Quién de nosotros quisiera retroceder a un estado semejante con el pleno goce de la razón y de la reflexión? ¿Quién pudiera sostener a sabiendas un martirio tan prolongado, tan penoso de todas maneras?"
+            },
+            {
+              "at": 24.37,
+              "kind": "lector",
+              "text": "¿Quién de nosotros quisiera retroceder a un estado semejante con el pleno goce de la razón y de la reflexión? ¿Quién pudiera sostener a sabiendas un martirio tan prolongado, tan penoso de todas maneras?"
+            }
+          ],
+          "duration_s": 36.89
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 4). Izquierda: texto; derecha: María en profundo recogimiento, con las manos sobre su vientre, junto a una vela y un pesebre pequeño.",
+          "speaker": "kevin_andrey",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Por ahí entró el Divino Niño en su dolorosa y humilde carrera; así empezó a anonadarse delante de su padre, a enseñarnos lo que Dios merece por parte de su criatura,"
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Por ahí entró el Divino Niño en su dolorosa y humilde carrera; así empezó a anonadarse delante de su padre, a enseñarnos lo que Dios merece por parte de su criatura,"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 10.7,
+              "kind": "libro",
+              "title": "",
+              "text": "a expiar nuestro orgullo, origen de todos nuestros pecados y hacernos sentir toda la criminalidad y desórdenes del orgullo. Deseamos hacer una verdadera oración;"
+            },
+            {
+              "at": 10.7,
+              "kind": "lector",
+              "text": "a expiar nuestro orgullo, origen de todos nuestros pecados y hacernos sentir toda la criminalidad y desórdenes del orgullo. Deseamos hacer una verdadera oración;"
+            },
+            {
+              "at": 21.56,
+              "kind": "libro",
+              "title": "",
+              "text": "empecemos por formarnos de ella una exacta idea contemplando al Niño en el seno de su madre. El Divino Niño ora y ora del modo más excelente. No habla, no medita ni se deshace en tiernos afectos."
+            },
+            {
+              "at": 21.56,
+              "kind": "lector",
+              "text": "empecemos por formarnos de ella una exacta idea contemplando al Niño en el seno de su madre. El Divino Niño ora y ora del modo más excelente. No habla, no medita ni se deshace en tiernos afectos."
+            }
+          ],
+          "duration_s": 35.36
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 4). Izquierda: texto; derecha: una familia con los ojos cerrados en silencio frente al pesebre y la vela, uniéndose a la oración del Niño.",
+          "speaker": "kevin_andrey",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Su mismo estado, aceptado con la intención de honrar a Dios, es su oración y ese estado expresa altamente todo lo que Dios merece y de qué modo quiere ser adorado de nosotros."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Su mismo estado, aceptado con la intención de honrar a Dios, es su oración y ese estado expresa altamente todo lo que Dios merece y de qué modo quiere ser adorado de nosotros."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 12.13,
+              "kind": "libro",
+              "title": "",
+              "text": "Unámonos a las oraciones del Niño Dios en el seno de María; unámonos al profundo abatimiento y sea este el primer efecto de nuestro sacrificio a Dios. Démonos a Dios no para ser algo como lo pretende continuamente nuestra vanidad, sino para ser nada,"
+            },
+            {
+              "at": 12.13,
+              "kind": "lector",
+              "text": "Unámonos a las oraciones del Niño Dios en el seno de María; unámonos al profundo abatimiento y sea este el primer efecto de nuestro sacrificio a Dios. Démonos a Dios no para ser algo como lo pretende continuamente nuestra vanidad, sino para ser nada,"
+            },
+            {
+              "at": 28.89,
+              "kind": "libro",
+              "title": "",
+              "text": "para quedar enteramente consumidos y anonadados, para renunciar a la estimación de nosotros mismos, a todo cuidado de nuestra grandeza aunque sea espiritual, a todo movimiento de vanagloria. Desaparezcamos a nuestros propios ojos y que Dios solo sea todo para nosotros."
+            },
+            {
+              "at": 28.89,
+              "kind": "lector",
+              "text": "para quedar enteramente consumidos y anonadados, para renunciar a la estimación de nosotros mismos, a todo cuidado de nuestra grandeza aunque sea espiritual, a todo movimiento de vanagloria. Desaparezcamos a nuestros propios ojos y que Dios solo sea todo para nosotros."
+            }
+          ],
+          "duration_s": 48.1
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 4 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "El Niño Jesús rezó en silencio desde el seno de María. ¿Cómo podemos hacer hoy un momento de silencio en familia para estar con Dios?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "El Niño Jesús rezó en silencio desde el seno de María. ¿Cómo podemos hacer hoy un momento de silencio en familia para estar con Dios?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "5": {
+      "note": "Día 5: La espera de María (consideración tradicional del Día 5).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "La Ermita de Cali iluminada al anochecer, junto al río, con un cielo índigo de diciembre.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día cinco. La espera de María."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 5). Izquierda: texto; derecha: María en Nazaret, en silencio, esperando ver el rostro del Niño.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · La espera de María",
+              "text": "Ya hemos visto la vida que llevaba el Niño Jesús en el seno de su purísima Madre; veamos hoy toda la vida que llevaba también María durante el mismo espacio de tiempo. Necesidad hay de que nos detengamos en ella si queremos comprender,"
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "Ya hemos visto la vida que llevaba el Niño Jesús en el seno de su purísima Madre; veamos hoy toda la vida que llevaba también María durante el mismo espacio de tiempo. Necesidad hay de que nos detengamos en ella si queremos comprender,"
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 16.24,
+              "kind": "libro",
+              "title": "",
+              "text": "en cuanto es posible a nuestra limitada capacidad, los sublimes misterios de la encarnación y el modo como hemos de corresponder a ellos. María no cesaba de aspirar por el momento en que gozaría de esa visión beatífica terrestre;"
+            },
+            {
+              "at": 16.24,
+              "kind": "lector",
+              "text": "en cuanto es posible a nuestra limitada capacidad, los sublimes misterios de la encarnación y el modo como hemos de corresponder a ellos. María no cesaba de aspirar por el momento en que gozaría de esa visión beatífica terrestre;"
+            },
+            {
+              "at": 31.87,
+              "kind": "libro",
+              "title": "",
+              "text": "la faz de Dios encarnado. Estaba a punto de ver aquella faz humana que debía iluminar el cielo durante toda la eternidad. Iba a leer el amor filial en aquellos mismos ojos cuyos rayos deberían esparcir para siempre la felicidad en millones de elegidos."
+            },
+            {
+              "at": 31.87,
+              "kind": "lector",
+              "text": "la faz de Dios encarnado. Estaba a punto de ver aquella faz humana que debía iluminar el cielo durante toda la eternidad. Iba a leer el amor filial en aquellos mismos ojos cuyos rayos deberían esparcir para siempre la felicidad en millones de elegidos."
+            }
+          ],
+          "duration_s": 49.43
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 5). Izquierda: texto; derecha: María imagina el rostro de Jesús niño, joven y adulto, con una luz suave.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Iba a ver aquel rostro todos los días, a todas horas, cada instante, durante muchos años. Iba a verle en la ignorancia aparente de la infancia, en los encantos particulares de la juventud y en la serenidad reflexiva de la edad madura… Haría todo lo que quisiese de aquella faz divina;"
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Iba a ver aquel rostro todos los días, a todas horas, cada instante, durante muchos años. Iba a verle en la ignorancia aparente de la infancia, en los encantos particulares de la juventud y en la serenidad reflexiva de la edad madura… Haría todo lo que quisiese de aquella faz divina;"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 20.86,
+              "kind": "libro",
+              "title": "",
+              "text": "podría estrecharla contra la suya con toda la libertad del amor materno; cubrir de besos los labios que deberían pronunciar la sentencia a todos los hombres; contemplarla a su gusto durante su sueño o despierta, hasta que la hubiese aprendido de memoria… ¡cuán ardientemente deseaba ese día!"
+            },
+            {
+              "at": 20.86,
+              "kind": "lector",
+              "text": "podría estrecharla contra la suya con toda la libertad del amor materno; cubrir de besos los labios que deberían pronunciar la sentencia a todos los hombres; contemplarla a su gusto durante su sueño o despierta, hasta que la hubiese aprendido de memoria… ¡cuán ardientemente deseaba ese día!"
+            },
+            {
+              "at": 40.98,
+              "kind": "libro",
+              "title": "",
+              "text": "Tal era la expectativa de María… era inaudita en sí misma, mas no por eso dejaba de ser el tipo magnífico de toda la vida cristiana. No nos contentemos con admirar a Jesús residiendo en María, sino por esencia, potencia y presencia."
+            },
+            {
+              "at": 40.98,
+              "kind": "lector",
+              "text": "Tal era la expectativa de María… era inaudita en sí misma, mas no por eso dejaba de ser el tipo magnífico de toda la vida cristiana. No nos contentemos con admirar a Jesús residiendo en María, sino por esencia, potencia y presencia."
+            }
+          ],
+          "duration_s": 58.05
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 5). Izquierda: texto; derecha: una familia reunida en casa, con las manos unidas, como un Belén pequeño.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Sí, Jesús nace continuamente en nosotros y de nosotros, por las buenas obras que nos hace capaces de cumplir y por nuestra cooperación a la gracia;"
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Sí, Jesús nace continuamente en nosotros y de nosotros, por las buenas obras que nos hace capaces de cumplir y por nuestra cooperación a la gracia;"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 11.43,
+              "kind": "libro",
+              "title": "",
+              "text": "de manera que el alma del que se halla en gracia es un seno perpetuo de María, un Belén interior sin fin. Después de la comunión Jesús habita en nosotros, durante algunos instantes, real y sustancialmente como Dios y como hombre,"
+            },
+            {
+              "at": 11.43,
+              "kind": "lector",
+              "text": "de manera que el alma del que se halla en gracia es un seno perpetuo de María, un Belén interior sin fin. Después de la comunión Jesús habita en nosotros, durante algunos instantes, real y sustancialmente como Dios y como hombre,"
+            },
+            {
+              "at": 27.87,
+              "kind": "libro",
+              "title": "",
+              "text": "porque el mismo Niño que estaba en María está también en el Santísimo Sacramento. ¿Qué es todo esto sino una participación de la vida de María durante esos maravillosos meses, y una expectativa llena de delicias como la suya?"
+            },
+            {
+              "at": 27.87,
+              "kind": "lector",
+              "text": "porque el mismo Niño que estaba en María está también en el Santísimo Sacramento. ¿Qué es todo esto sino una participación de la vida de María durante esos maravillosos meses, y una expectativa llena de delicias como la suya?"
+            }
+          ],
+          "duration_s": 44.6
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 5 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "María esperaba con alegría el momento de ver a Jesús. ¿Qué podemos esperar y preparar hoy, en familia, para recibirlo?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "María esperaba con alegría el momento de ver a Jesús. ¿Qué podemos esperar y preparar hoy, en familia, para recibirlo?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "6": {
+      "note": "Día 6: El censo: por qué Belén (consideración tradicional del Día 6).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "El Santuario de Las Lajas al atardecer, sobre el cañón, con luz cálida en la piedra.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día seis. El censo: por qué Belén."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 6). Izquierda: texto; derecha: Nazaret de día y, al fondo, el camino que lleva hacia Belén.",
+          "speaker": "paula_vanessa",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · El censo: por qué Belén",
+              "text": "Jesús había sido concebido en Nazaret, domicilio de San José y de María, y allí era de creerse que había de nacer, según todas las probabilidades."
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "Jesús había sido concebido en Nazaret, domicilio de San José y de María, y allí era de creerse que había de nacer, según todas las probabilidades."
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 12.16,
+              "kind": "libro",
+              "title": "",
+              "text": "Mas Dios lo tenía dispuesto de otra manera y los profetas habían anunciado que el Mesías nacería en Belén de Judá, ciudad de David. Para que se cumpliese esa predicción, Dios se sirvió de un medio que no parecía tener ninguna relación con este objeto,"
+            },
+            {
+              "at": 12.16,
+              "kind": "lector",
+              "text": "Mas Dios lo tenía dispuesto de otra manera y los profetas habían anunciado que el Mesías nacería en Belén de Judá, ciudad de David. Para que se cumpliese esa predicción, Dios se sirvió de un medio que no parecía tener ninguna relación con este objeto,"
+            },
+            {
+              "at": 28.84,
+              "kind": "libro",
+              "title": "",
+              "text": "a saber: la orden dada por el emperador de que todos los súbditos del imperio romano se empadronasen en el lugar de donde eran originarios."
+            },
+            {
+              "at": 28.84,
+              "kind": "lector",
+              "text": "a saber: la orden dada por el emperador de que todos los súbditos del imperio romano se empadronasen en el lugar de donde eran originarios."
+            }
+          ],
+          "duration_s": 38.88
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 6). Izquierda: texto; derecha: un edicto romano y María y José preparando el viaje, con un burro junto a la puerta.",
+          "speaker": "paula_vanessa",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "María y José como descendientes que eran de David, no estaban dispensados de ir a Belén, y ni la situación de la Virgen Santísima ni la necesidad en que estaba José del trabajo diario que les aseguraba la subsistencia,"
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "María y José como descendientes que eran de David, no estaban dispensados de ir a Belén, y ni la situación de la Virgen Santísima ni la necesidad en que estaba José del trabajo diario que les aseguraba la subsistencia,"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 14.61,
+              "kind": "libro",
+              "title": "",
+              "text": "pudo eximirles de este largo y penoso viaje, la estación más rigurosa e incómoda del año."
+            },
+            {
+              "at": 14.61,
+              "kind": "lector",
+              "text": "pudo eximirles de este largo y penoso viaje, la estación más rigurosa e incómoda del año."
+            },
+            {
+              "at": 21.7,
+              "kind": "libro",
+              "title": "",
+              "text": "No ignoraba Jesús en qué lugar debería nacer e inspiraba a sus padres que se entreguen a la Providencia, y que de esta manera concurran inconscientemente a la ejecución de sus designios."
+            },
+            {
+              "at": 21.7,
+              "kind": "lector",
+              "text": "No ignoraba Jesús en qué lugar debería nacer e inspiraba a sus padres que se entreguen a la Providencia, y que de esta manera concurran inconscientemente a la ejecución de sus designios."
+            }
+          ],
+          "duration_s": 34.22
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 6). Izquierda: texto; derecha: María y José caminan confiados, dejando que Dios marque el camino.",
+          "speaker": "paula_vanessa",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Almas interiores observad este manejo del Divino Niño, porque es el más importante de la vida espiritual: aprended que quien se haya entregado a Dios ya no ha de pertenecerse a sí mismo,"
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Almas interiores observad este manejo del Divino Niño, porque es el más importante de la vida espiritual: aprended que quien se haya entregado a Dios ya no ha de pertenecerse a sí mismo,"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 13.83,
+              "kind": "libro",
+              "title": "",
+              "text": "ni ha de querer en cada instante sino lo que Dios quiera para él; siguiéndole ciegamente aun en las cosas exteriores, tales como el cambio de lugar donde quiera que le plazca conducirle."
+            },
+            {
+              "at": 13.83,
+              "kind": "lector",
+              "text": "ni ha de querer en cada instante sino lo que Dios quiera para él; siguiéndole ciegamente aun en las cosas exteriores, tales como el cambio de lugar donde quiera que le plazca conducirle."
+            },
+            {
+              "at": 26.74,
+              "kind": "libro",
+              "title": "",
+              "text": "Ocasión tendréis de observar esta dependencia y esta fidelidad inviolable en toda la vida de Jesús, y este es el punto sobre el cual se han esmerado en imitarle los santos y las almas verdaderamente interiores, renunciando absolutamente a su propia voluntad."
+            },
+            {
+              "at": 26.74,
+              "kind": "lector",
+              "text": "Ocasión tendréis de observar esta dependencia y esta fidelidad inviolable en toda la vida de Jesús, y este es el punto sobre el cual se han esmerado en imitarle los santos y las almas verdaderamente interiores, renunciando absolutamente a su propia voluntad."
+            }
+          ],
+          "duration_s": 46.11
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 6 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "María y José aceptaron un viaje que no habían planeado. ¿Qué cambio pequeño podemos aceptar hoy con confianza?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "María y José aceptaron un viaje que no habían planeado. ¿Qué cambio pequeño podemos aceptar hoy con confianza?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "7": {
+      "note": "Día 7: El viaje a Belén (consideración tradicional del Día 7).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "La Basílica del Voto Nacional de Quito al anochecer, con sus torres sobre la ciudad.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día siete. El viaje a Belén."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 7). Izquierda: texto; derecha: María sobre un burro y José caminando por un camino de colinas hacia Belén.",
+          "speaker": "luz_mery",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · El viaje a Belén",
+              "text": "Representémonos el viaje de María y José hacia Belén, llevando consigo, aún no nacido, al creador del universo hecho hombre."
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "Representémonos el viaje de María y José hacia Belén, llevando consigo, aún no nacido, al creador del universo hecho hombre."
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 10.49,
+              "kind": "libro",
+              "title": "",
+              "text": "Contemplemos la humildad y la obediencia de ese Divino Niño, que aunque de raza judía y habiendo amado durante siglos a su pueblo con una predilección inexplicable, obedece así a un príncipe extranjero que forma el censo de población de su provincia,"
+            },
+            {
+              "at": 10.49,
+              "kind": "lector",
+              "text": "Contemplemos la humildad y la obediencia de ese Divino Niño, que aunque de raza judía y habiendo amado durante siglos a su pueblo con una predilección inexplicable, obedece así a un príncipe extranjero que forma el censo de población de su provincia,"
+            }
+          ],
+          "duration_s": 26.85
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 7). Izquierda: texto; derecha: José cuida a María en el camino, con el cielo abierto y una luz suave.",
+          "speaker": "luz_mery",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "como si hubiese para él en esa circunstancia algo que le halagase, y quisiera apresurarse a aprovechar la ocasión de hacerse empadronar, oficial y auténticamente, como súbdito en el momento en que venía al mundo."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "como si hubiese para él en esa circunstancia algo que le halagase, y quisiera apresurarse a aprovechar la ocasión de hacerse empadronar, oficial y auténticamente, como súbdito en el momento en que venía al mundo."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 14.93,
+              "kind": "libro",
+              "title": "",
+              "text": "El anhelo de José, la expectativa de María, son cosas que no puede expresar el lenguaje humano."
+            },
+            {
+              "at": 14.93,
+              "kind": "lector",
+              "text": "El anhelo de José, la expectativa de María, son cosas que no puede expresar el lenguaje humano."
+            }
+          ],
+          "duration_s": 22.17
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 7). Izquierda: texto; derecha: el camino sigue hacia Belén al atardecer, con María y José pequeños en el paisaje.",
+          "speaker": "luz_mery",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "El Padre Eterno se halla, si nos es lícito emplear esta expresión, adorablemente impaciente por dar a su hijo único al mundo y verle ocupar su puesto entre las criaturas visibles."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "El Padre Eterno se halla, si nos es lícito emplear esta expresión, adorablemente impaciente por dar a su hijo único al mundo y verle ocupar su puesto entre las criaturas visibles."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 12.94,
+              "kind": "libro",
+              "title": "",
+              "text": "El Espíritu Santo arde en deseos de presentar a la luz del día esa santa humanidad, que él mismo ha formado con divino esmero."
+            },
+            {
+              "at": 12.94,
+              "kind": "lector",
+              "text": "El Espíritu Santo arde en deseos de presentar a la luz del día esa santa humanidad, que él mismo ha formado con divino esmero."
+            }
+          ],
+          "duration_s": 23.19
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 7 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "El viaje a Belén fue largo y humilde. ¿Qué esfuerzo pequeño podemos hacer hoy por alguien de la casa?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "El viaje a Belén fue largo y humilde. ¿Qué esfuerzo pequeño podemos hacer hoy por alguien de la casa?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "8": {
+      "note": "Día 8: Sin posada en Belén (consideración tradicional del Día 8).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "La Catedral de Caracas al anochecer, con la fachada cálida y el cielo ya oscuro.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día ocho. Sin posada en Belén."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 8). Izquierda: texto; derecha: María y José frente a una puerta cerrada de un mesón en Belén.",
+          "speaker": "kevin_andrey",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · Sin posada en Belén",
+              "text": "Llegan a Belén José y María buscando hospedaje en los mesones, pero no encuentran, ya por hallarse todos ocupados, ya porque se les deseche a causa de su pobreza."
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "Llegan a Belén José y María buscando hospedaje en los mesones, pero no encuentran, ya por hallarse todos ocupados, ya porque se les deseche a causa de su pobreza."
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 11.27,
+              "kind": "libro",
+              "title": "",
+              "text": "Empero, nada puede turbar la paz interior de los que están fijos en Dios. Si José experimentaba tristeza cuando era rechazado de casa en casa, porque pensaba en María y en el niño,"
+            },
+            {
+              "at": 11.27,
+              "kind": "lector",
+              "text": "Empero, nada puede turbar la paz interior de los que están fijos en Dios. Si José experimentaba tristeza cuando era rechazado de casa en casa, porque pensaba en María y en el niño,"
+            },
+            {
+              "at": 22.67,
+              "kind": "libro",
+              "title": "",
+              "text": "sonreíase también con santa tranquilidad cuando fijaba la mirada en su casta esposa. El ruido de cada puerta que se cerraba ante ellos era una dulce melodía para sus oídos."
+            },
+            {
+              "at": 22.67,
+              "kind": "lector",
+              "text": "sonreíase también con santa tranquilidad cuando fijaba la mirada en su casta esposa. El ruido de cada puerta que se cerraba ante ellos era una dulce melodía para sus oídos."
+            }
+          ],
+          "duration_s": 33.76
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 8). Izquierda: texto; derecha: otra puerta que se cierra, y José mira a María con calma.",
+          "speaker": "kevin_andrey",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "Eso era lo que había venido a buscar. El deseo de esas humillaciones era lo que había contribuido a hacerle tomar la forma humana."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "Eso era lo que había venido a buscar. El deseo de esas humillaciones era lo que había contribuido a hacerle tomar la forma humana."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 7.98,
+              "kind": "libro",
+              "title": "",
+              "text": "¡Oh, Divino Niño de Belén! Estos días que tantos han pasado en fiestas y diversiones o descansando muellemente en cómodas y ricas mansiones,"
+            },
+            {
+              "at": 7.98,
+              "kind": "lector",
+              "text": "¡Oh, Divino Niño de Belén! Estos días que tantos han pasado en fiestas y diversiones o descansando muellemente en cómodas y ricas mansiones,"
+            },
+            {
+              "at": 17.55,
+              "kind": "libro",
+              "title": "",
+              "text": "ha sido para vuestros padres un día de fatiga y vejaciones de toda clase. ¡Ay! El espíritu de Belén es el de un mundo que ha olvidado a Dios."
+            },
+            {
+              "at": 17.55,
+              "kind": "lector",
+              "text": "ha sido para vuestros padres un día de fatiga y vejaciones de toda clase. ¡Ay! El espíritu de Belén es el de un mundo que ha olvidado a Dios."
+            }
+          ],
+          "duration_s": 27.67
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 8). Izquierda: texto; derecha: el sol se pone detrás de los tejados de Belén y empiezan a salir las estrellas.",
+          "speaker": "kevin_andrey",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "¿Cuántas veces no ha sido también el nuestro? Pónese el sol el 24 de diciembre detrás de los tejados de Belén y sus últimos rayos doran la cima de las rocas escarpadas que lo rodean."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "¿Cuántas veces no ha sido también el nuestro? Pónese el sol el 24 de diciembre detrás de los tejados de Belén y sus últimos rayos doran la cima de las rocas escarpadas que lo rodean."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 11.82,
+              "kind": "libro",
+              "title": "",
+              "text": "Hombres groseros, codean rudamente al Señor en las calles de aquella aldea oriental y cierran sus puertas al ver a su madre."
+            },
+            {
+              "at": 11.82,
+              "kind": "lector",
+              "text": "Hombres groseros, codean rudamente al Señor en las calles de aquella aldea oriental y cierran sus puertas al ver a su madre."
+            },
+            {
+              "at": 19.38,
+              "kind": "libro",
+              "title": "",
+              "text": "La bóveda de los cielos aparece purpurina por encima de aquellas colinas frecuentadas por los pastores. Las estrellas van apareciendo unas tras otras. Algunas horas más y aparecerá el Verbo eterno."
+            },
+            {
+              "at": 19.38,
+              "kind": "lector",
+              "text": "La bóveda de los cielos aparece purpurina por encima de aquellas colinas frecuentadas por los pastores. Las estrellas van apareciendo unas tras otras. Algunas horas más y aparecerá el Verbo eterno."
+            }
+          ],
+          "duration_s": 33.39
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 8 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "A María y a José les cerraron las puertas. ¿A quién podemos abrir la puerta de nuestra casa o de nuestro trato esta semana?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "A María y a José les cerraron las puertas. ¿A quién podemos abrir la puerta de nuestra casa o de nuestro trato esta semana?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    },
+    "9": {
+      "note": "Día 9: La noche de Navidad (consideración tradicional del Día 9).",
+      "replace": {
+        "S4.01": {
+          "img": "S4-01",
+          "what": "El cerro de Monserrate en Bogotá de noche, con la iglesia iluminada sobre la ciudad.",
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • CONSIDERACIÓN»"
+            },
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Consideración del día nueve. La noche de Navidad."
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Día {day}\n{day_title}\n{resumen}"
+            },
+            {
+              "at": 4,
+              "kind": "familia",
+              "text": "Quien va a leer toma el libreto"
+            }
+          ]
+        },
+        "S4.02": {
+          "what": "Página 1 de 3 (Día 9). Izquierda: texto; derecha: la gruta al pie de la colina, con María, José, el buey y el burro.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "libro",
+              "title": "Día {day} · La noche de Navidad",
+              "text": "La noche ha cerrado del todo en las campiñas de Belén. Desechados por los hombres, y viéndose sin abrigo, María y José han salido de la inhospitalaria población, y se han refugiado en una gruta que se encontraba al pie de la colina."
+            },
+            {
+              "at": 1.0,
+              "kind": "lector",
+              "text": "La noche ha cerrado del todo en las campiñas de Belén. Desechados por los hombres, y viéndose sin abrigo, María y José han salido de la inhospitalaria población, y se han refugiado en una gruta que se encontraba al pie de la colina."
+            },
+            {
+              "at": 2.0,
+              "kind": "familia",
+              "text": "Lee una persona de la familia; los demás escuchan"
+            },
+            {
+              "at": 16.16,
+              "kind": "libro",
+              "title": "",
+              "text": "Seguía a la reina de los Ángeles el jumento que le había servido de humilde cabalgadura durante el viaje, y en aquella cueva hallaron un manso buey, dejado allí probablemente por alguno de los caminantes que habían ido a buscar hospedaje en la ciudad."
+            },
+            {
+              "at": 16.16,
+              "kind": "lector",
+              "text": "Seguía a la reina de los Ángeles el jumento que le había servido de humilde cabalgadura durante el viaje, y en aquella cueva hallaron un manso buey, dejado allí probablemente por alguno de los caminantes que habían ido a buscar hospedaje en la ciudad."
+            },
+            {
+              "at": 31.32,
+              "kind": "libro",
+              "title": "",
+              "text": "El Divino Niño, desconocido por sus criaturas racionales, va a tener que acudir a las irracionales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno, y le manifiesten con esto, y con su humilde actitud, el respeto y la adoración que le había negado Belén."
+            },
+            {
+              "at": 31.32,
+              "kind": "lector",
+              "text": "El Divino Niño, desconocido por sus criaturas racionales, va a tener que acudir a las irracionales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno, y le manifiesten con esto, y con su humilde actitud, el respeto y la adoración que le había negado Belén."
+            }
+          ],
+          "duration_s": 50.79
+        },
+        "S4.04": {
+          "what": "Página 2 de 3 (Día 9). Izquierda: texto; derecha: el Niño en el pesebre, María de rodillas y José con una linterna.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "La rojiza linterna que José tiene en la mano ilumina tenuemente ese pobrísimo recinto, ese pesebre lleno de paja que es figura profética de las maravillas del altar, y de la íntima y prodigiosa unión eucarística que Jesús ha de contraer con los hombres."
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "La rojiza linterna que José tiene en la mano ilumina tenuemente ese pobrísimo recinto, ese pesebre lleno de paja que es figura profética de las maravillas del altar, y de la íntima y prodigiosa unión eucarística que Jesús ha de contraer con los hombres."
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 18.14,
+              "kind": "libro",
+              "title": "",
+              "text": "María está en oración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio. Pero ha llegado la medianoche, y de repente vemos dentro de ese pesebre, poco antes vacío, al divino Niño esperado, vaticinado, deseado durante cuatro mil años con inefable anhelo."
+            },
+            {
+              "at": 18.14,
+              "kind": "lector",
+              "text": "María está en oración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio. Pero ha llegado la medianoche, y de repente vemos dentro de ese pesebre, poco antes vacío, al divino Niño esperado, vaticinado, deseado durante cuatro mil años con inefable anhelo."
+            },
+            {
+              "at": 40.67,
+              "kind": "libro",
+              "title": "",
+              "text": "A sus pies se postra su Santísima Madre, en los transportes de una adoración de la cual nada puede dar idea. José también se acerca y le rinde el homenaje con que inaugura su misterioso e imponderable oficio de padre adoptivo del Redentor de los hombres."
+            },
+            {
+              "at": 40.67,
+              "kind": "lector",
+              "text": "A sus pies se postra su Santísima Madre, en los transportes de una adoración de la cual nada puede dar idea. José también se acerca y le rinde el homenaje con que inaugura su misterioso e imponderable oficio de padre adoptivo del Redentor de los hombres."
+            }
+          ],
+          "duration_s": 57.99
+        },
+        "S4.05": {
+          "what": "Página 3 de 3 (Día 9). Izquierda: texto; derecha: ángeles en el cielo, pastores que se acercan y una estrella al oriente.",
+          "speaker": "alexander",
+          "captions": [
+            {
+              "at": 0.5,
+              "kind": "libro",
+              "title": "",
+              "text": "La multitud de ángeles que desciende de los cielos a contemplar esa maravilla sin par, dejan estallar su alegría y hacen vibrar en los aires las armonías de ese «Gloria in excelsis» que es el eco de la adoración que se produce en torno del Altísimo,"
+            },
+            {
+              "at": 0.5,
+              "kind": "lector",
+              "text": "La multitud de ángeles que desciende de los cielos a contemplar esa maravilla sin par, dejan estallar su alegría y hacen vibrar en los aires las armonías de ese «Gloria in excelsis» que es el eco de la adoración que se produce en torno del Altísimo,"
+            },
+            {
+              "at": 1.5,
+              "kind": "familia",
+              "text": "Sigue leyendo la misma persona; los demás escuchan"
+            },
+            {
+              "at": 17.98,
+              "kind": "libro",
+              "title": "",
+              "text": "hecha perceptible por un instante a los oídos de la pobre Tierra. Convocados por ellos, vienen en tropel los pastores de la comarca a adorar al «recién nacido» y presentarle sus humildes ofrendas. Ya brilla en oriente la misteriosa estrella de Jacob,"
+            },
+            {
+              "at": 17.98,
+              "kind": "lector",
+              "text": "hecha perceptible por un instante a los oídos de la pobre Tierra. Convocados por ellos, vienen en tropel los pastores de la comarca a adorar al «recién nacido» y presentarle sus humildes ofrendas. Ya brilla en oriente la misteriosa estrella de Jacob,"
+            },
+            {
+              "at": 36.02,
+              "kind": "libro",
+              "title": "",
+              "text": "y ya se pone en marcha hacia Belén la caravana espléndida de los Reyes Magos, que dentro de pocos días vendrán a depositar a los pies del Divino Niño el oro, el incienso, y la mirra, que son símbolos de la caridad, la adoración y la mortificación."
+            },
+            {
+              "at": 36.02,
+              "kind": "lector",
+              "text": "y ya se pone en marcha hacia Belén la caravana espléndida de los Reyes Magos, que dentro de pocos días vendrán a depositar a los pies del Divino Niño el oro, el incienso, y la mirra, que son símbolos de la caridad, la adoración y la mortificación."
+            }
+          ],
+          "duration_s": 53.48
+        },
+        "S4.07": {
+          "what": "Libro: la familia conversa alrededor de la mesa; pregunta del Día 9 para reflexionar en la página izquierda.",
+          "captions": [
+            {
+              "at": 1.0,
+              "kind": "narracion",
+              "text": "Ahora, una pregunta para reflexionar en familia."
+            },
+            {
+              "at": 3,
+              "kind": "libro",
+              "title": "Para reflexionar",
+              "text": "Jesús nació en una gruta sencilla. ¿Cómo podemos recibir hoy a Jesús en nuestra casa, con lo que tenemos?"
+            },
+            {
+              "at": 4.9,
+              "kind": "narracion",
+              "text": "Jesús nació en una gruta sencilla. ¿Cómo podemos recibir hoy a Jesús en nuestra casa, con lo que tenemos?"
+            },
+            {
+              "at": 12.5,
+              "kind": "familia",
+              "text": "Conversen unos 5 segundos"
+            },
+            {
+              "at": 12.5,
+              "kind": "pantalla",
+              "text": "5 s"
+            }
+          ],
+          "duration_s": 18.0
+        }
+      }
+    }
+  }
+}

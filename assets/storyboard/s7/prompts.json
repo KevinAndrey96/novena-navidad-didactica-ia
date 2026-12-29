@@ -1,0 +1,28 @@
+{
+  "section": "S7",
+  "note": "Imágenes nuevas que pide el storyboard de este bloque. Se generan solo tras aprobar el storyboard.",
+  "style_prompt": "Studio Ghibli inspired 2D hand-painted anime film still, lush gouache and watercolor background with subtle paper texture, soft dark-brown pencil line art, warm nostalgic golden candlelight contrasting with deep indigo starry night skies, rich organic details, cozy and serene atmosphere, 16:9 widescreen composition",
+  "shots": [
+    {
+      "id": "S7-01",
+      "time": "",
+      "title": "El Niño Jesús",
+      "needs_family": false,
+      "scene": "Close view of the baby Jesus in the manger of the home nativity, a soft golden halo, candlelight, shallow depth of field. No text."
+    },
+    {
+      "id": "S7-02",
+      "time": "",
+      "title": "Niño Jesús (página)",
+      "needs_family": false,
+      "scene": "Top-down view of a large open children's illustrated storybook on a wooden table, soft candlelight. LEFT page: completely blank cream paper with a soft floral border, absolutely no text and no letters. RIGHT page: a gentle watercolor illustration of the baby Jesus in the manger smiling, with a bright star above and a lamb nearby. The book fills most of the frame. No text."
+    },
+    {
+      "id": "S7-03",
+      "time": "",
+      "title": "Peticiones ante el pesebre",
+      "needs_family": true,
+      "scene": "The family gathered close around the nativity at night, the boy speaking softly while the others listen with candles in their hands. No text. Everyone listens quietly with their eyes closed, candles in their hands. The small fluffy white curly French poodle rests at the boy's feet with its eyes closed too. Characters: the same modern family of five and their pet from the family character sheet (grandmother with short chestnut-brown hair with only a few silver streaks, round glasses and lilac cardigan; mother with a high light chestnut-brown ponytail, bright green eyes and mustard sweater; clean-shaven father with short dark hair and a green plaid flannel shirt; boy of about ten with short dark hair, bright green eyes and a maroon hoodie; little girl of about five with two pigtails and a pink rainbow sweatshirt; their small fluffy white curly French poodle with dark eyes)."
+    }
+  ]
+}

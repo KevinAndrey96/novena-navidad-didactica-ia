@@ -1,0 +1,1174 @@
+{
+  "section": "S9",
+  "block": 9,
+  "title": "Compartir y cierre",
+  "hud": "COMPARTIR",
+  "total_s": 30.76,
+  "parts": [
+    {
+      "id": "9.1",
+      "name": "Fin de la novena",
+      "scope": "común",
+      "purpose": "Se cierra el rezo y se anuncia el compartir.",
+      "shots": [
+        "S9.01"
+      ],
+      "start_s": 0.0,
+      "end_s": 5.47
+    },
+    {
+      "id": "9.2",
+      "name": "Compartir y conversar",
+      "scope": "común",
+      "purpose": "Un momento breve para conversar y compartir en familia.",
+      "shots": [
+        "S9.02",
+        "S9.02b"
+      ],
+      "start_s": 5.47,
+      "end_s": 13.34
+    },
+    {
+      "id": "9.3",
+      "name": "Despedida",
+      "scope": "común",
+      "purpose": "Se despide: hasta mañana y gracias por acompañarnos.",
+      "shots": [
+        "S9.05",
+        "S9.03"
+      ],
+      "start_s": 13.34,
+      "end_s": 20.76
+    },
+    {
+      "id": "9.4",
+      "name": "Cierre y apoyo",
+      "scope": "común",
+      "purpose": "Pantalla final con enlace al siguiente día y a la lista de reproducción.",
+      "shots": [
+        "S9.06"
+      ],
+      "start_s": 20.76,
+      "end_s": 30.76
+    }
+  ],
+  "shots": [
+    {
+      "id": "S9.01",
+      "img": "S9-01",
+      "start_s": 0.0,
+      "end_s": 5.47,
+      "motion": "zoom_in",
+      "what": "La familia de pie, sonriendo. Letrero «COMPARTIR».",
+      "sound": "Música suave y cálida.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+        },
+        {
+          "at": 0.5,
+          "kind": "narracion",
+          "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+        },
+        {
+          "at": 0.5,
+          "kind": "pantalla",
+          "text": "Fin de la novena de hoy"
+        },
+        {
+          "at": 2.74,
+          "kind": "familia",
+          "text": "Todos se ponen de pie o se acomodan para conversar"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S9.02",
+      "img": "S1-03",
+      "start_s": 5.47,
+      "end_s": 10.29,
+      "motion": "slow_drift",
+      "what": "Mesa junto a la ventana con chocolate caliente, buñuelos dorados y natilla humeante para compartir en familia.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+        },
+        {
+          "at": 0.4,
+          "kind": "narracion",
+          "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "Hoy en la mesa\nBuñuelos · Encocado de pescado · Carne a la llanera"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S9.02b",
+      "img": "S9-02",
+      "start_s": 10.29,
+      "end_s": 13.34,
+      "motion": "slow_drift",
+      "what": "La familia alrededor de la mesa, conversando y compartiendo chocolate y alimentos típicos.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 2: buñuelos, encocado de pescado, carne a la llanera); nadie los menciona"
+        },
+        {
+          "at": 0.2,
+          "kind": "pantalla",
+          "text": "Compartamos en familia"
+        },
+        {
+          "at": 0.6,
+          "kind": "familia",
+          "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+        }
+      ]
+    },
+    {
+      "id": "S9.05",
+      "img": "S1-13",
+      "start_s": 13.34,
+      "end_s": 17.19,
+      "motion": "zoom_in_up",
+      "what": "La cámara sube al cielo de estrellas.",
+      "sound": "Música suave.",
+      "captions": [
+        {
+          "at": 0.4,
+          "kind": "narracion",
+          "text": "Hasta mañana, en el día tres de la novena."
+        },
+        {
+          "at": 0.9,
+          "kind": "pantalla",
+          "text": "Mañana: Día 3 · El Niño Jesús: alma y cuerpo"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S9.03",
+      "img": "S9-01",
+      "start_s": 17.19,
+      "end_s": 20.76,
+      "motion": "zoom_in",
+      "what": "La familia mira a la cámara, agradecida.",
+      "sound": "La música baja suavemente hasta la pantalla final.",
+      "captions": [
+        {
+          "at": 0.4,
+          "kind": "narracion",
+          "text": "Gracias a todos por acompañarnos."
+        },
+        {
+          "at": 0.4,
+          "kind": "pantalla",
+          "text": "Gracias por acompañarnos"
+        }
+      ],
+      "speaker": "alexander"
+    },
+    {
+      "id": "S9.06",
+      "img": "S1-04",
+      "start_s": 20.76,
+      "end_s": 30.76,
+      "motion": "slow_drift",
+      "what": "Cielo estrellado sobre la casa de la ventana iluminada: pantalla final.",
+      "sound": "Música final.",
+      "captions": [
+        {
+          "at": 0.0,
+          "kind": "ambiente",
+          "text": "Pantalla final de YouTube: enlace al Día 3 y a la lista de reproducción"
+        },
+        {
+          "at": 1.0,
+          "kind": "pantalla",
+          "text": "Novena de Aguinaldos"
+        },
+        {
+          "at": 4.0,
+          "kind": "pantalla",
+          "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+        }
+      ]
+    }
+  ],
+  "day_variants": {
+    "1": {
+      "note": "Día 1: platos del Día 1 (natilla, mute santandereano, arroz con coco) y avance al Día 2.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 1: natilla, mute santandereano, arroz con coco); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 3.05
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día dos de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 2 · El sí de María"
+            }
+          ],
+          "duration_s": 3.93
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 2 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.74,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nNatilla · Mute santandereano · Arroz con coco"
+            }
+          ],
+          "duration_s": 4.82
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.26
+        }
+      }
+    },
+    "3": {
+      "note": "Día 3: platos del Día 3 (tamal, cuy asado, mañoco) y avance al Día 4.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 3: tamal, cuy asado, mañoco); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 3.05
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día cuatro de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 4 · El Niño Jesús ora en el seno de María"
+            }
+          ],
+          "duration_s": 4.0
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 4 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.74,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nTamal · Cuy asado · Mañoco"
+            }
+          ],
+          "duration_s": 4.82
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.57
+        }
+      }
+    },
+    "9": {
+      "note": "Día 9: platos del Día 9 (natilla, mañoco, cuy asado) y cierre de Navidad.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 9: natilla, mañoco, cuy asado); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 3.05
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Feliz Navidad. Que la paz de Jesús acompañe nuestra casa."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "¡Feliz Navidad!"
+            }
+          ],
+          "duration_s": 5.13
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: lista de reproducción de los nueve días"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.74,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nNatilla · Mañoco · Cuy asado"
+            }
+          ],
+          "duration_s": 4.82
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.57
+        }
+      }
+    },
+    "4": {
+      "note": "Día 4: platos del Día 4 (ajiaco santafereño, arroz con coco, mute santandereano) y avance al Día 5.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 4: ajiaco santafereño, arroz con coco, mute santandereano); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 2.97
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día cinco de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 5 · La espera de María"
+            }
+          ],
+          "duration_s": 4.0
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 5 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.45,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 4.9
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nAjiaco santafereño · Arroz con coco · Mute santandereano"
+            }
+          ],
+          "duration_s": 4.4
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.57
+        }
+      }
+    },
+    "5": {
+      "note": "Día 5: platos del Día 5 (bandeja paisa, carne a la llanera, encocado de pescado) y avance al Día 6.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 5: bandeja paisa, carne a la llanera, encocado de pescado); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 2.97
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día seis de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 6 · El censo: por qué Belén"
+            }
+          ],
+          "duration_s": 3.6
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 6 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.45,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 4.9
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nBandeja paisa · Carne a la llanera · Encocado de pescado"
+            }
+          ],
+          "duration_s": 4.4
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.26
+        }
+      }
+    },
+    "6": {
+      "note": "Día 6: platos del Día 6 (lechona tolimense, mañoco, cuy asado) y avance al Día 7.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 6: lechona tolimense, mañoco, cuy asado); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 2.97
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día siete de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 7 · El viaje a Belén"
+            }
+          ],
+          "duration_s": 4.08
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 7 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.45,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 4.9
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nLechona tolimense · Mañoco · Cuy asado"
+            }
+          ],
+          "duration_s": 4.4
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.26
+        }
+      }
+    },
+    "7": {
+      "note": "Día 7: platos del Día 7 (sancocho de gallina, mute santandereano, hornado) y avance al Día 8.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 7: sancocho de gallina, mute santandereano, hornado); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 2.97
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día ocho de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 8 · Sin posada en Belén"
+            }
+          ],
+          "duration_s": 3.69
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 8 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.45,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 4.9
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nSancocho de gallina · Mute santandereano · Hornado"
+            }
+          ],
+          "duration_s": 4.4
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.26
+        }
+      }
+    },
+    "8": {
+      "note": "Día 8: platos del Día 8 (ponche navideño, arroz con coco, hallaca) y avance al Día 9.",
+      "replace": {
+        "S9.02b": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Los alimentos típicos del día se ven pequeños y suaves en el fondo (Día 8: ponche navideño, arroz con coco, hallaca); nadie los menciona"
+            },
+            {
+              "at": 0.2,
+              "kind": "pantalla",
+              "text": "Compartamos en familia"
+            },
+            {
+              "at": 0.6,
+              "kind": "familia",
+              "text": "Cada quien puede contar algo, agradecer o compartir lo que tenga a mano"
+            }
+          ],
+          "duration_s": 3.05
+        },
+        "S9.05": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Hasta mañana, en el día nueve de la novena."
+            },
+            {
+              "at": 0.9,
+              "kind": "pantalla",
+              "text": "Mañana: Día 9 · La noche de Navidad"
+            }
+          ],
+          "duration_s": 4.08
+        },
+        "S9.06": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Pantalla final de YouTube: enlace al Día 9 y a la lista de reproducción"
+            },
+            {
+              "at": 1.0,
+              "kind": "pantalla",
+              "text": "Novena de Aguinaldos"
+            },
+            {
+              "at": 4.0,
+              "kind": "pantalla",
+              "text": "¿Te gustó nuestra novena?\nCompártela con más personas para apoyarnos"
+            }
+          ],
+          "duration_s": 10.0
+        },
+        "S9.01": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "El letrero cambia a «DÍA {day} • COMPARTIR»"
+            },
+            {
+              "at": 0.5,
+              "kind": "narracion",
+              "text": "Hemos llegado al final de la novena de hoy. Ahora empieza el compartir."
+            },
+            {
+              "at": 0.5,
+              "kind": "pantalla",
+              "text": "Fin de la novena de hoy"
+            },
+            {
+              "at": 2.74,
+              "kind": "familia",
+              "text": "Todos se ponen de pie o se acomodan para conversar"
+            }
+          ],
+          "duration_s": 5.47
+        },
+        "S9.02": {
+          "captions": [
+            {
+              "at": 0.0,
+              "kind": "ambiente",
+              "text": "Buñuelos, natilla y chocolate caliente acompañan el «Compartamos en familia»"
+            },
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Si alguien tiene algo para compartir o quiere conversar, puede hacerlo ahora. Y si pueden, compartan algo en familia."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Hoy en la mesa\nPonche navideño · Arroz con coco · Hallaca"
+            }
+          ],
+          "duration_s": 4.82
+        },
+        "S9.03": {
+          "captions": [
+            {
+              "at": 0.4,
+              "kind": "narracion",
+              "text": "Gracias a todos por acompañarnos."
+            },
+            {
+              "at": 0.4,
+              "kind": "pantalla",
+              "text": "Gracias por acompañarnos"
+            }
+          ],
+          "duration_s": 3.26
+        }
+      }
+    }
+  }
+}

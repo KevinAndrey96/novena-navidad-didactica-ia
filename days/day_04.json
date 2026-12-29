@@ -1,0 +1,63 @@
+{
+  "day": 4,
+  "title": "El Niño Jesús ora en el seno de María",
+  "theme": "Aprendemos a orar como el Niño Jesús: en silencio, con humildad y entrega total a Dios.",
+  "cierre_narration_es": "Hasta mañana, en el día cinco de la novena.",
+  "assets": {
+    "image": "assets/dia_4/escena_04_consideracion.png",
+    "video": "assets/dia_4/escena_04_consideracion.mp4",
+    "narration": "assets/dia_4/narration_04_consideracion.mp3",
+    "cierre": "assets/dia_4/narration_09_cierre.mp3",
+    "status": "ready",
+    "enunciado": "assets/dia_4/narration_01_enunciado.mp3",
+    "libro_dia_image": "assets/dia_4/book_pages_hd/D4-S1-06.png",
+    "libro_dia_video": "assets/dia_4/escena_01c_libro_dia.mp4"
+  },
+  "consideracion": {
+    "narration_es": "Desde el seno de su madre comenzó el Niño Jesús a poner en práctica su entera sumisión a Dios, que continuó sin la menor interrupción durante toda su vida. Adoraba a su eterno padre, le amaba, se sometía a su voluntad; aceptaba con resignación el estado en que se hallaba conociendo toda su debilidad, toda su humillación, todas sus incomodidades. ¿Quién de nosotros quisiera retroceder a un estado semejante con el pleno goce de la razón y de la reflexión? ¿Quién pudiera sostener a sabiendas un martirio tan prolongado, tan penoso de todas maneras? Por ahí entró el Divino Niño en su dolorosa y humilde carrera; así empezó a anonadarse delante de su padre, a enseñarnos lo que Dios merece por parte de su criatura, a expiar nuestro orgullo, origen de todos nuestros pecados y hacernos sentir toda la criminalidad y desórdenes del orgullo. Deseamos hacer una verdadera oración; empecemos por formarnos de ella una exacta idea contemplando al Niño en el seno de su madre. El Divino Niño ora y ora del modo más excelente. No habla, no medita ni se deshace en tiernos afectos. Su mismo estado, aceptado con la intención de honrar a Dios, es su oración y ese estado expresa altamente todo lo que Dios merece y de qué modo quiere ser adorado de nosotros. Unámonos a las oraciones del Niño Dios en el seno de María; unámonos al profundo abatimiento y sea este el primer efecto de nuestro sacrificio a Dios. Démonos a Dios no para ser algo como lo pretende continuamente nuestra vanidad, sino para ser nada, para quedar enteramente consumidos y anonadados, para renunciar a la estimación de nosotros mismos, a todo cuidado de nuestra grandeza aunque sea espiritual, a todo movimiento de vanagloria. Desaparezcamos a nuestros propios ojos y que Dios solo sea todo para nosotros.",
+    "on_screen_text": [
+      "Día 4",
+      "El Niño Jesús ora en el seno de María"
+    ],
+    "visual_beats": [
+      {
+        "at_s": 0,
+        "shot": "title",
+        "desc": "Catedral Basílica de Santa Marta iluminada al anochecer caribeño"
+      },
+      {
+        "at_s": 9,
+        "shot": "story",
+        "desc": "El Niño Jesús en oración silenciosa en el seno de María"
+      },
+      {
+        "at_s": 156,
+        "shot": "payoff",
+        "desc": "La familia guarda silencio y reza junto al pesebre"
+      }
+    ],
+    "image_prompt": "Studio Ghibli 2D hand-painted storybook illustration of the quiet interior of the little house in Nazareth at night, Mary seated in silent prayer with a soft golden glow near her womb, a single candle, deep indigo starry window, no text",
+    "video_prompt": "Very slow push-in on Mary praying in silence in the candlelit house of Nazareth, soft golden glow pulsing gently, candle flicker, stars twinkling in the window",
+    "church_anchor_id": "co_santa_marta",
+    "church_presence": "subtle_background"
+  },
+  "church_anchor": {
+    "id": "co_santa_marta",
+    "name": "Catedral Basílica de Santa Marta",
+    "city": "Santa Marta",
+    "country": "CO",
+    "image": "assets/common/churches/co_santa_marta.png",
+    "video": "assets/common/churches/co_santa_marta.mp4"
+  },
+  "misiones_source": "assets/common/misiones_del_dia.json#by_day.4",
+  "family_question": "El Niño Jesús rezó en silencio desde el seno de María. ¿Cómo podemos hacer hoy un momento de silencio en familia para estar con Dios?",
+  "enunciado": "Día 4: El Niño Jesús ora en el seno de María",
+  "resumen_una_frase": "El Niño Jesús ora desde el seno de María: su humildad y su silencio nos enseñan a rezar.",
+  "enunciado_narration_es": "Día 4. El Niño Jesús ora en el seno de María. El Niño Jesús ora desde el seno de María: su humildad y su silencio nos enseñan a rezar.",
+  "libro_dia": {
+    "left_page": "vacía (el texto se superpone: enunciado + resumen_una_frase)",
+    "right_page_image_prompt": "Open children's illustrated storybook seen from above on a wooden table, left page blank cream paper with floral border and NO text, right page showing a tender 2D Studio Ghibli watercolor illustration of Mary praying in silence by candlelight with a soft golden glow of the Baby Jesus within her. Warm candlelight, 16:9, no text, no letters",
+    "right_page_video_prompt": "Very slow camera drift over the open book; golden glow and candlelight flicker softly; left page stays blank"
+  },
+  "consideracion_source": "days/consideraciones_tradicionales.json#dias.4"
+}
