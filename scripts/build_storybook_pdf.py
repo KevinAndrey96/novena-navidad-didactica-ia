@@ -141,7 +141,7 @@ def make_back_cover() -> Image.Image:
     draw_centered(d, "Que la paz, la alegría y el amor del Niño Jesús", fnt(FONT_ITALIC, 34), 390, fill=CREAM, shadow=False)
     draw_centered(d, "acompañen siempre a tu familia y a tu hogar.", fnt(FONT_ITALIC, 34), 442, fill=CREAM, shadow=False)
     d.rounded_rectangle([PW // 2 - 110, 520, PW // 2 + 110, 524], radius=2, fill=GOLD)
-    draw_centered(d, "Reza la serie completa en 4K (con voz o solo música y subtítulos ES / EN):", fnt(FONT_REG, 24), 565, fill=CREAM_DIM, shadow=False)
+    draw_centered(d, "Reza la serie completa en 4K (con voces familiares, gozos y subtítulos ES / EN):", fnt(FONT_REG, 24), 565, fill=CREAM_DIM, shadow=False)
     draw_centered(d, PLAYLIST_URL, fnt(FONT_BOLD, 26), 612, fill=GOLD, shadow=False)
     return im
 
