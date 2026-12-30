@@ -1,6 +1,6 @@
 # Scripts activos (`scripts/`)
 
-Catálogo de los **52 scripts activos** del pipeline v1.0, organizados por capa arquitectónica.  
+Catálogo de los **57 scripts activos** del pipeline v1.0, organizados por capa arquitectónica.  
 Los scripts antiguos o de un solo uso ya reemplazados viven en [`legacy/`](./legacy/README.md).
 
 > **Entorno Python:** `.venv/bin/python` (Pillow + NumPy + SciPy).  
@@ -85,10 +85,15 @@ Los scripts antiguos o de un solo uso ya reemplazados viven en [`legacy/`](./leg
 | `build_preview.py` | `.venv/bin/python scripts/build_preview.py` | Genera tablero central `output/preview.html` con ambas galerías embebidas. |
 | `build_youtube_package.py` | `.venv/bin/python scripts/build_youtube_package.py` | Genera `assets/youtube/publish.json`, `UPLOAD_GUIDE.md`, miniaturas `1280×720` y subtítulos `.srt` sincronizados (`0` solapamientos). |
 | `build_english_subtitles.py` | `.venv/bin/python scripts/build_english_subtitles.py` | Traduce las 450 frases únicas vía `en_translations.json` y genera `assets/youtube/subtitles/dia_1..9_en.srt` preservando timestamps exactos (`0` solapamientos). |
+| `build_english_metadata.py` | `.venv/bin/python scripts/build_english_metadata.py` | Genera títulos y descripciones en inglés (con 8 capítulos traducidos y `0` términos prohibidos) en `assets/youtube/english_metadata.json`. |
+| `build_storybook_pdf.py` | `.venv/bin/python scripts/build_storybook_pdf.py` | Compila el **Libro Familiar Ilustrado PDF** de 92 páginas (portada, oraciones, 9 días, 12 gozos y contraportada) para impresión o descarga. |
+| `preseason_check.py` | `.venv/bin/python scripts/preseason_check.py` | Auditoría anual pre-temporada: `validate.py`, los 18 SRT (`ES` + `EN`), ausencia de términos prohibidos/años y estado de `uploaded_state.json`. |
 | `build_youtube_shorts.py` | `.venv/bin/python scripts/build_youtube_shorts.py` | Renderiza los 9 YouTube Shorts verticales `9:16` (`1080×1920`, `30 fps`, `23.7–30.0 s`) con overlays Pillow en zona segura Shorts y genera `assets/youtube/shorts_publish.json`. |
 | `youtube_upload_studio.py` | `browser-use < scripts/youtube_upload_studio.py` | Sube videos 4K a YouTube Studio en modo borrador/oculto con pestaña limpia por día. |
 | `youtube_polish_and_subs.py` | `browser-use < scripts/youtube_polish_and_subs.py` | Aplica metadatos SEO, `No Made for Kids`, idioma, categoría, verifica `0` Content ID y sube subtítulos `.srt`. |
 | `youtube_upload_english_subs.py` | `DAYS=1..9 browser-use < scripts/youtube_upload_english_subs.py` | Publica `dia_1..9_en.srt` en el modal unificado `Languages → English → Manual subtitles` y verifica `Published` en recarga. |
+| `youtube_upload_english_meta.py` | `DAYS=1..9 browser-use < scripts/youtube_upload_english_meta.py` | Publica títulos y descripciones traducidos al inglés en `Languages → English` y verifica `Published`. |
 | `youtube_upload_shorts.py` | `DAYS=1..9 browser-use < scripts/youtube_upload_shorts.py` | Sube Shorts, vincula `Related video` al episodio 4K correspondiente, verifica `0` Content ID y publica en `@KevinAndrey96`. |
+| `youtube_post_community.py` | `browser-use < scripts/youtube_post_community.py` | Publica el post comunitario familiar (sin mención a IA/GitHub/años) con imagen adjunta en `@KevinAndrey96/posts`. |
 | `package_assets.py` | `.venv/bin/python scripts/package_assets.py --out <dir> --tag v1.0.0` | Empaqueta los assets exactos de runtime (excluyendo `*_bak*`, crudos y temporales) en `.tar.gz` < 1.9 GiB + `SHA256SUMS.txt` + manifiesto para el Release privado. |
 | `fetch_assets.py` | `.venv/bin/python scripts/fetch_assets.py` | Descarga desde el Release privado (`ASSETS_REPO` en `.env`), valida `SHA-256`, extrae de forma segura en `assets/` y ejecuta `validate.py --sync`. |

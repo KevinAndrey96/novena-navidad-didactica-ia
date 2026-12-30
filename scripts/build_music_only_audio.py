@@ -27,7 +27,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import render_full_day as rfd  # noqa: E402
 
 
-def build_day(day: int, out_dir: Path, fmt: str = "m4a", bed_vol_db: float = -12.0) -> Path:
+def build_day(day: int, out_dir: Path, fmt: str = "m4a", bed_vol_db: float = -12.0, target_dur: float | None = None) -> Path:
     day_data = json.loads((ROOT / "days" / f"day_{day:02d}.json").read_text(encoding="utf-8"))
     values = {
         "day": str(day),
@@ -37,7 +37,8 @@ def build_day(day: int, out_dir: Path, fmt: str = "m4a", bed_vol_db: float = -12
         "enunciado_narracion": day_data["enunciado_narration_es"],
     }
     blocks = rfd.load_blocks(values, day)
-    total_s = float(blocks[-1]["end_s"])
+    timeline_s = float(blocks[-1]["end_s"])
+    total_s = float(target_dur) if target_dur else timeline_s
 
     work_dir = out_dir / f".work_sin_voz_d{day}"
     work_dir.mkdir(parents=True, exist_ok=True)
@@ -93,8 +94,8 @@ def build_day(day: int, out_dir: Path, fmt: str = "m4a", bed_vol_db: float = -12
         # Mix: ambient bed softly at bed_vol_db, gently ducked under gozos_estribillo.mp3
         fade_out_a = max(total_s - 3.0, 0.0)
         fc = (
-            f"[0:a]atrim=0:{total_s:.3f},asetpts=PTS-STARTPTS,asplit=2[fg][sc];"
-            f"[1:a]atrim=0:{total_s:.3f},asetpts=PTS-STARTPTS,"
+            f"[0:a]atrim=0:{timeline_s:.3f},asetpts=PTS-STARTPTS,apad=whole_dur={total_s:.3f},asplit=2[fg][sc];"
+            f"[1:a]atrim=0:{timeline_s:.3f},asetpts=PTS-STARTPTS,apad=whole_dur={total_s:.3f},"
             f"volume={bed_vol_db:.1f}dB,afade=t=in:st=0:d=2.0,afade=t=out:st={fade_out_a:.2f}:d=3.0[bg];"
             f"[bg][sc]sidechaincompress=threshold=0.02:ratio=6.0:attack=40:release=400[ducked];"
             f"[fg][ducked]amix=inputs=2:duration=first:normalize=0:dropout_transition=2,"
@@ -141,12 +142,13 @@ def main() -> None:
     parser.add_argument("--all", action="store_true", help="Build all 9 days")
     parser.add_argument("--out-dir", type=Path, default=ROOT / "output" / "audio_sin_voz")
     parser.add_argument("--format", choices=("m4a", "mp3", "wav"), default="m4a")
+    parser.add_argument("--target-dur", type=float, default=None, help="Exact target duration override (single day)")
     args = parser.parse_args()
 
     days = list(range(1, 10)) if args.all else [int(x.strip()) for x in args.days.split(",") if x.strip()]
     out_dir = args.out_dir if args.out_dir.is_absolute() else (ROOT / args.out_dir)
     for d in days:
-        build_day(d, out_dir, fmt=args.format)
+        build_day(d, out_dir, fmt=args.format, target_dur=args.target_dur if len(days) == 1 else None)
 
 
 if __name__ == "__main__":

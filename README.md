@@ -20,11 +20,11 @@
 <p align="center">
   <strong>▶️ <a href="https://www.youtube.com/playlist?list=PLdapk0_TyBXw">Watch the Complete 9-Day 4K Playlist on YouTube</a></strong>
   &nbsp;·&nbsp;
+  <strong>🌐 <a href="https://kevinandrey96.github.io/novena-navidad-didactica-ia/">Live Portfolio Showcase</a></strong>
+  &nbsp;·&nbsp;
+  <strong>📖 <a href="https://github.com/KevinAndrey96/novena-navidad-didactica-ia/releases/tag/v1.1.0">Printable PDF (92 pp.)</a></strong>
+  &nbsp;·&nbsp;
   <strong>🏗️ <a href="docs/ARCHITECTURE.md">Architecture</a></strong>
-  &nbsp;·&nbsp;
-  <strong>📖 <a href="docs/HOW_IT_WAS_MADE.md">How It Was Made</a></strong>
-  &nbsp;·&nbsp;
-  <strong>🎙️ <a href="docs/VOICES_AND_AUDIO.md">Voices & Audio</a></strong>
   &nbsp;·&nbsp;
   <strong>🤖 <a href="AGENTS.md">AI / Human Context Pack</a></strong>
 </p>
@@ -94,7 +94,7 @@ Official Public Playlist (ordered **Día 1 → Día 9**): **[Novena de Aguinaldo
 | **Musical Chorus Scenes** | **12 / 12 unique scenes** playing traditional instruments (zero loops reused across stanzas) |
 | **Cloned Family Voices** | **4 voices** (ElevenLabs v4) with **SHA-256 clip deduplication** & real audio retiming |
 | **Typography Accuracy** | **0 AI text hallucinations** (text typeset via Pillow + 3/4 homography + `multiply` blend) |
-| **YouTube SEO & Readiness** | **72 chapters** (`8/video` from `00:00`) · **`9 ES + 9 EN .srt` live** · **9 pinned comments** · **9 chained end screens** · **9 live `9:16` Shorts** linked via `Related video` |
+| **YouTube SEO & Readiness** | **72 chapters** (`8/video` from `00:00`) · **`ES + EN` titles, descriptions & 18 `.srt` files live** · **9 pinned comments** · **9 chained end screens** · **9 live `9:16` Shorts** linked via `Related video` · **92-page printable PDF** |
 | **Copyright / Monetization** | **`0` Content ID claims** · `No Made for Kids` · `1 URL/day` + **9/9 music-only alternate audio tracks (`Latín`)** |
 | **Schema & Timing Validation** | **`0 errors · 0 warnings`** (`scripts/validate.py --sync`) |
 | **Production Timeline** | **13 days** (Dec 17 – Dec 29, 2026) |

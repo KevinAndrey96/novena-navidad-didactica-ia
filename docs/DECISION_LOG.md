@@ -1458,3 +1458,16 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 **Publicación (`scripts/youtube_upload_english_subs.py`):** **9/9 `English – 1 published`** verificados tras recargar `/video/{vid}/translations` en YouTube Studio.
 
 **Hallazgo colateral documentado:** la revisión de `/translations` mostró **`Latin Processing failed`** en los 9 videos (pista alternativa subida en `D-121`) y `Spanish – 1 draft` en D2/D4/D5/D6/D9; queda registrado en `STATUS.md` y `YOUTUBE_PUBLISHING.md` para diagnosticar/reprocesar.
+
+---
+
+## D-124 · 2026-12-29 · Lanzamiento `v1.1.0`: metadatos EN 9/9, drafts ES 5/5, PDF 92 págs., Post comunitario, auditoría y GitHub Pages
+
+**Decisión:** Completar las mejoras de alto impacto sobre `v1.0.0` manteniendo la separación estricta de audiencias (`D-120`):
+- **Inglés completo (`9/9`):** `scripts/build_english_metadata.py` + `scripts/youtube_upload_english_meta.py` publican títulos y descripciones en inglés con los 8 capítulos traducidos (**`9/9 English – 1 published Published –`**).
+- **Borradores ES publicados (`5/5`):** D2, D4, D5, D6 y D9 pasaron de `Spanish – 1 draft` a `published`.
+- **Libro Familiar Ilustrado PDF (`92` págs., `26.2 MB`):** compilado vía `scripts/build_storybook_pdf.py` (portada Monserrate, guía familiar, oraciones, 9 días completos, 12 gozos, coro sin obstrucciones y contraportada) y distribuido como asset en GitHub Release **`v1.1.0`**.
+- **Post comunitario (`scripts/youtube_post_community.py`):** publicado en `@KevinAndrey96/posts` (100% familiar, sin mención a IA/GitHub ni años).
+- **Auditoría pre-temporada (`scripts/preseason_check.py`):** chequeo reproducible previo al 16 de diciembre (`0 errors · 0 warnings`, 18 SRT verificados, cero fugas de términos prohibidos).
+- **GitHub Pages (`docs/index.html`):** landing interactiva del portafolio IA desplegada en `https://kevinandrey96.github.io/novena-navidad-didactica-ia/`.
+- **Diagnóstico `Latin` audio:** tanto `.m4a` como `.mp3` con duración exacta al milisegundo de YouTube (`48 kHz`, estéreo, `192k`) llegaron a `95%` y terminaron en `Processing failed`; se documenta honestamente como `processing_failed_youtube` sin prometerlo en el Post comunitario.

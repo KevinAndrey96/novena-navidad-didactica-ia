@@ -54,8 +54,11 @@
 
 - **Generación (`scripts/build_english_subtitles.py`):** traduce las **450 frases únicas** de `dia_1..9.srt` usando el diccionario litúrgico [`assets/youtube/subtitles/en_translations.json`](../assets/youtube/subtitles/en_translations.json) y genera `assets/youtube/subtitles/dia_1..9_en.srt` preservando **exactamente** los índices y marcas de tiempo (`0` solapamientos, `0` claves faltantes, máx. 2 líneas balanceadas para Smart TV, `0` menciones a IA/GitHub/años).
 - **Subida (`scripts/youtube_upload_english_subs.py`):** flujo automatizado sobre el modal unificado de Studio (`Languages → Add language → English → Manual subtitles → Add → Upload file → With timing → Continue → Publish`).
-- **Estado verificado:** **`9/9 English – 1 published`** (registrado con `"english_subtitles": true` en `assets/youtube/uploaded_state.json`).
-- **Nota operativa detectada (2026-12-29):** al inspeccionar `/translations` en los 9 videos, las pistas de audio `Latin` aparecieron como `Processing failed` (y en D2/D4/D5/D6/D9 figura un borrador `Spanish – 1 draft`). Pendiente de diagnosticar y reprocesar como mejora prioritaria.
+- **Estado verificado:** **`9/9 English – 1 published Published –`** (subtítulos, título y descripción en inglés verificados tras recarga; registrado con `"english_subtitles": true` y `"english_metadata": true` en `assets/youtube/uploaded_state.json`).
+- **Títulos y descripciones EN:** generados con `scripts/build_english_metadata.py` (`assets/youtube/english_metadata.json`, con los 8 capítulos traducidos y `0` términos de IA/GitHub/años) y publicados con `scripts/youtube_upload_english_meta.py`.
+- **Borradores ES resueltos:** los 5 borradores `Spanish – 1 draft` (D2, D4, D5, D6, D9) fueron publicados vía `Show subtitle options → Edit → Publish`.
+- **Post comunitario (`scripts/youtube_post_community.py`):** publicado en `https://www.youtube.com/@KevinAndrey96/posts` con `dia_9.jpg`, 100% familiar y sin mención a IA/GitHub ni años.
+- **Diagnóstico de pista alternativa `Latin` (2026-12-29):** tanto los archivos `.m4a` originales como los `.mp3` re-exportados con la duración exacta al milisegundo de YouTube (`document.querySelector('video').duration`, `48 kHz`, estéreo, `192k`) alcanzaron `95%` en el transcodificador de YouTube Studio y terminaron en `Processing failed` (posible rechazo de pistas sin voz hablada o del slot `Latin`). Queda documentado como `"music_only_audio_track_status": "processing_failed_youtube"` para decidir si probar `.wav` en otro idioma o retirar las pistas y el tip de la descripción.
 
 ---
 

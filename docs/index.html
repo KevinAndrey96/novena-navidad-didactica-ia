@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Novena de Aguinaldos Didáctica con IA (4K) — Portafolio Audiovisual</title>
+  <meta name="description" content="Pipeline automatizado browser-first que produjo 9 videos 4K UHD (~3 horas), 9 YouTube Shorts, subtítulos bilingües ES/EN y un libro ilustrado de 92 páginas con IA generativa." />
+  <meta property="og:title" content="Novena de Aguinaldos Didáctica con IA (4K)" />
+  <meta property="og:description" content="9 videos 4K UHD · 110 clips animados · 4 voces familiares clonadas · Música original · 0 reclamos Content ID." />
+  <meta property="og:image" content="media/social_preview.jpg" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #120b0d;
+      --surface: #1d1215;
+      --card: #24161a;
+      --border: rgba(232, 198, 120, 0.28);
+      --gold: #e8c678;
+      --gold-strong: #f3d68b;
+      --cream: #fff7e6;
+      --muted: #cbbba2;
+      --accent: #a6343c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top center, #2d181c 0%, var(--bg) 52%);
+      color: var(--cream);
+      line-height: 1.65;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--gold-strong); text-decoration: underline; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      padding: 64px 0 42px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(232, 198, 120, 0.12);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.6vw, 3.6rem);
+      line-height: 1.12;
+      margin-bottom: 18px;
+      color: var(--cream);
+    }
+    h1 span { color: var(--gold); }
+    .lead {
+      max-width: 780px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      border: 1px solid var(--gold);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); text-decoration: none; }
+    .btn-primary { background: var(--gold); color: #20140c; }
+    .btn-primary:hover { background: var(--gold-strong); color: #20140c; }
+    .btn-ghost { background: rgba(255, 247, 230, 0.05); color: var(--cream); }
+    .btn-ghost:hover { background: rgba(232, 198, 120, 0.14); color: var(--cream); }
+
+    .hero-img {
+      width: 100%;
+      border-radius: 20px;
+      border: 2px solid var(--border);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+      display: block;
+    }
+
+    section { padding: 54px 0; }
+    .section-head { text-align: center; margin-bottom: 34px; }
+    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); color: var(--gold); margin-bottom: 8px; }
+    .section-head p { color: var(--muted); max-width: 680px; margin: 0 auto; }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .metric {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px;
+      text-align: center;
+    }
+    .metric .num { font-size: 1.75rem; font-weight: 800; color: var(--gold); line-height: 1.1; }
+    .metric .lbl { font-size: 0.82rem; color: var(--muted); margin-top: 6px; }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h3 { color: var(--gold); font-size: 1.12rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .shot {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .shot img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .shot figcaption { padding: 12px 14px; font-size: 0.88rem; color: var(--muted); text-align: center; }
+
+    .episodes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .ep {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ep-tag {
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .ep h3 { font-size: 1.14rem; color: var(--cream); margin-top: 4px; }
+    .ep p { font-size: 0.88rem; color: var(--muted); }
+    .ep-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill-link {
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(232, 198, 120, 0.08);
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .pill-link:hover { background: var(--gold); color: #20140c; text-decoration: none; }
+
+    .pipeline {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      overflow-x: auto;
+    }
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+    .step {
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--cream);
+      white-space: nowrap;
+    }
+    .arrow { color: var(--gold); font-weight: 700; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 54px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow sans">Portafolio de Ingeniería IA · Producción 4K End-to-End</div>
+      <h1>Novena de Aguinaldos <span>Didáctica con IA</span></h1>
+      <p class="lead">
+        Pipeline automatizado <em>browser-first</em> en Python + FFmpeg + IA generativa que produjo
+        <strong>9 episodios en 4K UHD (~178 min)</strong>, <strong>9 YouTube Shorts verticales</strong>,
+        <strong>subtítulos bilingües ES/EN</strong> y un <strong>libro ilustrado imprimible de 92 páginas</strong>
+        — con <strong>0 reclamos de Content ID</strong>.
+      </p>
+      <div class="cta-row sans">
+        <a class="btn btn-primary" href="https://www.youtube.com/playlist?list=PLdapk0_TyBXw" target="_blank" rel="noopener">▶ Ver Playlist 4K en YouTube</a>
+        <a class="btn btn-ghost" href="https://github.com/KevinAndrey96/novena-navidad-didactica-ia/releases/tag/v1.1.0" target="_blank" rel="noopener">📖 Descargar Libro PDF (92 págs.)</a>
+        <a class="btn btn-ghost" href="https://github.com/KevinAndrey96/novena-navidad-didactica-ia" target="_blank" rel="noopener">💻 Ver Código en GitHub</a>
+      </div>
+      <img class="hero-img" src="media/social_preview.jpg" alt="Novena de Aguinaldos 4K — Portafolio IA" />
+    </header>
+
+    <section>
+      <div class="metrics sans">
+        <div class="metric"><div class="num">9 / 9</div><div class="lbl">Videos 4K UHD HEVC (3840×2160)</div></div>
+        <div class="metric"><div class="num">110</div><div class="lbl">Clips animados compuestos</div></div>
+        <div class="metric"><div class="num">12 / 12</div><div class="lbl">Escenas únicas de instrumentos</div></div>
+        <div class="metric"><div class="num">4</div><div class="lbl">Voces familiares clonadas (v4)</div></div>
+        <div class="metric"><div class="num">0</div><div class="lbl">Reclamos Content ID</div></div>
+        <div class="metric"><div class="num">ES + EN</div><div class="lbl">18 pistas SRT sincronizadas</div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Stack y Arquitectura del Pipeline</h2>
+        <p>Separación estricta entre fuentes únicas JSON, generación visual/audio <em>browser-first</em>, tipografía determinista y masterización 4K.</p>
+      </div>
+      <div class="pipeline sans">
+        <div class="flow">
+          <div class="step">JSON SSoT + Validación</div><span class="arrow">→</span>
+          <div class="step">Gemini & ChatGPT Art</div><span class="arrow">→</span>
+          <div class="step">Real-ESRGAN 1080p</div><span class="arrow">→</span>
+          <div class="step">Pillow Homografía 3/4</div><span class="arrow">→</span>
+          <div class="step">Veo / Flow Animación</div><span class="arrow">→</span>
+          <div class="step">ElevenLabs v4 + Suno</div><span class="arrow">→</span>
+          <div class="step">FFmpeg 4K VideoToolbox</div><span class="arrow">→</span>
+          <div class="step">YouTube Studio CDP</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Galería Visual</h2>
+        <p>Acuarela 2D consistente, paleta cálida neutra, personajes canónicos y texto nítido proyectado sobre la curvatura real del libro.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="media/showcase_familia_gozos.jpg" alt="Familia cantando gozos" />
+          <figcaption>12 escenas únicas de la familia cantando e interpretando instrumentos navideños.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="media/showcase_libro_dia1.jpg" alt="Libro ilustrado Día 1" />
+          <figcaption>Tipografía Georgia en homografía 3/4 con fusión <em>multiply</em> (0 erratas IA).</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="media/showcase_iglesia_monserrate.jpg" alt="Santuario de Monserrate" />
+          <figcaption>9 iglesias ancla de Colombia, Ecuador y Venezuela en estilo acuarela 2D.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="media/showcase_misiones.jpg" alt="Misiones del Día 1" />
+          <figcaption>36 misiones familiares únicas (4 por día) integradas al diseño del libro.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="episodios">
+      <div class="section-head">
+        <h2>Los 9 Días en Vivo (4K UHD + Shorts)</h2>
+        <p>Cada episodio incluye 8 capítulos navegables, subtítulos en español e inglés, y un Short vertical vinculado por <em>Related video</em>.</p>
+      </div>
+      <div class="episodes sans">
+        <div class="ep"><div><div class="ep-tag">Día 1 · 19:50 · Zipaquirá</div><h3>El Verbo Eterno</h3><p>Catedral de Sal</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/4Szx5dj5brU" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/Lpkz1mp45gc" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 2 · 19:55 · Villa de Leyva</div><h3>El Sí de María</h3><p>Iglesia Ntra. Sra. del Rosario</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/-GifloT-7vs" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/P5q8Tcedlxc" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 3 · 20:18 · Medellín</div><h3>El Niño Jesús: Alma y Cuerpo</h3><p>Catedral Metropolitana</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/58UXiPv1K_k" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/cRDjKop2OIM" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 4 · 19:46 · Santa Marta</div><h3>Oración en el Seno de María</h3><p>Catedral Basílica</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/5MrJRuSk2TE" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/gHEiBxwzg9g" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 5 · 20:19 · Cali</div><h3>La Espera de María</h3><p>Iglesia La Ermita</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/a6rIlMK3xYw" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/pjJXncw32mc" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 6 · 19:42 · Ipiales</div><h3>El Censo y Belén</h3><p>Santuario de Las Lajas</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/jW3HzC0Qhss" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/zuhsB1pqtso" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 7 · 18:59 · Quito</div><h3>El Viaje a Belén</h3><p>Basílica del Voto Nacional</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/L-GA3mbwoiw" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/OPbYR4XX-zg" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 8 · 19:21 · Caracas</div><h3>Sin Posada en Belén</h3><p>Catedral Metropolitana</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/Lj9z6-CI4QE" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/s-SVTq7dbdU" target="_blank">📱 Short</a></div></div>
+        <div class="ep"><div><div class="ep-tag">Día 9 · 20:28 · Bogotá</div><h3>La Noche de Navidad</h3><p>Santuario de Monserrate</p></div><div class="ep-links"><a class="pill-link" href="https://youtu.be/ZMvKzOS0j2c" target="_blank">▶ 4K</a><a class="pill-link" href="https://youtube.com/shorts/tIJ-Uh5bii0" target="_blank">📱 Short</a></div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="pillars">
+        <div class="card">
+          <h3>🔒 Separación estricta de audiencias</h3>
+          <p>Este portafolio y GitHub Pages documentan la ingeniería de IA detrás del pipeline. El canal de YouTube permanece 100% tradicional y familiar.</p>
+        </div>
+        <div class="card">
+          <h3>📦 100% Reproducible</h3>
+          <p>55+ scripts en Python, validación automática en GitHub Actions (<code>0 errors · 0 warnings</code>) y respaldo privado cifrado de assets de runtime en Release.</p>
+        </div>
+        <div class="card">
+          <h3>🤖 Contexto universal para agentes IA</h3>
+          <p>Incluye <code>AGENTS.md</code>, <code>ARCHITECTURE.md</code>, <code>HOW_IT_WAS_MADE.md</code> y playbooks ejecutables para retomar o extender cualquier bloque sin contexto previo.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="sans">
+      <p>Creado por <strong>Kevin Andrey</strong> · <a href="https://github.com/KevinAndrey96/novena-navidad-didactica-ia" target="_blank">GitHub</a> · <a href="https://www.youtube.com/@KevinAndrey96" target="_blank">YouTube @KevinAndrey96</a> · Licencia MIT</p>
+    </footer>
+  </div>
+</body>
+</html>
