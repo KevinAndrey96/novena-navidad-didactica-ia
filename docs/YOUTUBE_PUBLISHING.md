@@ -31,7 +31,7 @@
 - **Altered content:** `No` (ilustración estilizada claramente no fotorrealista).
 - **Idioma y categoría:** `Español (Latinoamérica)` · `Education`.
 - **Calidad 4K UHD (`3840×2160` HEVC):** desbloquea codificación **VP9 / AV1** de YouTube para mayor nitidez en Smart TV.
-- **Una sola URL por día + pista alternativa «Sin voz»:** no se duplican videos; los **9/9 videos** incluyen una segunda pista de audio solo música + 12 gozos bajo **`Latín`** (`⚙️ Configuración → Pista de audio → Latín`), generada con `scripts/build_music_only_audio.py` (`drift ±0.00 s`).
+- **Una sola URL por día:** no se duplican videos; los **9/9 videos** mantienen únicamente audio original narrado + subtítulos bilingües **ES / EN**. *(Tras probar `.m4a`, `.mp3` y `.wav` sin comprimir bajo `Latin` y `Spanish (Spain)` con resultado `Processing failed` en YouTube Studio, las pistas secundarias y las menciones a `Latín` fueron retiradas limpiamente — ver `D-125`.)*
 - **Canal 100% familiar:** **`@KevinAndrey96`** (`Kevin Andrey`) no menciona IA ni enlaza al repositorio GitHub; el portafolio técnico vive separado en `novena-navidad-didactica-ia`.
 - **Miniaturas:** `1280×720` (`200–225 KB`, resolución máxima nativa `maxresdefault.jpg` de YouTube).
 - **Capítulos navegables:** `8` capítulos reales desde `00:00` en cada descripción.
@@ -58,7 +58,7 @@
 - **Títulos y descripciones EN:** generados con `scripts/build_english_metadata.py` (`assets/youtube/english_metadata.json`, con los 8 capítulos traducidos y `0` términos de IA/GitHub/años) y publicados con `scripts/youtube_upload_english_meta.py`.
 - **Borradores ES resueltos:** los 5 borradores `Spanish – 1 draft` (D2, D4, D5, D6, D9) fueron publicados vía `Show subtitle options → Edit → Publish`.
 - **Post comunitario (`scripts/youtube_post_community.py`):** publicado en `https://www.youtube.com/@KevinAndrey96/posts` con `dia_9.jpg`, 100% familiar y sin mención a IA/GitHub ni años.
-- **Diagnóstico de pista alternativa `Latin` (2026-12-29):** tanto los archivos `.m4a` originales como los `.mp3` re-exportados con la duración exacta al milisegundo de YouTube (`document.querySelector('video').duration`, `48 kHz`, estéreo, `192k`) alcanzaron `95%` en el transcodificador de YouTube Studio y terminaron en `Processing failed` (posible rechazo de pistas sin voz hablada o del slot `Latin`). Queda documentado como `"music_only_audio_track_status": "processing_failed_youtube"` para decidir si probar `.wav` en otro idioma o retirar las pistas y el tip de la descripción.
+- **Resolución pista de audio alternativa (`D-125`):** tras probar `.m4a`, `.mp3` exacto y `.wav` PCM 16-bit (`48 kHz`, estéreo, `1189.512 s`) tanto en `Latin` como en `Spanish (Spain)` con resultado `Processing failed` en YouTube Studio, se ejecutó la **Opción B**: eliminación de las pistas fallidas en `/translations` y limpieza de la mención a `Latín` en la playlist `PLdapk0_TyBXw`, los 9 videos 4K, los 9 Shorts y los manifests locales (`"music_only_audio_track": null`, `"music_only_audio_track_status": "removed_youtube_processing_failed"`).
 
 ---
 

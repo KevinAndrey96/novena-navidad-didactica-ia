@@ -5,7 +5,7 @@ La **v1.0.0** (los 9 videos en 4K UHD con 4 voces, 12 estribillos únicos, 0 rec
 ---
 
 ## Prioridad alta (alto impacto, bajo riesgo)
-1. ~~**Pista de audio alternativa «Solo música / Lee la familia» en la misma URL:**~~ ⚠️ **DIAGNOSTICADA (2026-12-29)** — Tanto `.m4a` como `.mp3` con duración exacta al milisegundo (`48 kHz`, estéreo, `192k`) avanzaron hasta `95%` y YouTube Studio devolvió `Processing failed`. Pendiente decidir entre probar `.wav` en otro idioma o retirar las pistas `Latin` y la nota en descripciones.
+1. ~~**Pista de audio alternativa «Solo música / Lee la familia» en la misma URL:**~~ ⏹️ **DESCARTADA EN YOUTUBE (`D-125`, 2026-12-29)** — Tras probar `.m4a`, `.mp3` y `.wav` PCM exacto en `Latin` y `Spanish (Spain)` (todos `Processing failed` en el validador de YouTube Studio), se retiraron limpiamente las pistas fallidas y la nota en descripciones; `scripts/build_music_only_audio.py` queda disponible si YouTube admite pistas instrumentales en el futuro.
 2. ~~**Subtítulos multilingües (inglés / bilingüe):**~~ ✅ **COMPLETADA (2026-12-29)** — 9/9 `dia_1..9_en.srt` (450 frases únicas en inglés católico tradicional, `0` solapamientos) publicados y verificados como **`English – 1 published`** en los 9 videos 4K.
 3. **Commit y tag `v1.0.0` + respaldo en la nube:** respaldar los masters `output/youtube_4k/` y `assets/` fuera del disco local y liberar `18.38 GB` locales.
 

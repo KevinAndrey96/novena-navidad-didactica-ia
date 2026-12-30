@@ -377,7 +377,7 @@ def render_act3_overlay(out_path: Path, day: int, data: dict) -> tuple[int, int]
     )
     f2 = load_font(FONT_REG, 25)
     l2_end = draw_centered_lines(
-        d, ["Con voz familiar o solo música (Latín)"],
+        d, ["Con voz familiar, gozos y subtítulos ES / EN"],
         f2, SAFE_CX, l1_end + 14, GOLD, line_gap=8, shadow=False,
     )
     # Bottom line with crisp vector downward arrow (no emoji/glyph tofu)
@@ -552,8 +552,7 @@ def build_short(day: int, full_video_id: str) -> dict:
         f"«{data['family_question']}»\n\n"
         f"▶ Reza el Día {day} completo en 4K aquí: {full_url}\n"
         f"🎄 Novena completa (Días 1 al 9): {PLAYLIST_URL}\n\n"
-        f"📖 ¿Prefieren leer ustedes en familia? En el video completo abre "
-        f"Configuración → Pista de audio → Latín para escuchar solo música y gozos.\n\n"
+        f"💬 Subtítulos disponibles en español e inglés (botón CC).\n\n"
         f"#NovenaDeAguinaldos #NavidadEnFamilia #GozosNavideños #NovenaColombiana #Shorts"
     )
     tags = [

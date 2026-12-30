@@ -1471,3 +1471,11 @@ Todo en 720p, por decisión del productor. El control automático marcó «poco 
 - **Auditoría pre-temporada (`scripts/preseason_check.py`):** chequeo reproducible previo al 16 de diciembre (`0 errors · 0 warnings`, 18 SRT verificados, cero fugas de términos prohibidos).
 - **GitHub Pages (`docs/index.html`):** landing interactiva del portafolio IA desplegada en `https://kevinandrey96.github.io/novena-navidad-didactica-ia/`.
 - **Diagnóstico `Latin` audio:** tanto `.m4a` como `.mp3` con duración exacta al milisegundo de YouTube (`48 kHz`, estéreo, `192k`) llegaron a `95%` y terminaron en `Processing failed`; se documenta honestamente como `processing_failed_youtube` sin prometerlo en el Post comunitario.
+
+---
+
+## D-125 · 2026-12-29 · Cierre de pista secundaria: Opción A falló en `.wav`, aplicada Opción B (limpieza total)
+
+**Resultado Opción A (piloto Día 1 `4Szx5dj5brU`):** se generó `dia_1_sin_voz.wav` sin comprimir (`pcm_s16le`, `48 kHz`, estéreo, `217.8 MB`, duración exacta `1189.512 s`) y se subió bajo **`Spanish (Spain)`**. Tras ~55 min en `Processing…`, YouTube Studio devolvió igualmente **`Processing failed`** (mismo resultado que `.m4a` y `.mp3` bajo `Latin`).
+
+**Decisión (Opción B):** retirar limpiamente todas las pistas de audio secundarias fallidas (`Latin` / `Spanish (Spain)`) de `/translations` en los 9 videos y eliminar la instrucción *"Pista de audio → Latín"* de la playlist `PLdapk0_TyBXw`, las 9 descripciones 4K, las 9 descripciones de Shorts, `scripts/build_youtube_shorts.py` y `assets/youtube/shorts_publish.json`, dejando `"music_only_audio_track": null` y `"music_only_audio_track_status": "removed_youtube_processing_failed"` en `uploaded_state.json`. Se conserva `scripts/build_music_only_audio.py` para uso futuro si YouTube relaja su validador.

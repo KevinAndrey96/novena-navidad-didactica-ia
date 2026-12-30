@@ -24,10 +24,10 @@
       "claims": "none",
       "language": "Spanish (Latin America)",
       "category": "Education",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "2": {
       "day": 2,
@@ -44,10 +44,10 @@
       "language": "Spanish (Latin America)",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "3": {
       "day": 3,
@@ -64,10 +64,10 @@
       "language": "partial",
       "category": "unknown",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "4": {
       "day": 4,
@@ -84,10 +84,10 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "5": {
       "day": 5,
@@ -104,10 +104,10 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "6": {
       "day": 6,
@@ -124,10 +124,10 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "7": {
       "day": 7,
@@ -144,10 +144,10 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "8": {
       "day": 8,
@@ -164,10 +164,10 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     },
     "9": {
       "day": 9,
@@ -184,10 +184,10 @@
       "language": "partial",
       "category": "Education",
       "claims": "none",
-      "music_only_audio_track": "Latin",
+      "music_only_audio_track": null,
       "english_subtitles": true,
       "english_metadata": true,
-      "music_only_audio_track_status": "processing_failed_youtube"
+      "music_only_audio_track_status": "removed_youtube_processing_failed"
     }
   },
   "shorts": {
